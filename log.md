@@ -220,3 +220,20 @@
 - Promoted `PLATFORM-0002` from `review-required` to `reviewed` after independent synthesis review and validation.
 - Synchronized the platform page frontmatter, page registry, and index status while preserving the unresolved `SRC-0041`/`SRC-0045` authentication conflict.
 - No synthesis body, raw source, claim, source summary, live request, credential access, commit, or push was involved in this status-only promotion.
+
+## 2026-09-07
+
+- Captured four complete official Polymarket US Markdown pages under the official-documentation playbook, with validated acquisition reports before sequential ID allocation.
+- Registered SRC-0046 through SRC-0049 as pending-ingestion, SOURCE-SUMMARY-0045 through SOURCE-SUMMARY-0048 and CLM-0200 through CLM-0207 as review-required.
+- Recorded retail public-gateway access, authenticated onboarding boundaries, market slugs, and the native order-book schema without importing international CLOB semantics.
+- Preserved broad authentication prose alongside its explicit public exemption, and the Amount decimal-string schema versus numeric-example inconsistency. No staging environment, live success, required-field policy, or complete numeric grammar was inferred.
+- Reviewed international synthesis remains unchanged. New evidence requires separate review/promotion and synthesis before downstream implementation authority.
+- Capture reports are in /tmp/polymarket-us-intake.yYgNCX. No engine changes, market-data requests, credentials, promotion, staging, commit, or push occurred.
+
+## 2026-09-09
+
+- Completed parent inspection and bounded independent review of SRC-0046–0049, SOURCE-SUMMARY-0045–0048, and CLM-0200–0207. Corrected the quantity locator to include line 92 and explicitly dated mutable standalone claims; reviewer accepted the corrections.
+- Promoted the four sources to active and their summaries and eight claims to reviewed following the user's instruction to complete the process. Raw bytes, retrieval dates, and existing reviewed international/Kalshi evidence remain unchanged.
+- Created PLATFORM-0003, Polymarket US, as review-required, independently reviewed its full synthesis, and promoted it to reviewed after acceptance. Preserved public/authenticated scope wording, the Amount schema/example inconsistency, optional-field limits, and no invented staging or synchronization guarantees.
+- Compared the promotion against an exact pre-promotion working-content snapshot: status fields and matching index status labels only. The stock promotion validator targets HEAD-to-staged diffs; it is not meaningful for these combined uncommitted ingestion/synthesis changes, and no empty-index pass is claimed.
+- Registry, raw-hash, acquisition-report, local-link, and whitespace checks passed. Research evidence is ready for downstream planning; no engine change, live request, credential access, milestone activation, staging, commit, or push occurred.

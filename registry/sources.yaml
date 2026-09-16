@@ -852,3 +852,79 @@ sources:
     supersedes:
     superseded_by:
     notes: Exact official Markdown capture of a tutorial-style guide. No explicit publication or page-update date was present. Its public unauthenticated order-book guidance conflicts with active SRC-0041 operation-level security and must remain unresolved.
+
+  - source_id: SRC-0046
+    title: Polymarket US API Introduction
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-09-07
+    original_location: https://docs.polymarket.us/api-reference/introduction
+    local_path: raw/sources/SRC-0046-polymarket-us-introduction.md
+    content_hash: 9d8e749605c9df1a4803d6effb0499ab5ff52a59c0dba0dc80d95ab507fd4154
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.
+
+  - source_id: SRC-0047
+    title: Polymarket US Authentication
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-09-07
+    original_location: https://docs.polymarket.us/api-reference/authentication
+    local_path: raw/sources/SRC-0047-polymarket-us-authentication.md
+    content_hash: e34367cf9dc27fd5a672bce6fc2ef8af10d7efbae9368086737de3ec9027d12c
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.
+
+  - source_id: SRC-0048
+    title: Polymarket US Events and Markets
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-09-07
+    original_location: https://docs.polymarket.us/concepts/events-and-markets
+    local_path: raw/sources/SRC-0048-polymarket-us-events-and-markets.md
+    content_hash: fcaf051f2ef91f5725e1f85e259889b7201e43c85567c7ff1ccfa09fa50670ed
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.
+
+  - source_id: SRC-0049
+    title: Polymarket US Get Market Book
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-09-07
+    original_location: https://docs.polymarket.us/api-reference/markets/get-market-book
+    local_path: raw/sources/SRC-0049-polymarket-us-get-market-book.md
+    content_hash: 7075d31d65e5be1f5e468c1383427bd52c0d0ed84898abfd1e07e92fd7711ce3
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.

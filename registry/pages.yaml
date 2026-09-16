@@ -311,3 +311,33 @@ pages:
     title: "Quick Start: Market Data"
     page_type: source-summary
     status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0045
+    path: wiki/source-summaries/SRC-0046-polymarket-us-introduction.md
+    title: Polymarket US API Introduction
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0046
+    path: wiki/source-summaries/SRC-0047-polymarket-us-authentication.md
+    title: Polymarket US Authentication
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0047
+    path: wiki/source-summaries/SRC-0048-polymarket-us-events-and-markets.md
+    title: Polymarket US Events and Markets
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0048
+    path: wiki/source-summaries/SRC-0049-polymarket-us-get-market-book.md
+    title: Polymarket US Get Market Book
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: PLATFORM-0003
+    path: wiki/platforms/polymarket-us.md
+    title: Polymarket US
+    page_type: platform
+    status: reviewed

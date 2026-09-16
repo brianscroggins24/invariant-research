@@ -50,6 +50,11 @@ Minimal landing page for the research wiki.
 - `SRC-0044` — [Get API Keys](raw/sources/SRC-0044-get-api-keys.md) — `active`
 - `SRC-0045` — [Quick Start: Market Data](raw/sources/SRC-0045-quick-start-market-data.md) — `active`
 
+- `SRC-0046` — [Polymarket US API Introduction](raw/sources/SRC-0046-polymarket-us-introduction.md) — `active`
+- `SRC-0047` — [Polymarket US Authentication](raw/sources/SRC-0047-polymarket-us-authentication.md) — `active`
+- `SRC-0048` — [Polymarket US Events and Markets](raw/sources/SRC-0048-polymarket-us-events-and-markets.md) — `active`
+- `SRC-0049` — [Polymarket US Get Market Book](raw/sources/SRC-0049-polymarket-us-get-market-book.md) — `active`
+
 ## Knowledge Pages
 
 - [LLM Wiki source summary](wiki/source-summaries/SRC-0001-karpathy-llm-wiki.md) — `reviewed`
@@ -97,6 +102,11 @@ Minimal landing page for the research wiki.
 - [Get API Keys source summary](wiki/source-summaries/SRC-0044-get-api-keys.md) — `reviewed`
 - [Quick Start: Market Data source summary](wiki/source-summaries/SRC-0045-quick-start-market-data.md) — `reviewed`
 
+- [Polymarket US API Introduction](wiki/source-summaries/SRC-0046-polymarket-us-introduction.md) — `reviewed`
+- [Polymarket US Authentication](wiki/source-summaries/SRC-0047-polymarket-us-authentication.md) — `reviewed`
+- [Polymarket US Events and Markets](wiki/source-summaries/SRC-0048-polymarket-us-events-and-markets.md) — `reviewed`
+- [Polymarket US Get Market Book](wiki/source-summaries/SRC-0049-polymarket-us-get-market-book.md) — `reviewed`
+
 ## Synthesis Pages
 
 ### Concepts
@@ -119,6 +129,7 @@ Minimal landing page for the research wiki.
 ### Platforms
 
 - [Polymarket](wiki/platforms/polymarket.md) — `reviewed`
+- [Polymarket US](wiki/platforms/polymarket-us.md) — `reviewed`
 - [Kalshi](wiki/platforms/kalshi.md) — `reviewed`
 
 ## Processes

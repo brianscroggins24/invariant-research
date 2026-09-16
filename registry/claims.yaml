@@ -2147,3 +2147,91 @@ claims:
       - SOURCE-SUMMARY-0044
       - PLATFORM-0002
     notes: Example-level evidence does not prove runtime success, permanence, or a formal no-authentication contract; the conflict with SRC-0041 remains unresolved.
+
+  - claim_id: CLM-0200
+    statement: "As captured on 2026-09-07, the Polymarket US introduction separates authenticated trading at https://api.polymarket.us from public market data at https://gateway.polymarket.us and explicitly says the public API needs no API key."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0046
+        locator: "Authenticated API and Public API sections, lines 9-46"
+    related_pages:
+      - SOURCE-SUMMARY-0045
+    notes: "Scope is the documented retail public gateway, not institutional endpoints or WebSockets. No runtime request was made."
+
+  - claim_id: CLM-0201
+    statement: "As captured on 2026-09-07, Polymarket US Authentication explicitly exempts public market data and events from API-key requirements while requiring keys for trading, portfolio, and WebSocket endpoints."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0047
+        locator: "Opening scope paragraph, line 9"
+    related_pages:
+      - SOURCE-SUMMARY-0046
+    notes: "The later raw-request paragraph says each request needs headers; preserve that wording and its authenticated-example context rather than extending it to public requests."
+
+  - claim_id: CLM-0202
+    statement: "As captured on 2026-09-07, the Polymarket US API-key onboarding instructions describe app account creation, identity verification, developer-portal sign-in using the same method, and issuance of a Key ID and one-time-visible Secret Key."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0047
+        locator: "Get your API keys, lines 11-41"
+    related_pages:
+      - SOURCE-SUMMARY-0046
+    notes: "Documentary workflow only; no account, credential, portal session, or effective permissions inspected."
+
+  - claim_id: CLM-0203
+    statement: "As captured on 2026-09-07, Polymarket US describes series containing events, events having one or more markets, and a market slug as the identifier used to fetch an order book."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0048
+        locator: "Series, Events, Markets, and Market slugs sections, lines 9-47"
+    related_pages:
+      - SOURCE-SUMMARY-0047
+    notes: "An event URL does not by itself prove the selected market slug; no full slug grammar or event-to-market equality is established."
+
+  - claim_id: CLM-0204
+    statement: "As captured on 2026-09-07, the Polymarket US Get Market Book OpenAPI declares a production server at https://gateway.polymarket.us, empty global security, and GET /v1/markets/{slug}/book with a required string slug path parameter."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0049
+        locator: "OpenAPI server, security, operation and parameters, lines 13-40"
+    related_pages:
+      - SOURCE-SUMMARY-0048
+    notes: "No operation security override appears; documentation does not prove current successful runtime access or a staging environment."
+
+  - claim_id: CLM-0205
+    statement: "As captured on 2026-09-07, the Get Market Book response schema defines marketData with marketSlug, bids, offers, state, stats, and transactTime; book entries define px and string qty."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0049
+        locator: "GetMarketBookResponse, MarketData and BookEntry schemas, lines 58-92"
+    related_pages:
+      - SOURCE-SUMMARY-0048
+    notes: "These object properties are not listed as required. No array ordering, duplicate-level policy, side interpretation, or snapshot atomicity is established."
+
+  - claim_id: CLM-0206
+    statement: "As captured on 2026-09-07, the Amount schema requires value and currency, declares value as a decimal-formatted string, but supplies an unquoted numeric example of 123.45."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0049
+        locator: "Amount schema, lines 177-191"
+    related_pages:
+      - SOURCE-SUMMARY-0048
+    notes: "Preserve schema/example inconsistency. Do not infer that both wire types are valid, or that decimal format supplies a complete lexical grammar."
+
+  - claim_id: CLM-0207
+    statement: "As captured on 2026-09-07, the Get Market Book operation documents HTTP 200 with a JSON response schema and HTTP 404 and 500 with empty JSON schemas."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0049
+        locator: "Responses, lines 41-57"
+    related_pages:
+      - SOURCE-SUMMARY-0048
+    notes: "This is not an exhaustive runtime status guarantee and does not authorize retries."
