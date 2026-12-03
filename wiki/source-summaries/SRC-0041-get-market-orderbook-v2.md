@@ -2,7 +2,7 @@
 page_id: SOURCE-SUMMARY-0040
 title: Get Market Orderbook
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-08-31
 updated_at: 2026-08-31
 source_id: SRC-0041

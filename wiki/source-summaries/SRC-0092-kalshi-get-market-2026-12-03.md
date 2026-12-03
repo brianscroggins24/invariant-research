@@ -1,0 +1,56 @@
+---
+page_id: SOURCE-SUMMARY-0091
+title: Kalshi Get Market, December 2026 capture
+page_type: source-summary
+status: reviewed
+created_at: '2026-12-03'
+updated_at: '2026-12-03'
+source_id: SRC-0092
+sources:
+- SRC-0092
+related_pages:
+- PLATFORM-0002
+tags:
+- kalshi
+- market-discovery
+---
+
+# Kalshi Get Market, December 2026 capture
+
+## Citation
+
+SRC-0092 · Kalshi · Retrieved 2026-12-03. Publication or page-level update date not stated. [Canonical artifact](https://docs.kalshi.com/api-reference/market/get-market.md) · [Immutable capture](../../raw/sources/SRC-0092-kalshi-get-market-2026-12-03.md).
+
+## Source Type and Selected Playbook
+
+Official documentation, primary-platform authority. Primary playbook `official-documentation`. No secondary playbook used.
+
+## Purpose and Evidence
+
+Establish what Kalshi documents on this surface and what remains outside its stated contract. Evidence is the complete publisher artifact, not runtime measurement.
+
+## Main Findings and Important Claims
+
+- [CLM-0297] Kalshi Get Market shows ticker, event_ticker, status, yes_sub_title, rules_primary and rules_secondary. updated_time reflects non-trading metadata. [SRC-0092, Market fields lines 139–208 and 363–368, cache caveat line 7]
+- [CLM-0298] Kalshi Get Market distinguishes settlement floors and MVE-specific composition, including allowed_leg_misses when present. [SRC-0092, Market fields lines 287–302 and 369–390]
+
+## Limitations
+
+- title, subtitle and no_sub_title are deprecated. No historical rules or mutation rate follows from updated_time.
+- Missing combo rules are unknown, not a default standard combo. Keep settlement floor distinct from strike.
+
+## Relevance to Invariant
+
+This publisher evidence describes the indicated document surface. Invariant interpretation and integration questions are separated in the linked platform page.
+
+## Conflicts With Existing Knowledge
+
+December revision of [SRC-0021](SRC-0021-get-market.md). The earlier version remains available for historical questions. The registry records the reciprocal version links.
+
+## Wiki Pages Affected and Open Questions
+
+See [the platform synthesis](../platforms/kalshi.md) for dated interpretation, unresolved questions and validation needs.
+
+## Review Notes
+
+Documentary evidence only. Current lifecycle status is recorded in frontmatter and the registries. Nothing here establishes runtime behavior beyond the document’s scope.

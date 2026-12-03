@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0029
 title: Fee Rounding
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: 2026-11-08
 source_id: SRC-0030
 sources:
   - SRC-0030
@@ -64,3 +64,7 @@ Explains how Kalshi rounds fees and how the fee accumulator and rebates work acr
 ## Review Notes
 
 Captured from official docs on 2026-06-27. Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
+
+## Version History
+
+The 2026-10-14 capture [SRC-0058](SRC-0058-kalshi-fee-rounding-2026-10-14.md) supplies the replacement source layer for November review. This page preserves the older capture and its original claims; it is historical evidence, not the current downstream summary. Raw bytes remain immutable. Supersession is a research lifecycle decision, not an inferred runtime migration date.

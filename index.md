@@ -24,36 +24,89 @@ Minimal landing page for the research wiki.
 - `SRC-0018` — [Rate Limits](raw/sources/SRC-0018-rate-limits.md) — `active`
 - `SRC-0019` — [Get Series](raw/sources/SRC-0019-get-series.md) — `active`
 - `SRC-0020` — [Get Event](raw/sources/SRC-0020-get-event.md) — `active`
-- `SRC-0021` — [Get Market](raw/sources/SRC-0021-get-market.md) — `active`
+- `SRC-0021` — [Get Market](raw/sources/SRC-0021-get-market.md) — `superseded`
 - `SRC-0022` — [Get Market Orderbook](raw/sources/SRC-0022-get-market-orderbook.md) — `superseded`
 - `SRC-0023` — [Orderbook Responses](raw/sources/SRC-0023-orderbook-responses.md) — `active`
 - `SRC-0024` — [Fixed-Point Migration](raw/sources/SRC-0024-fixed-point-migration.md) — `active`
-- `SRC-0025` — [Create Order (V2)](raw/sources/SRC-0025-create-order-v2.md) — `active`
+- `SRC-0025` — [Create Order (V2)](raw/sources/SRC-0025-create-order-v2.md) — `superseded`
 - `SRC-0026` — [WebSocket Connection](raw/sources/SRC-0026-websocket-connection.md) — `active`
-- `SRC-0027` — [Orderbook Updates](raw/sources/SRC-0027-orderbook-updates.md) — `active`
+- `SRC-0027` — [Orderbook Updates](raw/sources/SRC-0027-orderbook-updates.md) — `superseded`
 - `SRC-0028` — [Get Series Fee Changes](raw/sources/SRC-0028-get-series-fee-changes.md) — `active`
 - `SRC-0029` — [Get Event Fee Changes](raw/sources/SRC-0029-get-event-fee-changes.md) — `active`
-- `SRC-0030` — [Fee Rounding](raw/sources/SRC-0030-fee-rounding.md) — `active`
-- `SRC-0031` — [Market Lifecycle](raw/sources/SRC-0031-market-lifecycle.md) — `active`
+- `SRC-0030` — [Fee Rounding](raw/sources/SRC-0030-fee-rounding.md) — `superseded`
+- `SRC-0031` — [Market Lifecycle](raw/sources/SRC-0031-market-lifecycle.md) — `superseded`
 - `SRC-0032` — [Market Settlement](raw/sources/SRC-0032-market-settlement.md) — `active`
-- `SRC-0033` — [Historical Data](raw/sources/SRC-0033-historical-data.md) — `active`
-- `SRC-0034` — [Rate Limits and Tiers](raw/sources/SRC-0034-rate-limits-and-tiers.md) — `active`
+- `SRC-0033` — [Historical Data](raw/sources/SRC-0033-historical-data.md) — `superseded`
+- `SRC-0034` — [Rate Limits and Tiers](raw/sources/SRC-0034-rate-limits-and-tiers.md) — `superseded`
 - `SRC-0035` — [Makers and Takers: The Economics of the Kalshi Prediction Market](raw/sources/SRC-0035-makers-and-takers-the-economics-of-the-kalshi-prediction-market.pdf) — `active`
 - `SRC-0036` — [Who Wins and Who Loses in Prediction Markets? Evidence from Polymarket](raw/sources/SRC-0036-who-wins-and-who-loses-in-prediction-markets-evidence-from-polymarket.pdf) — `active`
 - `SRC-0037` — [Prediction Market Accuracy: Crowd Wisdom or Informed Minority?](raw/sources/SRC-0037-prediction-market-accuracy-crowd-wisdom-or-informed-minority.pdf) — `active`
 - `SRC-0038` — [Exploring Decentralized Prediction Markets: Accuracy, Skill, and Bias on Polymarket](raw/sources/SRC-0038-exploring-decentralized-prediction-markets-accuracy-skill-and-bias-on-polymarket.pdf) — `active`
 - `SRC-0039` — [From Iran to Taylor Swift: Informed Trading in Prediction Markets](raw/sources/SRC-0039-from-iran-to-taylor-swift-informed-trading-in-prediction-markets.pdf) — `active`
 - `SRC-0040` — [API Keys](raw/sources/SRC-0040-kalshi-api-keys-authentication.md) — `active`
-- `SRC-0041` — [Get Market Orderbook](raw/sources/SRC-0041-get-market-orderbook-v2.md) — `active`
+- `SRC-0041` — [Get Market Orderbook](raw/sources/SRC-0041-get-market-orderbook-v2.md) — `superseded`
 - `SRC-0042` — [API Environments and Endpoints](raw/sources/SRC-0042-api-environments-and-endpoints.md) — `active`
 - `SRC-0043` — [Generate API Key](raw/sources/SRC-0043-generate-api-key.md) — `active`
 - `SRC-0044` — [Get API Keys](raw/sources/SRC-0044-get-api-keys.md) — `active`
-- `SRC-0045` — [Quick Start: Market Data](raw/sources/SRC-0045-quick-start-market-data.md) — `active`
+- `SRC-0045` — [Quick Start: Market Data](raw/sources/SRC-0045-quick-start-market-data.md) — `superseded`
 
 - `SRC-0046` — [Polymarket US API Introduction](raw/sources/SRC-0046-polymarket-us-introduction.md) — `active`
 - `SRC-0047` — [Polymarket US Authentication](raw/sources/SRC-0047-polymarket-us-authentication.md) — `active`
 - `SRC-0048` — [Polymarket US Events and Markets](raw/sources/SRC-0048-polymarket-us-events-and-markets.md) — `active`
-- `SRC-0049` — [Polymarket US Get Market Book](raw/sources/SRC-0049-polymarket-us-get-market-book.md) — `active`
+- `SRC-0049` — [Polymarket US Get Market Book](raw/sources/SRC-0049-polymarket-us-get-market-book.md) — `superseded`
+
+- `SRC-0050` — [Polymarket US Orders & Trading](raw/sources/SRC-0050-polymarket-us-orders-and-trading.md) — `active`
+- `SRC-0051` — [Polymarket US Prices & Market Data](raw/sources/SRC-0051-polymarket-us-prices-and-market-data.md) — `active`
+- `SRC-0052` — [Polymarket US Create Order](raw/sources/SRC-0052-polymarket-us-create-order.md) — `active`
+- `SRC-0053` — [Polymarket US Get Order](raw/sources/SRC-0053-polymarket-us-get-order.md) — `active`
+- `SRC-0054` — [Polymarket US Cancel Order](raw/sources/SRC-0054-polymarket-us-cancel-order.md) — `active`
+- `SRC-0055` — [Polymarket US Fee Schedule](raw/sources/SRC-0055-polymarket-us-fee-schedule.md) — `superseded`
+- `SRC-0056` — [Polymarket US Fractional Contracts](raw/sources/SRC-0056-polymarket-us-fractional-contracts.md) — `active`
+- `SRC-0057` — [Kalshi Create Order (V2), October 2026 capture](raw/sources/SRC-0057-kalshi-create-order-v2-2026-10-14.md) — `active`
+- `SRC-0058` — [Kalshi Fee Rounding, October 2026 capture](raw/sources/SRC-0058-kalshi-fee-rounding-2026-10-14.md) — `active`
+- `SRC-0059` — [Kalshi Cancel Order (V2)](raw/sources/SRC-0059-kalshi-cancel-order-v2.md) — `active`
+
+- `SRC-0060` — [Polymarket US Institutional Market Data Stream](raw/sources/SRC-0060-polymarket-us-institutional-market-data-stream.md) — `active`
+- `SRC-0061` — [Polymarket US Institutional Reference Data](raw/sources/SRC-0061-polymarket-us-institutional-reference-data.md) — `active`
+- `SRC-0062` — [Polymarket US Institutional Streaming Authentication](raw/sources/SRC-0062-polymarket-us-institutional-stream-authentication.md) — `active`
+- `SRC-0063` — [Polymarket US Data Guide Overview](raw/sources/SRC-0063-polymarket-us-data-guide-overview.md) — `active`
+- `SRC-0064` — [Polymarket US Drop Copy Stream](raw/sources/SRC-0064-polymarket-us-institutional-dropcopy-state.md) — `active`
+- `SRC-0065` — [Polymarket US Institutional List Instruments](raw/sources/SRC-0065-polymarket-us-institutional-list-instruments.md) — `active`
+- `SRC-0066` — [Polymarket US Institutional Streaming Best Practices](raw/sources/SRC-0066-polymarket-us-institutional-streaming-best-practices.md) — `active`
+- `SRC-0067` — [Polymarket US Institutional Asset Naming Conventions](raw/sources/SRC-0067-polymarket-us-institutional-asset-naming.md) — `active`
+- `SRC-0068` — [Polymarket US Retail Markets WebSocket](raw/sources/SRC-0068-polymarket-us-retail-markets-websocket.md) — `active`
+- `SRC-0069` — [Kalshi Orderbook Updates, December 2026 capture](raw/sources/SRC-0069-kalshi-orderbook-updates-2026-12-03.md) — `active`
+- `SRC-0070` — [Kalshi Get Markets](raw/sources/SRC-0070-kalshi-get-markets.md) — `active`
+- `SRC-0071` — [Kalshi Market and Event Lifecycle Channel](raw/sources/SRC-0071-kalshi-market-and-event-lifecycle-channel.md) — `active`
+- `SRC-0072` — [Kalshi Multivariate Market Lifecycle Channel](raw/sources/SRC-0072-kalshi-multivariate-market-lifecycle-channel.md) — `active`
+- `SRC-0073` — [Kalshi Cover Market Lifecycle Channel](raw/sources/SRC-0073-kalshi-cover-market-lifecycle-channel.md) — `active`
+- `SRC-0074` — [Kalshi WebSocket Quick Start](raw/sources/SRC-0074-kalshi-websocket-quick-start.md) — `active`
+- `SRC-0075` — [Kalshi Targets and Milestones](raw/sources/SRC-0075-kalshi-targets-and-milestones.md) — `active`
+- `SRC-0076` — [Kalshi Get Market Orderbook, December 2026 capture](raw/sources/SRC-0076-kalshi-market-orderbook-2026-12-03.md) — `active`
+- `SRC-0077` — [Kalshi Historical Data, December 2026 capture](raw/sources/SRC-0077-kalshi-historical-data-2026-12-03.md) — `active`
+- `SRC-0078` — [Kalshi Market Lifecycle, December 2026 capture](raw/sources/SRC-0078-kalshi-market-lifecycle-2026-12-03.md) — `active`
+
+- `SRC-0079` — [Polymarket US Fee Schedule, December 2026 capture](raw/sources/SRC-0079-polymarket-us-fee-schedule-2026-12-03.md) — `active`
+- `SRC-0080` — [Polymarket US Retail WebSocket Overview](raw/sources/SRC-0080-polymarket-us-retail-websocket-overview.md) — `active`
+- `SRC-0081` — [Polymarket US API Changelog](raw/sources/SRC-0081-polymarket-us-changelog.md) — `active`
+- `SRC-0082` — [Kalshi Rate Limits and Tiers, December 2026 capture](raw/sources/SRC-0082-kalshi-rate-limits-2026-12-03.md) — `active`
+- `SRC-0083` — [Kalshi API Changelog](raw/sources/SRC-0083-kalshi-api-changelog.md) — `active`
+- `SRC-0084` — [Kalshi Developer Agreement v1.1](raw/sources/SRC-0084-kalshi-developer-agreement.pdf) — `active`
+- `SRC-0085` — [Kalshi Data Terms of Service](raw/sources/SRC-0085-kalshi-data-terms-of-service.pdf) — `active`
+- `SRC-0086` — [Polymarket US Exchange Rulebook, September 30, 2026](raw/sources/SRC-0086-polymarket-us-exchange-rulebook-2026-09-30.pdf) — `active`
+- `SRC-0087` — [QC Tech Polymarket App Terms and Conditions](raw/sources/SRC-0087-polymarket-us-tech-app-terms.html) — `active`
+
+- `SRC-0088` — [Polymarket US Institutional gRPC Overview](raw/sources/SRC-0088-polymarket-us-institutional-grpc-overview.md) — `active`
+- `SRC-0089` — [Polymarket US Get Market by Slug](raw/sources/SRC-0089-polymarket-us-get-market-by-slug.md) — `active`
+- `SRC-0090` — [Polymarket US Get Event by Slug](raw/sources/SRC-0090-polymarket-us-get-event-by-slug.md) — `active`
+- `SRC-0091` — [Polymarket US Get Market Book, December 2026 capture](raw/sources/SRC-0091-polymarket-us-get-market-book-2026-12-03.md) — `active`
+- `SRC-0092` — [Kalshi Get Market, December 2026 capture](raw/sources/SRC-0092-kalshi-get-market-2026-12-03.md) — `active`
+- `SRC-0093` — [Kalshi Quick Start Market Data, December 2026 capture](raw/sources/SRC-0093-kalshi-quick-start-market-data-2026-12-03.md) — `active`
+
+- `SRC-0094` — [Polymarket US Individual Participant Agreement](raw/sources/SRC-0094-polymarket-us-individual-participant-agreement.pdf) — `active`
+- `SRC-0095` — [Polymarket US Entity Participant Agreement](raw/sources/SRC-0095-polymarket-us-entity-participant-agreement.pdf) — `active`
+
+- `SRC-0096` — [KalshiEX DEBTSIZE Contract Amendment Filing](raw/sources/SRC-0096-kalshi-debtsize-contract-amendment.pdf) — `active`
 
 ## Knowledge Pages
 
@@ -76,36 +129,89 @@ Minimal landing page for the research wiki.
 - [Rate Limits source summary](wiki/source-summaries/SRC-0018-rate-limits.md) — `reviewed`
 - [Get Series source summary](wiki/source-summaries/SRC-0019-get-series.md) — `reviewed`
 - [Get Event source summary](wiki/source-summaries/SRC-0020-get-event.md) — `reviewed`
-- [Get Market source summary](wiki/source-summaries/SRC-0021-get-market.md) — `reviewed`
+- [Get Market source summary](wiki/source-summaries/SRC-0021-get-market.md) — `superseded`
 - [Get Market Orderbook source summary](wiki/source-summaries/SRC-0022-get-market-orderbook.md) — `superseded`
 - [Orderbook Responses source summary](wiki/source-summaries/SRC-0023-orderbook-responses.md) — `reviewed`
 - [Fixed-Point Migration source summary](wiki/source-summaries/SRC-0024-fixed-point-migration.md) — `reviewed`
-- [Create Order (V2) source summary](wiki/source-summaries/SRC-0025-create-order-v2.md) — `reviewed`
+- [Create Order (V2) source summary](wiki/source-summaries/SRC-0025-create-order-v2.md) — `superseded`
 - [WebSocket Connection source summary](wiki/source-summaries/SRC-0026-websocket-connection.md) — `reviewed`
-- [Orderbook Updates source summary](wiki/source-summaries/SRC-0027-orderbook-updates.md) — `reviewed`
+- [Orderbook Updates source summary](wiki/source-summaries/SRC-0027-orderbook-updates.md) — `superseded`
 - [Get Series Fee Changes source summary](wiki/source-summaries/SRC-0028-get-series-fee-changes.md) — `reviewed`
 - [Get Event Fee Changes source summary](wiki/source-summaries/SRC-0029-get-event-fee-changes.md) — `reviewed`
-- [Fee Rounding source summary](wiki/source-summaries/SRC-0030-fee-rounding.md) — `reviewed`
-- [Market Lifecycle source summary](wiki/source-summaries/SRC-0031-market-lifecycle.md) — `reviewed`
+- [Fee Rounding source summary](wiki/source-summaries/SRC-0030-fee-rounding.md) — `superseded`
+- [Market Lifecycle source summary](wiki/source-summaries/SRC-0031-market-lifecycle.md) — `superseded`
 - [Market Settlement source summary](wiki/source-summaries/SRC-0032-market-settlement.md) — `reviewed`
-- [Historical Data source summary](wiki/source-summaries/SRC-0033-historical-data.md) — `reviewed`
-- [Rate Limits and Tiers source summary](wiki/source-summaries/SRC-0034-rate-limits-and-tiers.md) — `reviewed`
+- [Historical Data source summary](wiki/source-summaries/SRC-0033-historical-data.md) — `superseded`
+- [Rate Limits and Tiers source summary](wiki/source-summaries/SRC-0034-rate-limits-and-tiers.md) — `superseded`
 - [Makers and Takers: The Economics of the Kalshi Prediction Market source summary](wiki/source-summaries/SRC-0035-makers-and-takers-the-economics-of-the-kalshi-prediction-market.md) — `reviewed`
 - [Who Wins and Who Loses in Prediction Markets? Evidence from Polymarket source summary](wiki/source-summaries/SRC-0036-who-wins-and-who-loses-in-prediction-markets-evidence-from-polymarket.md) — `reviewed`
 - [Prediction Market Accuracy: Crowd Wisdom or Informed Minority? source summary](wiki/source-summaries/SRC-0037-prediction-market-accuracy-crowd-wisdom-or-informed-minority.md) — `reviewed`
 - [Exploring Decentralized Prediction Markets: Accuracy, Skill, and Bias on Polymarket source summary](wiki/source-summaries/SRC-0038-exploring-decentralized-prediction-markets-accuracy-skill-and-bias-on-polymarket.md) — `reviewed`
 - [From Iran to Taylor Swift: Informed Trading in Prediction Markets source summary](wiki/source-summaries/SRC-0039-from-iran-to-taylor-swift-informed-trading-in-prediction-markets.md) — `reviewed`
 - [API Keys source summary](wiki/source-summaries/SRC-0040-kalshi-api-keys-authentication.md) — `reviewed`
-- [Get Market Orderbook source summary, refreshed](wiki/source-summaries/SRC-0041-get-market-orderbook-v2.md) — `reviewed`
+- [Get Market Orderbook source summary, refreshed](wiki/source-summaries/SRC-0041-get-market-orderbook-v2.md) — `superseded`
 - [API Environments and Endpoints source summary](wiki/source-summaries/SRC-0042-api-environments-and-endpoints.md) — `reviewed`
 - [Generate API Key source summary](wiki/source-summaries/SRC-0043-generate-api-key.md) — `reviewed`
 - [Get API Keys source summary](wiki/source-summaries/SRC-0044-get-api-keys.md) — `reviewed`
-- [Quick Start: Market Data source summary](wiki/source-summaries/SRC-0045-quick-start-market-data.md) — `reviewed`
+- [Quick Start: Market Data source summary](wiki/source-summaries/SRC-0045-quick-start-market-data.md) — `superseded`
 
 - [Polymarket US API Introduction](wiki/source-summaries/SRC-0046-polymarket-us-introduction.md) — `reviewed`
 - [Polymarket US Authentication](wiki/source-summaries/SRC-0047-polymarket-us-authentication.md) — `reviewed`
 - [Polymarket US Events and Markets](wiki/source-summaries/SRC-0048-polymarket-us-events-and-markets.md) — `reviewed`
-- [Polymarket US Get Market Book](wiki/source-summaries/SRC-0049-polymarket-us-get-market-book.md) — `reviewed`
+- [Polymarket US Get Market Book](wiki/source-summaries/SRC-0049-polymarket-us-get-market-book.md) — `superseded`
+
+- [Polymarket US Orders & Trading](wiki/source-summaries/SRC-0050-polymarket-us-orders-and-trading.md) — `reviewed`
+- [Polymarket US Prices & Market Data](wiki/source-summaries/SRC-0051-polymarket-us-prices-and-market-data.md) — `reviewed`
+- [Polymarket US Create Order](wiki/source-summaries/SRC-0052-polymarket-us-create-order.md) — `reviewed`
+- [Polymarket US Get Order](wiki/source-summaries/SRC-0053-polymarket-us-get-order.md) — `reviewed`
+- [Polymarket US Cancel Order](wiki/source-summaries/SRC-0054-polymarket-us-cancel-order.md) — `reviewed`
+- [Polymarket US Fee Schedule](wiki/source-summaries/SRC-0055-polymarket-us-fee-schedule.md) — `superseded`
+- [Polymarket US Fractional Contracts](wiki/source-summaries/SRC-0056-polymarket-us-fractional-contracts.md) — `reviewed`
+- [Kalshi Create Order (V2), October 2026 capture](wiki/source-summaries/SRC-0057-kalshi-create-order-v2-2026-10-14.md) — `reviewed`
+- [Kalshi Fee Rounding, October 2026 capture](wiki/source-summaries/SRC-0058-kalshi-fee-rounding-2026-10-14.md) — `reviewed`
+- [Kalshi Cancel Order (V2)](wiki/source-summaries/SRC-0059-kalshi-cancel-order-v2.md) — `reviewed`
+
+- [Polymarket US Institutional Market Data Stream](wiki/source-summaries/SRC-0060-polymarket-us-institutional-market-data-stream.md) — `reviewed`
+- [Polymarket US Institutional Reference Data](wiki/source-summaries/SRC-0061-polymarket-us-institutional-reference-data.md) — `reviewed`
+- [Polymarket US Institutional Streaming Authentication](wiki/source-summaries/SRC-0062-polymarket-us-institutional-stream-authentication.md) — `reviewed`
+- [Polymarket US Data Guide Overview](wiki/source-summaries/SRC-0063-polymarket-us-data-guide-overview.md) — `reviewed`
+- [Polymarket US Drop Copy Stream](wiki/source-summaries/SRC-0064-polymarket-us-institutional-dropcopy-state.md) — `reviewed`
+- [Polymarket US Institutional List Instruments](wiki/source-summaries/SRC-0065-polymarket-us-institutional-list-instruments.md) — `reviewed`
+- [Polymarket US Institutional Streaming Best Practices](wiki/source-summaries/SRC-0066-polymarket-us-institutional-streaming-best-practices.md) — `reviewed`
+- [Polymarket US Institutional Asset Naming Conventions](wiki/source-summaries/SRC-0067-polymarket-us-institutional-asset-naming.md) — `reviewed`
+- [Polymarket US Retail Markets WebSocket](wiki/source-summaries/SRC-0068-polymarket-us-retail-markets-websocket.md) — `reviewed`
+- [Kalshi Orderbook Updates, December 2026 capture](wiki/source-summaries/SRC-0069-kalshi-orderbook-updates-2026-12-03.md) — `reviewed`
+- [Kalshi Get Markets](wiki/source-summaries/SRC-0070-kalshi-get-markets.md) — `reviewed`
+- [Kalshi Market and Event Lifecycle Channel](wiki/source-summaries/SRC-0071-kalshi-market-and-event-lifecycle-channel.md) — `reviewed`
+- [Kalshi Multivariate Market Lifecycle Channel](wiki/source-summaries/SRC-0072-kalshi-multivariate-market-lifecycle-channel.md) — `reviewed`
+- [Kalshi Cover Market Lifecycle Channel](wiki/source-summaries/SRC-0073-kalshi-cover-market-lifecycle-channel.md) — `reviewed`
+- [Kalshi WebSocket Quick Start](wiki/source-summaries/SRC-0074-kalshi-websocket-quick-start.md) — `reviewed`
+- [Kalshi Targets and Milestones](wiki/source-summaries/SRC-0075-kalshi-targets-and-milestones.md) — `reviewed`
+- [Kalshi Get Market Orderbook, December 2026 capture](wiki/source-summaries/SRC-0076-kalshi-market-orderbook-2026-12-03.md) — `reviewed`
+- [Kalshi Historical Data, December 2026 capture](wiki/source-summaries/SRC-0077-kalshi-historical-data-2026-12-03.md) — `reviewed`
+- [Kalshi Market Lifecycle, December 2026 capture](wiki/source-summaries/SRC-0078-kalshi-market-lifecycle-2026-12-03.md) — `reviewed`
+
+- [Polymarket US Fee Schedule, December 2026 capture](wiki/source-summaries/SRC-0079-polymarket-us-fee-schedule-2026-12-03.md) — `reviewed`
+- [Polymarket US Retail WebSocket Overview](wiki/source-summaries/SRC-0080-polymarket-us-retail-websocket-overview.md) — `reviewed`
+- [Polymarket US API Changelog](wiki/source-summaries/SRC-0081-polymarket-us-changelog.md) — `reviewed`
+- [Kalshi Rate Limits and Tiers, December 2026 capture](wiki/source-summaries/SRC-0082-kalshi-rate-limits-2026-12-03.md) — `reviewed`
+- [Kalshi API Changelog](wiki/source-summaries/SRC-0083-kalshi-api-changelog.md) — `reviewed`
+- [Kalshi Developer Agreement v1.1](wiki/source-summaries/SRC-0084-kalshi-developer-agreement.md) — `reviewed`
+- [Kalshi Data Terms of Service](wiki/source-summaries/SRC-0085-kalshi-data-terms-of-service.md) — `reviewed`
+- [Polymarket US Exchange Rulebook, September 30, 2026](wiki/source-summaries/SRC-0086-polymarket-us-exchange-rulebook-2026-09-30.md) — `reviewed`
+- [QC Tech Polymarket App Terms and Conditions](wiki/source-summaries/SRC-0087-polymarket-us-tech-app-terms.md) — `reviewed`
+
+- [Polymarket US Institutional gRPC Overview](wiki/source-summaries/SRC-0088-polymarket-us-institutional-grpc-overview.md) — `reviewed`
+- [Polymarket US Get Market by Slug](wiki/source-summaries/SRC-0089-polymarket-us-get-market-by-slug.md) — `reviewed`
+- [Polymarket US Get Event by Slug](wiki/source-summaries/SRC-0090-polymarket-us-get-event-by-slug.md) — `reviewed`
+- [Polymarket US Get Market Book, December 2026 capture](wiki/source-summaries/SRC-0091-polymarket-us-get-market-book-2026-12-03.md) — `reviewed`
+- [Kalshi Get Market, December 2026 capture](wiki/source-summaries/SRC-0092-kalshi-get-market-2026-12-03.md) — `reviewed`
+- [Kalshi Quick Start Market Data, December 2026 capture](wiki/source-summaries/SRC-0093-kalshi-quick-start-market-data-2026-12-03.md) — `reviewed`
+
+- [Polymarket US Individual Participant Agreement](wiki/source-summaries/SRC-0094-polymarket-us-individual-participant-agreement.md) — `reviewed`
+- [Polymarket US Entity Participant Agreement](wiki/source-summaries/SRC-0095-polymarket-us-entity-participant-agreement.md) — `reviewed`
+
+- [KalshiEX DEBTSIZE Contract Amendment Filing](wiki/source-summaries/SRC-0096-kalshi-debtsize-contract-amendment.md) — `reviewed`
 
 ## Synthesis Pages
 
@@ -135,6 +241,11 @@ Minimal landing page for the research wiki.
 ## Processes
 
 - [Source Ingestion Process](wiki/source-ingestion.md)
+
+## Architecture plans
+
+- [Market discovery and sizing — high-level design](wiki/architecture/market-discovery-hld.md) — `review-required`
+- [Market discovery and sizing — low-level design](wiki/architecture/market-discovery-lld.md) — `review-required`
 
 ## Context Packs
 

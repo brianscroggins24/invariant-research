@@ -5,6 +5,16 @@ pages:
     title: Source Ingestion Process
     page_type: process
     status: reviewed
+  - page_id: PROCESS-0002
+    path: wiki/architecture/market-discovery-hld.md
+    title: Market Discovery and Sizing — High-Level Design
+    page_type: process
+    status: review-required
+  - page_id: PROCESS-0003
+    path: wiki/architecture/market-discovery-lld.md
+    title: Market Discovery and Sizing — Low-Level Design
+    page_type: process
+    status: review-required
   - page_id: SOURCE-SUMMARY-0001
     path: wiki/source-summaries/SRC-0001-karpathy-llm-wiki.md
     title: LLM Wiki
@@ -106,7 +116,7 @@ pages:
     path: wiki/source-summaries/SRC-0021-get-market.md
     title: Get Market
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0021
     path: wiki/source-summaries/SRC-0022-get-market-orderbook.md
@@ -130,7 +140,7 @@ pages:
     path: wiki/source-summaries/SRC-0025-create-order-v2.md
     title: Create Order (V2)
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0025
     path: wiki/source-summaries/SRC-0026-websocket-connection.md
@@ -142,7 +152,7 @@ pages:
     path: wiki/source-summaries/SRC-0027-orderbook-updates.md
     title: Orderbook Updates
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0027
     path: wiki/source-summaries/SRC-0028-get-series-fee-changes.md
@@ -160,13 +170,13 @@ pages:
     path: wiki/source-summaries/SRC-0030-fee-rounding.md
     title: Fee Rounding
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0030
     path: wiki/source-summaries/SRC-0031-market-lifecycle.md
     title: Market Lifecycle
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0031
     path: wiki/source-summaries/SRC-0032-market-settlement.md
@@ -178,13 +188,13 @@ pages:
     path: wiki/source-summaries/SRC-0033-historical-data.md
     title: Historical Data
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0033
     path: wiki/source-summaries/SRC-0034-rate-limits-and-tiers.md
     title: Rate Limits and Tiers
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: CONCEPT-0001
     path: wiki/concepts/market-relationship-taxonomy.md
@@ -286,7 +296,7 @@ pages:
     path: wiki/source-summaries/SRC-0041-get-market-orderbook-v2.md
     title: Get Market Orderbook
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0041
     path: wiki/source-summaries/SRC-0042-api-environments-and-endpoints.md
@@ -310,7 +320,7 @@ pages:
     path: wiki/source-summaries/SRC-0045-quick-start-market-data.md
     title: "Quick Start: Market Data"
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0045
     path: wiki/source-summaries/SRC-0046-polymarket-us-introduction.md
@@ -334,10 +344,292 @@ pages:
     path: wiki/source-summaries/SRC-0049-polymarket-us-get-market-book.md
     title: Polymarket US Get Market Book
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: PLATFORM-0003
     path: wiki/platforms/polymarket-us.md
     title: Polymarket US
     page_type: platform
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0049
+    path: wiki/source-summaries/SRC-0050-polymarket-us-orders-and-trading.md
+    title: "Polymarket US Orders & Trading"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0050
+    path: wiki/source-summaries/SRC-0051-polymarket-us-prices-and-market-data.md
+    title: "Polymarket US Prices & Market Data"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0051
+    path: wiki/source-summaries/SRC-0052-polymarket-us-create-order.md
+    title: "Polymarket US Create Order"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0052
+    path: wiki/source-summaries/SRC-0053-polymarket-us-get-order.md
+    title: "Polymarket US Get Order"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0053
+    path: wiki/source-summaries/SRC-0054-polymarket-us-cancel-order.md
+    title: "Polymarket US Cancel Order"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0054
+    path: wiki/source-summaries/SRC-0055-polymarket-us-fee-schedule.md
+    title: "Polymarket US Fee Schedule"
+    page_type: source-summary
+    status: superseded
+
+  - page_id: SOURCE-SUMMARY-0055
+    path: wiki/source-summaries/SRC-0056-polymarket-us-fractional-contracts.md
+    title: "Polymarket US Fractional Contracts"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0056
+    path: wiki/source-summaries/SRC-0057-kalshi-create-order-v2-2026-10-14.md
+    title: "Kalshi Create Order (V2), October 2026 capture"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0057
+    path: wiki/source-summaries/SRC-0058-kalshi-fee-rounding-2026-10-14.md
+    title: "Kalshi Fee Rounding, October 2026 capture"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0058
+    path: wiki/source-summaries/SRC-0059-kalshi-cancel-order-v2.md
+    title: "Kalshi Cancel Order (V2)"
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0059
+    path: wiki/source-summaries/SRC-0060-polymarket-us-institutional-market-data-stream.md
+    title: Polymarket US Institutional Market Data Stream
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0060
+    path: wiki/source-summaries/SRC-0061-polymarket-us-institutional-reference-data.md
+    title: Polymarket US Institutional Reference Data
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0061
+    path: wiki/source-summaries/SRC-0062-polymarket-us-institutional-stream-authentication.md
+    title: Polymarket US Institutional Streaming Authentication
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0062
+    path: wiki/source-summaries/SRC-0063-polymarket-us-data-guide-overview.md
+    title: Polymarket US Data Guide Overview
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0063
+    path: wiki/source-summaries/SRC-0064-polymarket-us-institutional-dropcopy-state.md
+    title: Polymarket US Drop Copy Stream
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0064
+    path: wiki/source-summaries/SRC-0065-polymarket-us-institutional-list-instruments.md
+    title: Polymarket US Institutional List Instruments
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0065
+    path: wiki/source-summaries/SRC-0066-polymarket-us-institutional-streaming-best-practices.md
+    title: Polymarket US Institutional Streaming Best Practices
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0066
+    path: wiki/source-summaries/SRC-0067-polymarket-us-institutional-asset-naming.md
+    title: Polymarket US Institutional Asset Naming Conventions
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0067
+    path: wiki/source-summaries/SRC-0068-polymarket-us-retail-markets-websocket.md
+    title: Polymarket US Retail Markets WebSocket
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0068
+    path: wiki/source-summaries/SRC-0069-kalshi-orderbook-updates-2026-12-03.md
+    title: Kalshi Orderbook Updates, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0069
+    path: wiki/source-summaries/SRC-0070-kalshi-get-markets.md
+    title: Kalshi Get Markets
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0070
+    path: wiki/source-summaries/SRC-0071-kalshi-market-and-event-lifecycle-channel.md
+    title: Kalshi Market and Event Lifecycle Channel
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0071
+    path: wiki/source-summaries/SRC-0072-kalshi-multivariate-market-lifecycle-channel.md
+    title: Kalshi Multivariate Market Lifecycle Channel
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0072
+    path: wiki/source-summaries/SRC-0073-kalshi-cover-market-lifecycle-channel.md
+    title: Kalshi Cover Market Lifecycle Channel
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0073
+    path: wiki/source-summaries/SRC-0074-kalshi-websocket-quick-start.md
+    title: Kalshi WebSocket Quick Start
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0074
+    path: wiki/source-summaries/SRC-0075-kalshi-targets-and-milestones.md
+    title: Kalshi Targets and Milestones
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0075
+    path: wiki/source-summaries/SRC-0076-kalshi-market-orderbook-2026-12-03.md
+    title: Kalshi Get Market Orderbook, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0076
+    path: wiki/source-summaries/SRC-0077-kalshi-historical-data-2026-12-03.md
+    title: Kalshi Historical Data, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0077
+    path: wiki/source-summaries/SRC-0078-kalshi-market-lifecycle-2026-12-03.md
+    title: Kalshi Market Lifecycle, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0078
+    path: wiki/source-summaries/SRC-0079-polymarket-us-fee-schedule-2026-12-03.md
+    title: Polymarket US Fee Schedule, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0079
+    path: wiki/source-summaries/SRC-0080-polymarket-us-retail-websocket-overview.md
+    title: Polymarket US Retail WebSocket Overview
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0080
+    path: wiki/source-summaries/SRC-0081-polymarket-us-changelog.md
+    title: Polymarket US API Changelog
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0081
+    path: wiki/source-summaries/SRC-0082-kalshi-rate-limits-2026-12-03.md
+    title: Kalshi Rate Limits and Tiers, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0082
+    path: wiki/source-summaries/SRC-0083-kalshi-api-changelog.md
+    title: Kalshi API Changelog
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0083
+    path: wiki/source-summaries/SRC-0084-kalshi-developer-agreement.md
+    title: Kalshi Developer Agreement v1.1
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0084
+    path: wiki/source-summaries/SRC-0085-kalshi-data-terms-of-service.md
+    title: Kalshi Data Terms of Service
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0085
+    path: wiki/source-summaries/SRC-0086-polymarket-us-exchange-rulebook-2026-09-30.md
+    title: Polymarket US Exchange Rulebook, September 30, 2026
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0086
+    path: wiki/source-summaries/SRC-0087-polymarket-us-tech-app-terms.md
+    title: QC Tech Polymarket App Terms and Conditions
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0087
+    path: wiki/source-summaries/SRC-0088-polymarket-us-institutional-grpc-overview.md
+    title: Polymarket US Institutional gRPC Overview
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0088
+    path: wiki/source-summaries/SRC-0089-polymarket-us-get-market-by-slug.md
+    title: Polymarket US Get Market by Slug
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0089
+    path: wiki/source-summaries/SRC-0090-polymarket-us-get-event-by-slug.md
+    title: Polymarket US Get Event by Slug
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0090
+    path: wiki/source-summaries/SRC-0091-polymarket-us-get-market-book-2026-12-03.md
+    title: Polymarket US Get Market Book, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0091
+    path: wiki/source-summaries/SRC-0092-kalshi-get-market-2026-12-03.md
+    title: Kalshi Get Market, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0092
+    path: wiki/source-summaries/SRC-0093-kalshi-quick-start-market-data-2026-12-03.md
+    title: Kalshi Quick Start Market Data, December 2026 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0093
+    path: wiki/source-summaries/SRC-0094-polymarket-us-individual-participant-agreement.md
+    title: Polymarket US Individual Participant Agreement
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0094
+    path: wiki/source-summaries/SRC-0095-polymarket-us-entity-participant-agreement.md
+    title: Polymarket US Entity Participant Agreement
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0095
+    path: wiki/source-summaries/SRC-0096-kalshi-debtsize-contract-amendment.md
+    title: KalshiEX DEBTSIZE Contract Amendment Filing
+    page_type: source-summary
     status: reviewed

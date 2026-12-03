@@ -2,7 +2,7 @@
 page_id: SOURCE-SUMMARY-0048
 title: Polymarket US Get Market Book
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-09-07
 updated_at: 2026-09-09
 source_id: SRC-0049

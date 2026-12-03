@@ -13,7 +13,7 @@ sources:
   - SRC-0008
   - SRC-0019
   - SRC-0020
-  - SRC-0021
+  - SRC-0092
 related_pages:
   - CONCEPT-0002
   - CONCEPT-0003
@@ -38,7 +38,7 @@ Define the logical relationships that may exist among prediction-market proposit
 
 - `SRC-0003` frames arbitrage discovery as a dependency problem over conditions and related markets, not as a simple single-market price check. [CLM-0005] [CLM-0006] [CLM-0011] [CLM-0012]
 - `SRC-0005` formalizes feasible payoff vectors and the marginal polytope for outcome spaces defined by integer programs. [CLM-0024] [CLM-0025]
-- `SRC-0007` through `SRC-0021` show that Polymarket and Kalshi do not use the same entity vocabulary. Polymarket speaks in terms of markets, conditions, and outcome tokens; Kalshi uses series, events, and markets. [CLM-0045] [CLM-0046] [CLM-0048] [CLM-0049] [CLM-0080] [CLM-0082] [CLM-0085]
+- `SRC-0007`, `SRC-0019`, `SRC-0020`, and `SRC-0092` show that Polymarket and Kalshi do not use the same entity vocabulary. Polymarket speaks in terms of markets, conditions, and outcome tokens; Kalshi uses series, events, and markets. [CLM-0045] [CLM-0046] [CLM-0048] [CLM-0049] [CLM-0080] [CLM-0082] [CLM-0085]
 - `SRC-0004` reuses these ideas as practitioner interpretation. It is useful context, but it is not primary evidence for the underlying theory. [CLM-0014] [CLM-0015] [CLM-0016] [CLM-0021] [CLM-0022] [CLM-0023]
 
 ## Propositions, Outcomes, Markets, and Contracts
@@ -112,6 +112,8 @@ Define the logical relationships that may exist among prediction-market proposit
 
 ## Platform Terminology Caveats
 
+For discovery research, see the venue notes on [Kalshi milestones and event tickers](../platforms/kalshi.md#native-grouping-and-metadata) and [Polymarket US event, series and instrument identifiers](../platforms/polymarket-us.md#native-grouping-and-rule-metadata). Native grouping does not establish a logical relationship.
+
 - Polymarket terms: market, condition, outcome token, YES/NO, CLOB. [CLM-0045] [CLM-0046] [CLM-0048] [CLM-0051]
 - Kalshi terms: series, event, market, YES/NO contract, fixed-point fields, fee and rate-limit metadata. [CLM-0080] [CLM-0082] [CLM-0085] [CLM-0086]
 - Kalshi's event schema includes an explicit `mutually_exclusive` flag, so exclusivity can be stated directly by the venue. [CLM-0084]
@@ -137,4 +139,4 @@ Define the logical relationships that may exist among prediction-market proposit
 - `SRC-0003`: [CLM-0005], [CLM-0006], [CLM-0011], [CLM-0012], [CLM-0013]
 - `SRC-0004` practitioner interpretation only: [CLM-0014], [CLM-0015], [CLM-0016], [CLM-0021], [CLM-0022], [CLM-0023]
 - `SRC-0005`: [CLM-0024], [CLM-0025], [CLM-0026], [CLM-0027], [CLM-0031]
-- `SRC-0007` through `SRC-0021`: [CLM-0045], [CLM-0046], [CLM-0048], [CLM-0049], [CLM-0050], [CLM-0051], [CLM-0080], [CLM-0082], [CLM-0084], [CLM-0085], [CLM-0086]
+- `SRC-0007`, `SRC-0019`, `SRC-0020`, and `SRC-0092`: [CLM-0045], [CLM-0046], [CLM-0048], [CLM-0049], [CLM-0050], [CLM-0051], [CLM-0080], [CLM-0082], [CLM-0084], [CLM-0085], [CLM-0086]

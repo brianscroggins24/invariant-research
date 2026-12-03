@@ -382,9 +382,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0092
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0022
@@ -458,9 +458,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0057
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0026
@@ -496,9 +496,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0069
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0028
@@ -553,9 +553,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0058
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0031
@@ -572,9 +572,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0078
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0032
@@ -610,9 +610,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0077
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0034
@@ -629,9 +629,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0082
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0035
@@ -772,9 +772,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0022
-    superseded_by:
+    superseded_by: SRC-0076
     notes: Exact Markdown refresh of the official Kalshi order-book endpoint. Compared with SRC-0022, embedded OpenAPI marker 3.29.0 replaces 3.22.0 and the optional error service field is no longer documented; all other captured endpoint semantics are unchanged.
 
   - source_id: SRC-0042
@@ -848,9 +848,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0093
     notes: Exact official Markdown capture of a tutorial-style guide. No explicit publication or page-update date was present. Its public unauthenticated order-book guidance conflicts with active SRC-0041 operation-level security and must remain unresolved.
 
   - source_id: SRC-0046
@@ -924,7 +924,983 @@ sources:
     version: 1
     language: en
     authority: primary-platform
+    status: superseded
+    supersedes:
+    superseded_by: SRC-0091
+    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.
+
+  - source_id: SRC-0050
+    title: "Polymarket US Orders & Trading"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/concepts/orders
+    local_path: raw/sources/SRC-0050-polymarket-us-orders-and-trading.md
+    content_hash: 5b14ddc46f49241d2aee6c5e4fec14f8b7c26ebcf5449970706754c841008bad
+    version: 1
+    language: en
+    authority: primary-platform
     status: active
     supersedes:
     superseded_by:
-    notes: Exact official Markdown export captured through the canonical URL plus .md. No explicit publication/update date. Complete artifact inspected and capture gate passed. Retail US surface; not international CLOB or institutional equivalence.
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/concepts/orders.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0051
+    title: "Polymarket US Prices & Market Data"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/concepts/market-data
+    local_path: raw/sources/SRC-0051-polymarket-us-prices-and-market-data.md
+    content_hash: 6a1ea5a7e8da1ba072f2b9856224727b0cc2b713f5bdc1887329eee5150dd7f0
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/concepts/market-data.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0052
+    title: "Polymarket US Create Order"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/api-reference/orders/create-order
+    local_path: raw/sources/SRC-0052-polymarket-us-create-order.md
+    content_hash: a4522215dc4c588dd8be7902f223b77e91313c82a32b42f9ca5d32299a26aad8
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/api-reference/orders/create-order.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0053
+    title: "Polymarket US Get Order"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/api-reference/orders/get-order
+    local_path: raw/sources/SRC-0053-polymarket-us-get-order.md
+    content_hash: 33176b4a37ad6ab08cf91c3fa18bf1d761d3111b6b83f5b66f1c8ff9c2fc93b9
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/api-reference/orders/get-order.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0054
+    title: "Polymarket US Cancel Order"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/api-reference/orders/cancel-order
+    local_path: raw/sources/SRC-0054-polymarket-us-cancel-order.md
+    content_hash: a7e222d352ab655cfe6411d8341fb4b56fcb48b6081a3bf861ce0be2340b0dbc
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/api-reference/orders/cancel-order.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0055
+    title: "Polymarket US Fee Schedule"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/fees
+    local_path: raw/sources/SRC-0055-polymarket-us-fee-schedule.md
+    content_hash: 6238db420a89c8602c4773be626116f0ef63a3b2a4835b79dfc2243ded4cb8a3
+    version: 1
+    language: en
+    authority: primary-platform
+    status: superseded
+    supersedes:
+    superseded_by: SRC-0079
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/fees.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0056
+    title: "Polymarket US Fractional Contracts"
+    source_type: official-documentation
+    authors:
+      - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.polymarket.us/learn/trading/basics/fractional-shares
+    local_path: raw/sources/SRC-0056-polymarket-us-fractional-contracts.md
+    content_hash: a884f08f93aaf9ddc33155edb0a2c201c90b8d1f5ace98c55bcdc39563cf792f
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.polymarket.us/learn/trading/basics/fractional-shares.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0057
+    title: "Kalshi Create Order (V2), October 2026 capture"
+    source_type: official-documentation
+    authors:
+      - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.kalshi.com/api-reference/orders/create-order-v2
+    local_path: raw/sources/SRC-0057-kalshi-create-order-v2-2026-10-14.md
+    content_hash: 48105893f53ca9e2e340fe34cadfaa659d38d792ab2470b57e2f53036e5d15d8
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0025
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.kalshi.com/api-reference/orders/create-order-v2.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence. Version 2 of SRC-0025; raw history preserved. Lifecycle and reciprocal supersession are recorded in the registry."
+
+  - source_id: SRC-0058
+    title: "Kalshi Fee Rounding, October 2026 capture"
+    source_type: official-documentation
+    authors:
+      - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.kalshi.com/getting_started/fee_rounding
+    local_path: raw/sources/SRC-0058-kalshi-fee-rounding-2026-10-14.md
+    content_hash: 0e75e087de5e90897e59a19a13ccb5d554a417177a28fc3a9a05fee18152f669
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0030
+    superseded_by:
+    notes: "Exact official Markdown export captured from https://docs.kalshi.com/getting_started/fee_rounding.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence. Version 2 of SRC-0030; raw history preserved. Lifecycle and reciprocal supersession are recorded in the registry."
+
+  - source_id: SRC-0059
+    title: "Kalshi Cancel Order (V2)"
+    source_type: official-documentation
+    authors:
+      - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: 2026-10-14
+    original_location: https://docs.kalshi.com/api-reference/orders/cancel-order-v2.md
+    local_path: raw/sources/SRC-0059-kalshi-cancel-order-v2.md
+    content_hash: a455b33a87c917ca22954b4d7fdb655b9ab49b17cfe1310bb556ab8991da4404
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: "First repository capture of this cancellation page; artifact revision is distinct from the API generation in the title. Exact official Markdown export retrieved from original_location, consistent with existing Kalshi export records. Complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
+
+  - source_id: SRC-0060
+    title: Polymarket US Institutional Market Data Stream
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/streaming-endpoints/market-data-stream.md
+    local_path: raw/sources/SRC-0060-polymarket-us-institutional-market-data-stream.md
+    content_hash: e44cc8582b29f8bc18ac34b7ac3c3a905cf988a4d4f49ceee684d276dda98c09
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0061
+    title: Polymarket US Institutional Reference Data
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/data-guide/reference-data.md
+    local_path: raw/sources/SRC-0061-polymarket-us-institutional-reference-data.md
+    content_hash: 634c20a37289080b76d254442ce631144f5f308809775178295adecf28b31149
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0062
+    title: Polymarket US Institutional Streaming Authentication
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/streaming-endpoints/authentication.md
+    local_path: raw/sources/SRC-0062-polymarket-us-institutional-stream-authentication.md
+    content_hash: a74710b22517a8b32234cd3686af1a8eec7598f94c40a8cd1e14ff84be218c66
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0063
+    title: Polymarket US Data Guide Overview
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/data-guide/overview.md
+    local_path: raw/sources/SRC-0063-polymarket-us-data-guide-overview.md
+    content_hash: bd34e4ab3e6b7f49c6cb03afb420ea274ac062ee84c902fa3188b8b05397b14a
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0064
+    title: Polymarket US Drop Copy Stream
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/streaming-endpoints/dropcopy-stream.md
+    local_path: raw/sources/SRC-0064-polymarket-us-institutional-dropcopy-state.md
+    content_hash: a5a528d17f9827726a43648b4105eebec0e71ac376cbea0d967f408637f4fdc4
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0065
+    title: Polymarket US Institutional List Instruments
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/referencedata/list-instruments.md
+    local_path: raw/sources/SRC-0065-polymarket-us-institutional-list-instruments.md
+    content_hash: 5d2162a2ad5a270411a5c42c9451eaab00d027145e2879d3d3c469f9f90b53e4
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0066
+    title: Polymarket US Institutional Streaming Best Practices
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/streaming-endpoints/streaming-best-practices.md
+    local_path: raw/sources/SRC-0066-polymarket-us-institutional-streaming-best-practices.md
+    content_hash: d46e9fcb840348ef635c704ff00597e41cd33430a1729465da138133374008cb
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0067
+    title: Polymarket US Institutional Asset Naming Conventions
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/data-guide/asset-naming-conventions.md
+    local_path: raw/sources/SRC-0067-polymarket-us-institutional-asset-naming.md
+    content_hash: 0434547ec5ef121a7e53896cf467625d9429007fea489453ba72a08c4b207166
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0068
+    title: Polymarket US Retail Markets WebSocket
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/websocket/markets.md
+    local_path: raw/sources/SRC-0068-polymarket-us-retail-markets-websocket.md
+    content_hash: e320f5338459a8508ed33c90c035d65eb8c9c22b258e9a96090b9473dbc231a0
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0069
+    title: Kalshi Orderbook Updates, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/websockets/orderbook-updates.md
+    local_path: raw/sources/SRC-0069-kalshi-orderbook-updates-2026-12-03.md
+    content_hash: babc73b613e647346349fc197f460a57993cd9ae4283eb26a42ee3d558142e57
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0027
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0027. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0070
+    title: Kalshi Get Markets
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/api-reference/market/get-markets.md
+    local_path: raw/sources/SRC-0070-kalshi-get-markets.md
+    content_hash: 64c9f1b97bf8783b93dd4d18c9709236c6ab4c8ea2c505a65c15115bf54bb6f9
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0071
+    title: Kalshi Market and Event Lifecycle Channel
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/websockets/market-and-event-lifecycle.md
+    local_path: raw/sources/SRC-0071-kalshi-market-and-event-lifecycle-channel.md
+    content_hash: '0795c75f787aec35d6b6d949f77c99efebf4f944a1911e973062b6f4ddca1356'
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0072
+    title: Kalshi Multivariate Market Lifecycle Channel
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/websockets/multivariate-market-and-event-lifecycle.md
+    local_path: raw/sources/SRC-0072-kalshi-multivariate-market-lifecycle-channel.md
+    content_hash: 68ea5d2b1f718ae9927da9e6b54aca86c98dde1be1537c5a509a0adff8999611
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0073
+    title: Kalshi Cover Market Lifecycle Channel
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/websockets/cover-market-and-event-lifecycle.md
+    local_path: raw/sources/SRC-0073-kalshi-cover-market-lifecycle-channel.md
+    content_hash: cd6ecb7d74c49e16e62e43fd5f213e82062d4a34b73fc0e06fb323d33549717a
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0074
+    title: Kalshi WebSocket Quick Start
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/quick_start_websockets.md
+    local_path: raw/sources/SRC-0074-kalshi-websocket-quick-start.md
+    content_hash: e323c48372cb719d392c9a4e867450d93eaf2b005f6da419ebb9254934f15ad5
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0075
+    title: Kalshi Targets and Milestones
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/targets_and_milestones.md
+    local_path: raw/sources/SRC-0075-kalshi-targets-and-milestones.md
+    content_hash: ec9cd9fe413b686be82348e112860f908c5dd85e5d048fe585ac009c1167be76
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0076
+    title: Kalshi Get Market Orderbook, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/api-reference/market/get-market-orderbook.md
+    local_path: raw/sources/SRC-0076-kalshi-market-orderbook-2026-12-03.md
+    content_hash: 885da96d62959da99e80ce3ef19237546cfd52330ff99b7a6ec43ac199e80b64
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0041
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0041. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0077
+    title: Kalshi Historical Data, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/historical_data.md
+    local_path: raw/sources/SRC-0077-kalshi-historical-data-2026-12-03.md
+    content_hash: 14071b2060a0e71a05909a0bea8db53c1d9407a5e07954b3e6ebe1e904feeca2
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0033
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0033. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0078
+    title: Kalshi Market Lifecycle, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/market_lifecycle.md
+    local_path: raw/sources/SRC-0078-kalshi-market-lifecycle-2026-12-03.md
+    content_hash: c1db2c001c7784ff5aeebbdf263068b83de2221cb3bbca6c204b9e4102d61e68
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0031
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0031. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0079
+    title: Polymarket US Fee Schedule, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/fees.md
+    local_path: raw/sources/SRC-0079-polymarket-us-fee-schedule-2026-12-03.md
+    content_hash: 646fe1977da03ee9828fd7acb02ae46b8d1d593710d9a07e02de745d2b546852
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0055
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0055. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0080
+    title: Polymarket US Retail WebSocket Overview
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/websocket/overview.md
+    local_path: raw/sources/SRC-0080-polymarket-us-retail-websocket-overview.md
+    content_hash: 347ee218215ddd238d6e89818a23cad81c1c1c236274430ce588c2ea399abdc0
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0081
+    title: Polymarket US API Changelog
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/changelog.md
+    local_path: raw/sources/SRC-0081-polymarket-us-changelog.md
+    content_hash: dd44fbf7f69fa0a639303863a3f59038f778f5b3a1775309aa68e2284f954683
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0082
+    title: Kalshi Rate Limits and Tiers, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/rate_limits.md
+    local_path: raw/sources/SRC-0082-kalshi-rate-limits-2026-12-03.md
+    content_hash: 89d3ebd2c87974bb5baa0a7f82aeb59e66315b44ae3914f3a27d1c1bee99c98d
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0034
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0034. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0083
+    title: Kalshi API Changelog
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/changelog.md
+    local_path: raw/sources/SRC-0083-kalshi-api-changelog.md
+    content_hash: bb10d8d5b479949509b01d5c3a609fe6dbe66be9566050750131dac3e5114166
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0084
+    title: Kalshi Developer Agreement v1.1
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://assets.kalshi.com/Kalshi-Developer-Agreement.pdf
+    local_path: raw/sources/SRC-0084-kalshi-developer-agreement.pdf
+    content_hash: 9d3e33685c0f0a88d23895685107975b0745283aac96f8bf7d202f5ae4dc1fa6
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0085
+    title: Kalshi Data Terms of Service
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://kalshi-public-docs.s3.amazonaws.com/kalshi-data-terms-of-service.pdf
+    local_path: raw/sources/SRC-0085-kalshi-data-terms-of-service.pdf
+    content_hash: d19a0f94ffd65aa51eccb80cc8c9a06fb842478c5bf4cbd5a31ec51dd0a3966f
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0086
+    title: Polymarket US Exchange Rulebook, September 30, 2026
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date: '2026-09-30'
+    retrieved_at: '2026-12-03'
+    original_location: https://polymarketexchange.com/files/legal/Polymarket%20US%20Rulebook%20(2026.09.30).pdf
+    local_path: raw/sources/SRC-0086-polymarket-us-exchange-rulebook-2026-09-30.pdf
+    content_hash: 1635f93f6ee65f0daea036f816ec52ff2d85381692e4415c81efa3695c3d43bc
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. Document date is shown on
+      the cover. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0087
+    title: QC Tech Polymarket App Terms and Conditions
+    source_type: official-documentation
+    authors:
+    - QC Tech Limited Liability Company d/b/a Polymarket App
+    organization: QC Tech Limited Liability Company d/b/a Polymarket App
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.google.com/document/d/e/2PACX-1vQfwMiwjnr_5Q2SLjhiSQbHcVAjdAxeiGVjbRcWKE2cJKUjHs2EV4A7TXg7xIhPEUMv-FSUrgfoMN0X/pub?embedded=true
+    local_path: raw/sources/SRC-0087-polymarket-us-tech-app-terms.html
+    content_hash: 8f1bfc538b57ab813f26eb3c69d1fd576c356d5905e5ccc76122dbb9cf9c29e7
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. The official https://polymarket.us/tos page embeds this publisher-controlled Google Docs export. The text labels 2026-10-23 as the effective date, not a publication date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0088
+    title: Polymarket US Institutional gRPC Overview
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/streaming-endpoints/grpc-overview.md
+    local_path: raw/sources/SRC-0088-polymarket-us-institutional-grpc-overview.md
+    content_hash: 13b5eb07570dae49153b463b66ddf8de019eb914df8b328f0344ce67fba73470
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0089
+    title: Polymarket US Get Market by Slug
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/markets/get-market-by-slug.md
+    local_path: raw/sources/SRC-0089-polymarket-us-get-market-by-slug.md
+    content_hash: 225ee918784bf093af9fb84515b6ff4ec9c2939af6c9617d3e57f377619e2a2f
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0090
+    title: Polymarket US Get Event by Slug
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/events/get-event-by-slug.md
+    local_path: raw/sources/SRC-0090-polymarket-us-get-event-by-slug.md
+    content_hash: 8519a8c4ccfa4a48d26dd3c65710a5292f31cc2a93bc340bc43fcea4309ae9f4
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0091
+    title: Polymarket US Get Market Book, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.polymarket.us/api-reference/markets/get-market-book.md
+    local_path: raw/sources/SRC-0091-polymarket-us-get-market-book-2026-12-03.md
+    content_hash: a7067ab36d8372f67f9eae96b8ef177e120b94f33355f85ff7bf49f66d795e29
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0049
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0049. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0092
+    title: Kalshi Get Market, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/api-reference/market/get-market.md
+    local_path: raw/sources/SRC-0092-kalshi-get-market-2026-12-03.md
+    content_hash: 14626ad3548e1169fd1353a5902c2f643d37c3a0b4fe0d495078d286d232e174
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0021
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0021. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0093
+    title: Kalshi Quick Start Market Data, December 2026 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-03'
+    original_location: https://docs.kalshi.com/getting_started/quick_start_market_data.md
+    local_path: raw/sources/SRC-0093-kalshi-quick-start-market-data-2026-12-03.md
+    content_hash: e91dc1d965e25976945c6f8b6fbb72bb01b85a2036ebbb58b134501e0c8571b9
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0045
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.
+      December replacement for SRC-0045. The earlier capture is preserved as historical evidence.
+
+  - source_id: SRC-0094
+    title: Polymarket US Individual Participant Agreement
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date: '2026-08-06'
+    retrieved_at: '2026-12-03'
+    original_location: https://www.polymarketexchange.com/files/legal/Polymarket%20-%20Individual%20Participant%20and%20Clearing%20Member%20Agreement%20(2026.08.06).pdf
+    local_path: raw/sources/SRC-0094-polymarket-us-individual-participant-agreement.pdf
+    content_hash: '06944488d6334af3539f0b99718984feebac6835363dac1c8e8989b4c9cc4993'
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. Document date is shown on
+      the cover. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0095
+    title: Polymarket US Entity Participant Agreement
+    source_type: official-documentation
+    authors:
+    - Polymarket US
+    organization: Polymarket US
+    publication_date: '2026-09-04'
+    retrieved_at: '2026-12-03'
+    original_location: https://www.polymarketexchange.com/files/legal/Polymarket%20-%20Entity%20Participant%20and%20Clearing%20Member%20Agreement%20(2026.09.04).pdf
+    local_path: raw/sources/SRC-0095-polymarket-us-entity-participant-agreement.pdf
+    content_hash: c6975964cff6441cef9c4a699201c01efc1c14c42cef66eca72e9a19c70053a4
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. Document date is shown on
+      the cover. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0096
+    title: KalshiEX DEBTSIZE Contract Amendment Filing
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date: '2026-06-25'
+    retrieved_at: '2026-12-03'
+    original_location: https://www.cftc.gov/filings/orgrules/rules0625267368.pdf
+    local_path: raw/sources/SRC-0096-kalshi-debtsize-contract-amendment.pdf
+    content_hash: dd055450dfbc99cb9c8dfb739cd0f7db287a76342879aba11f63b0f11edd643e
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. Document date is shown on
+      the cover. Captured documentation, not venue runtime verification.

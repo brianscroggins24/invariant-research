@@ -4,7 +4,7 @@ title: Arbitrage and Execution Risk
 page_type: strategy
 status: reviewed
 created_at: 2026-06-28
-updated_at: 2026-06-28
+updated_at: 2026-11-08
 sources:
   - SRC-0003
   - SRC-0004
@@ -13,8 +13,12 @@ sources:
   - SRC-0010
   - SRC-0014
   - SRC-0016
-  - SRC-0031
+  - SRC-0078
   - SRC-0032
+  - SRC-0053
+  - SRC-0054
+  - SRC-0057
+  - SRC-0059
 related_pages:
   - CONCEPT-0001
   - CONCEPT-0002
@@ -22,6 +26,7 @@ related_pages:
   - THEORY-0001
   - PLATFORM-0001
   - PLATFORM-0002
+  - PLATFORM-0003
 tags:
   - arbitrage
   - execution-risk
@@ -33,7 +38,7 @@ tags:
 
 ## Purpose
 
-Connect logical and mathematical arbitrage conditions to the operational requirements for executable, fee-adjusted profit.
+Connect logical and mathematical arbitrage conditions to the operational requirements for executable, fee-adjusted profit. Unless explicitly labeled US, Polymarket references on this page concern the international platform; they do not establish US token, settlement or API behavior.
 
 ## Theoretical Arbitrage
 
@@ -67,6 +72,8 @@ Connect logical and mathematical arbitrage conditions to the operational require
 
 ## Order-Book Depth
 
+The [55¢/42¢ example](../platforms/kalshi.md#book-coverage-and-cross-market-overlap) separates evidence of displayed quote overlap from proof of simultaneous fills. See also [Polymarket US fee evidence](../platforms/polymarket-us.md#fee-evidence-and-effective-periods).
+
 - Depth limits how much of an apparent edge can actually be traded.
 - Polymarket and Kalshi both expose level-wise order-book structure that can be consumed only up to available size. [CLM-0053] [CLM-0067] [CLM-0068] [CLM-0088] [CLM-0089]
 
@@ -84,8 +91,16 @@ Connect logical and mathematical arbitrage conditions to the operational require
 ## Partial Fills
 
 - Partial fills can leave a strategy exposed even when part of it executed successfully.
-- Polymarket and Kalshi both expose order-response fields that can reveal partial execution: Polymarket exposes state that can indicate partial execution, while Kalshi exposes `fill_count` and `remaining_count`. [CLM-0057] [CLM-0096]
+- Polymarket and Kalshi both expose order-response fields that can reveal partial execution: Polymarket exposes state that can indicate partial execution, while Kalshi exposes `fill_count` and `remaining_count`. [CLM-0057] [SRC-0057, CLM-0228]
 - Dedicated Kalshi fill-history payload semantics were outside the approved Phase 2 documentation set.
+
+## Conditional Outcomes Are Not Fill Predictions
+
+Repository interpretation: separating all-fill, partial-fill and failed-leg outcomes helps reveal residual exposure without assigning outcome probabilities. Such cases must be explicit assumptions, not reconstructed venue behavior inferred from a static book. A no-fill result is not necessarily rejection, cancellation, or proof of zero total operational cost.
+
+US order-state documentation distinguishes cumulative fills from remaining quantity and pending cancellation; Kalshi's V2 response distinguishes immediate fills from post-placement remainder and its cancel response identifies canceled remaining quantity. Those local semantics constrain interpretation but do not establish cross-leg ordering, race probabilities, live availability or guaranteed unwinding. [SRC-0053, CLM-0217–0218; SRC-0054, CLM-0220; SRC-0057, CLM-0228; SRC-0059, CLM-0234]
+
+The October 2026 captures were reviewed later, not refreshed. A conditional exposure report is not a prediction, realized portfolio return, risk approval or operational authorization. A complete payoff relationship, applicable fee treatment and trustworthy inputs remain separate dependencies.
 
 ## Multi-Leg Execution
 
@@ -102,7 +117,7 @@ Connect logical and mathematical arbitrage conditions to the operational require
 
 - Polymarket documents atomic settlement of an individual matched trade. [CLM-0054]
 - That does not imply atomic execution across multiple independently submitted orders or arbitrage legs. [CLM-0054]
-- Kalshi’s settlement and lifecycle docs likewise do not establish multi-leg atomicity. [CLM-0113] [CLM-0111]
+- Kalshi’s settlement and lifecycle docs likewise do not establish multi-leg atomicity. [CLM-0113] [CLM-0271]
 
 ## Empirical Findings
 
@@ -147,10 +162,14 @@ Connect logical and mathematical arbitrage conditions to the operational require
 - [Combinatorial Market Making](../theory/combinatorial-market-making.md)
 - [Polymarket](../platforms/polymarket.md)
 - [Kalshi](../platforms/kalshi.md)
+- [Polymarket US](../platforms/polymarket-us.md)
 
 ## Sources and Claims
 
 - `SRC-0003`: [CLM-0005], [CLM-0006], [CLM-0009], [CLM-0010], [CLM-0011], [CLM-0012], [CLM-0013]
 - `SRC-0004` practitioner interpretation only: [CLM-0014], [CLM-0015], [CLM-0016], [CLM-0017], [CLM-0018], [CLM-0019], [CLM-0020], [CLM-0021], [CLM-0022], [CLM-0023]
 - `SRC-0005`: [CLM-0024], [CLM-0026], [CLM-0027], [CLM-0031], [CLM-0033], [CLM-0034]
-- `SRC-0008`, `SRC-0009`, `SRC-0010`, `SRC-0031`, `SRC-0032`: [CLM-0053], [CLM-0054], [CLM-0057], [CLM-0111], [CLM-0113], [CLM-0114]
+- `SRC-0008`, `SRC-0009`, `SRC-0010`, `SRC-0078`, `SRC-0032`: [CLM-0053], [CLM-0054], [CLM-0057], [CLM-0271], [CLM-0113], [CLM-0114]
+
+- `SRC-0053`, `SRC-0054`: [CLM-0217], [CLM-0218], [CLM-0220], US order and cancellation state.
+- `SRC-0057`, `SRC-0059`: [CLM-0228], [CLM-0234], Kalshi placement/cancellation quantities.

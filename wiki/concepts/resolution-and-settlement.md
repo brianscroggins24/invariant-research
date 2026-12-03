@@ -9,7 +9,7 @@ sources:
   - SRC-0008
   - SRC-0010
   - SRC-0011
-  - SRC-0031
+  - SRC-0078
   - SRC-0032
 related_pages:
   - CONCEPT-0001
@@ -33,7 +33,7 @@ Separate outcome determination from settlement, payout, redemption, finalization
 ## Resolution and Determination
 
 - Polymarket resolves markets through the UMA Optimistic Oracle and defined market rules. [CLM-0058] [CLM-0059]
-- Kalshi uses exchange-managed lifecycle terminology, including `determined`, `disputed`, `amended`, and `finalized`. [CLM-0110] [CLM-0111]
+- Kalshi uses exchange-managed lifecycle terminology, including `determined`, `disputed`, `amended`, and `finalized`. [CLM-0110] [CLM-0271]
 - Repository synthesis: resolution is a market-outcome event; it is not the same thing as order matching.
 
 ## Settlement
@@ -50,13 +50,13 @@ Separate outcome determination from settlement, payout, redemption, finalization
 
 ## Finalization
 
-- Kalshi distinguishes `determined` from later `finalized` status. [CLM-0110] [CLM-0111]
+- Kalshi distinguishes `determined` from later `finalized` status. [CLM-0110] [CLM-0271]
 - Repository synthesis: finalization is a later lifecycle state, not a synonym for determination.
 
 ## Cash Availability
 
 - The reviewed Kalshi docs do not guarantee that cash is immediately available at the instant of determination.
-- Read together, `SRC-0031` and `SRC-0032` show that determination, settlement, and finalization are distinct steps. [CLM-0113] [CLM-0114]
+- Read together, `SRC-0078` and `SRC-0032` show that determination, settlement, and finalization are distinct steps. [CLM-0113] [CLM-0114]
 - For Polymarket, the redemption path is explicit, but the settlement of one matched trade is not the same as the completion of a multi-leg strategy. [CLM-0054] [CLM-0060]
 
 ## Order Settlement Versus Market Settlement
@@ -74,7 +74,7 @@ Separate outcome determination from settlement, payout, redemption, finalization
 ## Kalshi Model
 
 - The lifecycle is exchange-managed.
-- `determined`, `disputed`, `amended`, and `finalized` are distinct lifecycle states. [CLM-0110] [CLM-0111]
+- `determined`, `disputed`, `amended`, and `finalized` are distinct lifecycle states. [CLM-0110] [CLM-0271]
 - Settlement is described as automatic resolution with funds transferred, but not as blockchain-based or on-chain. [CLM-0113]
 
 ## Cross-Platform Differences
@@ -86,13 +86,15 @@ Separate outcome determination from settlement, payout, redemption, finalization
 ## Timing Uncertainty
 
 - Polymarket resolution can involve oracle challenge windows. [CLM-0059]
-- Kalshi lifecycle transitions can separate close, determination, dispute, amendment, settlement, and finalization. [CLM-0111] [CLM-0112] [CLM-0113]
+- Kalshi lifecycle transitions can separate close, determination, dispute, amendment, settlement, and finalization. [CLM-0271] [CLM-0112] [CLM-0113]
 - Timing therefore requires venue-specific handling.
 
 ## Mutable Platform Facts
 
+See the venue notes on [Kalshi rule fields and notifications](../platforms/kalshi.md#native-grouping-and-metadata) and [Polymarket US contract modifications](../platforms/polymarket-us.md#native-grouping-and-rule-metadata).
+
 - Polymarket oracle/resolution details and fee behavior are venue-specific and date-sensitive. [CLM-0058] [CLM-0059] [CLM-0076] [CLM-0077]
-- Kalshi lifecycle, fee, and historical-routing behavior are mutable and date-sensitive. [CLM-0110] [CLM-0111] [CLM-0112] [CLM-0115] [CLM-0116] [CLM-0117] [CLM-0118] [CLM-0119]
+- Kalshi lifecycle, fee, and historical-routing behavior are mutable and date-sensitive. [CLM-0110] [CLM-0271] [CLM-0112] [CLM-0115] [CLM-0116] [CLM-0281] [CLM-0282]
 
 ## Open Questions
 
@@ -110,5 +112,5 @@ Separate outcome determination from settlement, payout, redemption, finalization
 ## Sources and Claims
 
 - `SRC-0008`, `SRC-0010`, `SRC-0011`: [CLM-0048], [CLM-0049], [CLM-0050], [CLM-0054], [CLM-0058], [CLM-0059], [CLM-0060]
-- `SRC-0031`: [CLM-0110], [CLM-0111], [CLM-0112]
+- `SRC-0078`: [CLM-0110], [CLM-0271], [CLM-0112]
 - `SRC-0032`: [CLM-0113], [CLM-0114]

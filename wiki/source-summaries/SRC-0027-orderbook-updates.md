@@ -2,7 +2,7 @@
 page_id: SOURCE-SUMMARY-0026
 title: Orderbook Updates
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
 updated_at: 2026-06-27
 source_id: SRC-0027

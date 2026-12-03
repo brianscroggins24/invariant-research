@@ -852,55 +852,55 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0021
-        locator: "Get Market / page description and Market schema"
+      - source_id: SRC-0092
+        locator: "Endpoint description line 7; Market.market_type lines 139–152"
     related_pages:
-      - SOURCE-SUMMARY-0020
-    notes: The prose description emphasizes binary YES/NO markets, while the schema separately permits scalar markets. Downstream modeling should preserve that distinction rather than assuming every Kalshi market is binary.
+      - SOURCE-SUMMARY-0091
+    notes: "The prose description emphasizes binary YES/NO markets, while the schema separately permits scalar markets. Downstream modeling should preserve that distinction rather than assuming every Kalshi market is binary. Unchanged statement revalidated against the December version SRC-0092 of SRC-0021; prior raw evidence retained."
 
   - claim_id: CLM-0086
     statement: Market responses expose YES/NO bid and ask prices and sizes, last price, volume, open interest, settlement timer, status, and price-range metadata.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0021
-        locator: "Get Market / Market schema"
+      - source_id: SRC-0092
+        locator: "Market timer, status, quotes and volume lines 195–253; price ranges lines 392–406"
     related_pages:
-      - SOURCE-SUMMARY-0020
-    notes: Direct schema support.
+      - SOURCE-SUMMARY-0091
+    notes: "Direct schema support. Unchanged statement revalidated against the December version SRC-0092 of SRC-0021; prior raw evidence retained."
 
   - claim_id: CLM-0087
     statement: The market status enum includes `initialized`, `inactive`, `active`, `closed`, `determined`, `disputed`, `amended`, and `finalized`.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0021
-        locator: "Get Market / Market schema `status` enum"
+      - source_id: SRC-0092
+        locator: "Market.status lines 198–209"
     related_pages:
-      - SOURCE-SUMMARY-0020
-    notes: Direct schema support.
+      - SOURCE-SUMMARY-0091
+    notes: "Direct schema support. Unchanged statement revalidated against the December version SRC-0092 of SRC-0021; prior raw evidence retained."
 
   - claim_id: CLM-0088
     statement: Get Market Orderbook returns the current order-book snapshot for a specific market and uses an optional `depth` parameter to limit levels.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "Get Market Orderbook / page description and `depth` parameter"
+      - source_id: SRC-0076
+        locator: "Endpoint description line 7; operation and depth parameter lines 63–85"
     related_pages:
-      - SOURCE-SUMMARY-0040
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0075
+    notes: "Directly stated in the page text. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0089
     statement: The response is `orderbook_fp` with `yes_dollars` and `no_dollars` arrays of `[price_dollars, contract_count_fp]` values, and asks are not returned directly.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "Get Market Orderbook / `OrderbookCountFp` schema"
+      - source_id: SRC-0076
+        locator: "Endpoint description line 7; response, side arrays and price-level schema lines 109–159"
     related_pages:
-      - SOURCE-SUMMARY-0040
-    notes: Direct schema support and page description.
+      - SOURCE-SUMMARY-0075
+    notes: "Direct schema support and page description. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0090
     statement: Kalshi orderbook responses return only YES and NO bids because the opposite-side ask can be derived from binary-market reciprocity.
@@ -951,44 +951,44 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0025
-        locator: "Create Order (V2) / security schemes and CreateOrderV2Request schema"
+      - source_id: SRC-0057
+        locator: "CreateOrderV2 operation security, lines 102–105; required request properties, lines 108–192"
     related_pages:
-      - SOURCE-SUMMARY-0024
-    notes: Direct schema and security support.
+      - SOURCE-SUMMARY-0056
+    notes: "Unchanged semantics rechecked against the 2026-10-14 capture during 2026-11-08 review. Prior provenance SRC-0025 remains in repository history; no runtime recency claim."
 
   - claim_id: CLM-0095
     statement: "The endpoint quotes event markets from the YES side: `bid` means buy YES and `ask` means sell YES; `good_till_canceled` is the expiring-order pattern with `expiration_time`, `GTT` is not a valid API value, and `immediate_or_cancel` cannot be combined with `expiration_time`."
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0025
-        locator: "CreateOrderV2Request schema / `side`, `time_in_force`, and `expiration_time` fields"
+      - source_id: SRC-0057
+        locator: "CreateOrderV2Request, lines 149–185; BookSide, lines 265–274"
     related_pages:
-      - SOURCE-SUMMARY-0024
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0056
+    notes: "Unchanged semantics rechecked against the 2026-10-14 capture during 2026-11-08 review. Prior provenance SRC-0025 remains in repository history; no runtime recency claim."
 
   - claim_id: CLM-0096
     statement: The response returns `order_id`, `client_order_id`, `fill_count`, `remaining_count`, `average_fill_price`, `average_fee_paid`, and `ts_ms`, with `remaining_count` reflecting the final unfilled quantity after IOC cancellation.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0025
         locator: "CreateOrderV2Response schema"
     related_pages:
       - SOURCE-SUMMARY-0024
-    notes: Direct schema support.
+    notes: "Historical claim retained against its original capture. Replacement: CLM-0228; see refreshed source for precision, conditional fields or changed fee rules. Lifecycle records supersession, not retroactive runtime change."
 
   - claim_id: CLM-0097
     statement: Self-trade prevention `taker_at_cross` cancels the taker order when it crosses against the same user, while `maker` cancels the resting maker order and continues matching.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0025
         locator: "SelfTradePreventionType schema"
     related_pages:
       - SOURCE-SUMMARY-0024
-    notes: Directly stated in the page text.
+    notes: "Historical claim retained against its original capture. Replacement: CLM-0230; see refreshed source for precision, conditional fields or changed fee rules. Lifecycle records supersession, not retroactive runtime change."
 
   - claim_id: CLM-0098
     statement: Kalshi’s WebSocket connection uses `wss://external-api-ws.kalshi.com/` and requires authentication during the handshake even for public data channels.
@@ -1028,33 +1028,33 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0027
-        locator: "Orderbook Updates / page summary and Orderbook Snapshot / Orderbook Delta schemas"
+      - source_id: SRC-0069
+        locator: "Requirements, lines 9–20"
     related_pages:
-      - SOURCE-SUMMARY-0026
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0068
+    notes: "Directly stated in the page text. Unchanged statement revalidated against the December version SRC-0069 of SRC-0027; prior raw evidence retained."
 
   - claim_id: CLM-0102
     statement: Snapshot and delta messages both carry `sid` and `seq`; snapshot messages expose `yes_dollars_fp` and `no_dollars_fp`, while delta messages expose `price_dollars`, `delta_fp`, `side`, and market identifiers.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0027
-        locator: "Orderbook Updates / snapshot and delta schemas"
+      - source_id: SRC-0069
+        locator: "Snapshot schema lines 208–290 and delta schema lines 474–571"
     related_pages:
-      - SOURCE-SUMMARY-0026
-    notes: Direct schema support.
+      - SOURCE-SUMMARY-0068
+    notes: "Direct schema support. Unchanged statement revalidated against the December version SRC-0069 of SRC-0027; prior raw evidence retained."
 
   - claim_id: CLM-0103
     statement: The docs say `seq` should be checked for snapshot/delta consistency, but they do not specify a gap-recovery algorithm for missed updates.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0027
         locator: "Orderbook Updates / `seq` descriptions and channel summary"
     related_pages:
       - SOURCE-SUMMARY-0026
-    notes: Explicit ambiguity; no recovery procedure is documented.
+    notes: "Explicit ambiguity; no recovery procedure is documented. Historical claim preserved. For current evidence, see CLM-0255–0256 (sequence scope and conflated gap recovery)."
 
   - claim_id: CLM-0104
     statement: The series fee-changes endpoint returns `series_fee_change_arr` plus optional `series_ticker` and `show_historical` filters, and each record includes id, series ticker, fee type, fee multiplier, and scheduled timestamp.
@@ -1103,57 +1103,57 @@ claims:
   - claim_id: CLM-0108
     statement: Direct member balances round to nearest $0.0001 and non-direct balances round to nearest $0.01; each fill produces trade fee, rounding fee, and rebate components.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0030
         locator: "Fee Rounding / Overview and Rounding Mechanics"
     related_pages:
       - SOURCE-SUMMARY-0029
-    notes: Directly stated in the page text.
+    notes: "Historical claim retained against its original capture. Replacement: CLM-0231; see refreshed source for precision, conditional fields or changed fee rules. Lifecycle records supersession, not retroactive runtime change."
 
   - claim_id: CLM-0109
     statement: The fee accumulator carries rounding overpayment across all fills of an order, including maker/taker mixes, and issues rebates once accumulated rounding exceeds $0.01.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0030
         locator: "Fee Rounding / Fee Accumulator"
     related_pages:
       - SOURCE-SUMMARY-0029
-    notes: Directly stated in the page text.
+    notes: "Historical claim retained against its original capture. Replacement: CLM-0232; see refreshed source for precision, conditional fields or changed fee rules. Lifecycle records supersession, not retroactive runtime change."
 
   - claim_id: CLM-0110
     statement: REST market statuses include `initialized`, `active`, `inactive`, `closed`, `determined`, `disputed`, `amended`, and `finalized`.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0031
-        locator: "Market Lifecycle / Statuses"
+      - source_id: SRC-0078
+        locator: "Statuses, lines 11–24"
     related_pages:
-      - SOURCE-SUMMARY-0030
-    notes: Direct schema/support from the status table.
+      - SOURCE-SUMMARY-0077
+    notes: "Direct schema/support from the status table. Unchanged statement revalidated against the December version SRC-0078 of SRC-0031; prior raw evidence retained."
 
   - claim_id: CLM-0111
     statement: The documented transitions include initialized→active at open time without a WebSocket event, active/inactive→closed at close time, inactive→active via deactivated/activated events, closed→determined, and determined/amended→finalized via `settled`.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0031
         locator: "Market Lifecycle / Transitions"
     related_pages:
       - SOURCE-SUMMARY-0030
-    notes: Directly stated in the page text.
+    notes: "Directly stated in the page text. Historical claim preserved. For current evidence, see CLM-0271 and SRC-0078 lines 36–52 (implicit open versus explicit reactivation and other transitions)."
 
   - claim_id: CLM-0112
     statement: Once `close_time` passes, order operations including cancellations are rejected with `MARKET_INACTIVE`, and resting orders are cancelled shortly after close.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0031
-        locator: "Market Lifecycle / Orders after close"
+      - source_id: SRC-0078
+        locator: "Orders after close, lines 73–75"
     related_pages:
-      - SOURCE-SUMMARY-0030
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0077
+    notes: "Directly stated in the page text. Unchanged statement revalidated against the December version SRC-0078 of SRC-0031; prior raw evidence retained."
 
   - claim_id: CLM-0113
     statement: The Settlement page states that settlement begins when a market outcome is determined and that positions are automatically resolved with funds transferred; the Lifecycle documentation separately distinguishes `determined` from later `finalized` status.
@@ -1162,11 +1162,11 @@ claims:
     sources:
       - source_id: SRC-0032
         locator: "Market Settlement / opening paragraph and How It Works"
-      - source_id: SRC-0031
-        locator: "Market Lifecycle / Determination and settlement"
+      - source_id: SRC-0078
+        locator: "Determination and settlement, lines 65–71"
     related_pages:
       - SOURCE-SUMMARY-0031
-    notes: Read together with `SRC-0031`, determination and finalization are distinct lifecycle states, so this claim must not be interpreted as guaranteeing immediate final cash availability at the instant of determination.
+    notes: "Read together with `SRC-0078`, determination and finalization are distinct lifecycle states, so this claim must not be interpreted as guaranteeing immediate final cash availability at the instant of determination. Unchanged statement revalidated against the December version SRC-0078 of SRC-0031; prior raw evidence retained."
 
   - claim_id: CLM-0114
     statement: Yes outcomes pay yes holders $1 per contract, no outcomes pay no holders $1 per contract, only net positions are settled, and scalar settlement may incur fees with whole-cent rounding.
@@ -1184,55 +1184,55 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0033
-        locator: "Historical Data / Overview"
+      - source_id: SRC-0077
+        locator: "Overview, lines 9–16"
     related_pages:
-      - SOURCE-SUMMARY-0032
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0076
+    notes: "Directly stated in the page text. Unchanged statement revalidated against the December version SRC-0077 of SRC-0033; prior raw evidence retained."
 
   - claim_id: CLM-0116
     statement: "GET /historical/cutoff provides the cutoff timestamps, and records older than market_settled_ts, trades_created_ts, or orders_updated_ts must be fetched via the corresponding historical endpoints while resting live orders remain on GET /portfolio/orders."
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0033
-        locator: "Historical Data / How It Works, Cutoff Timestamps, Historical Endpoints, and Impacted Live Endpoints"
+      - source_id: SRC-0077
+        locator: "How It Works, Cutoff Timestamps, Historical Endpoints and Impacted Live Endpoints, lines 18–61"
     related_pages:
-      - SOURCE-SUMMARY-0032
-    notes: Directly stated in the page text.
+      - SOURCE-SUMMARY-0076
+    notes: "Directly stated in the page text. Unchanged statement revalidated against the December version SRC-0077 of SRC-0033; prior raw evidence retained."
 
   - claim_id: CLM-0117
     statement: Every authenticated request costs tokens; sustained rate is budget ÷ cost; the default request cost is 10 tokens; and Read/Write are separate buckets that REST and FIX both drain.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0034
         locator: "Rate Limits and Tiers / Token-based limits and Read and Write buckets"
     related_pages:
       - SOURCE-SUMMARY-0033
-    notes: Directly stated in the page text.
+    notes: "Directly stated in the page text. Historical claim preserved. For current evidence, see CLM-0282 and SRC-0082 lines 9–28 (operation-based budgets with dedicated exceptions)."
 
   - claim_id: CLM-0118
     statement: Kalshi rate limits use token buckets with burst capacity and no cooldown, and 429 responses do not include `Retry-After` or `X-RateLimit-*` headers.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0034
         locator: "Rate Limits and Tiers / Bucket capacity and bursting and When you hit the limit"
     related_pages:
       - SOURCE-SUMMARY-0033
-    notes: Directly stated in the page text.
+    notes: "Directly stated in the page text. Historical claim preserved. For current evidence, see CLM-0281–0282 (updated headers and budgeting)."
 
   - claim_id: CLM-0119
     statement: The current event-contract tier budgets are Basic 200/100, Advanced 300/300, Expert 600/600, Premier 1000/1000, Paragon 2000/2000, Prime 4000/4000, and Prestige 6000/8000, with higher tiers earned by volume or assigned manually.
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0034
         locator: "Rate Limits and Tiers / Tiers and budgets, Tier qualification, and Your grants"
     related_pages:
       - SOURCE-SUMMARY-0033
-    notes: Time-sensitive table and grant behavior; refresh against the live docs before production use.
+    notes: "Time-sensitive table and grant behavior; refresh against the live docs before production use. Historical claim preserved. For current evidence, see CLM-0282 and SRC-0082 lines 125–167 (updated tier and socket limits)."
 
   - claim_id: CLM-0120
     statement: From 2021 through April 2025, the authors use Kalshi transaction-level data covering 46,282 contracts across 12,403 events.
@@ -1896,53 +1896,53 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "OpenAPI operation, lines 13 and 62-69"
+      - source_id: SRC-0076
+        locator: "OpenAPI operation, lines 13 and 62–69"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
-    notes: This does not establish availability, latency, freshness, or any write method.
+    notes: "This does not establish availability, latency, freshness, or any write method. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0180
     statement: "The order-book operation declares KALSHI-ACCESS-KEY, KALSHI-ACCESS-SIGNATURE, and KALSHI-ACCESS-TIMESTAMP as its three header security schemes."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0041
         locator: "Operation security and security schemes, lines 98-101 and 182-197"
     related_pages:
       - SOURCE-SUMMARY-0040
       - PLATFORM-0002
-    notes: The page does not fully specify signing-input construction, clock skew, expiry, replay behavior, or credential scope. Authentication is not trading authority.
+    notes: "The page does not fully specify signing-input construction, clock skew, expiry, replay behavior, or credential scope. Authentication is not trading authority. Historical claim preserved. For current evidence, see CLM-0268 and CLM-0299 (current declared security and residual response ambiguity)."
 
   - claim_id: CLM-0181
     statement: The OpenAPI document lists two production base servers and two demo base servers for the Trade API.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "OpenAPI servers, lines 21-29"
+      - source_id: SRC-0076
+        locator: "OpenAPI servers, lines 21–29"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
-    notes: The page supplies no priority, failover, data-equivalence, or credential-portability guarantee. Server addresses are mutable.
+    notes: "The page supplies no priority, failover, data-equivalence, or credential-portability guarantee. Server addresses are mutable. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0182
     statement: The order-book operation requires a string ticker path parameter identifying the market.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "TickerPath parameter, lines 70-71 and 103-110"
+      - source_id: SRC-0076
+        locator: "Operation parameter and TickerPath, lines 70–71 and 100–107"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
-    notes: The page gives no ticker format, escaping, length, or case-normalization rule.
+    notes: "The page gives no ticker format, escaping, length, or case-normalization rule. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0183
     statement: "The optional integer depth query parameter defaults to 0 and has a schema range of 0 through 100, while its prose also says 0 or negative retrieves all levels."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0041
         locator: "Depth parameter, lines 72-84"
@@ -1950,83 +1950,83 @@ claims:
       - SOURCE-SUMMARY-0040
       - PLATFORM-0002
       - CONCEPT-0002
-    notes: The negative-value prose conflicts with schema minimum 0 and validation min=0; negative depth remains unresolved.
+    notes: "The negative-value prose conflicts with schema minimum 0 and validation min=0; negative depth remains unresolved. Historical claim preserved. For current evidence, see CLM-0269 (negative values rejected in the current schema)."
 
   - claim_id: CLM-0184
     statement: "The documented binary-market order book returns active YES bids and NO bids rather than ask arrays, and states that a YES bid at X is equivalent to a NO ask at 100-X with the same contract size."
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "Endpoint description, lines 5-7 and 63-68"
+      - source_id: SRC-0076
+        locator: "Endpoint description, lines 7 and 63–68"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
       - CONCEPT-0002
-    notes: Venue-local binary-market semantics only; this does not establish scalar behavior, rounding rules, or a published ask ladder.
+    notes: "Venue-local binary-market semantics only; this does not establish scalar behavior, rounding rules, or a published ask ladder. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0185
     statement: A successful order-book response requires the top-level orderbook_fp property.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "200 response and GetMarketOrderbookResponse, lines 85-91 and 112-119"
+      - source_id: SRC-0076
+        locator: "Operation 200 response and GetMarketOrderbookResponse, lines 86–92 and 109–116"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
       - CONCEPT-0002
-    notes: The page does not state whether unknown additional fields can occur or whether the value can be null.
+    notes: "The page does not state whether unknown additional fields can occur or whether the value can be null. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0186
     statement: orderbook_fp requires yes_dollars and no_dollars, each represented as an array of fixed-point price-level entries.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "OrderbookCountFp schema, lines 120-136"
+      - source_id: SRC-0076
+        locator: "OrderbookCountFp schema, lines 117–133"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
       - CONCEPT-0002
-    notes: No array minimum, empty-book behavior, or uniqueness constraint is specified.
+    notes: "No array minimum, empty-book behavior, or uniqueness constraint is specified. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0187
     statement: "Each fixed-point price level is exactly a two-string array [dollars_string, fp], with dollar price first and fixed-point contract quantity second."
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "PriceLevelDollarsCountFp schema, lines 149-162"
+      - source_id: SRC-0076
+        locator: "PriceLevelDollarsCountFp schema, lines 146–159"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
       - CONCEPT-0002
-    notes: Example formatting does not define general precision, bounds, normalization, or rounding semantics.
+    notes: "Example formatting does not define general precision, bounds, normalization, or rounding semantics. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0188
     statement: "The endpoint documents 401 authentication-required, 404 not-found, and 500 internal-server-error responses."
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "Operation responses and response components, lines 92-97 and 163-181"
+      - source_id: SRC-0076
+        locator: "Operation responses and response components, lines 93–98 and 160–179"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
-    notes: The list does not establish that no other HTTP or transport failure can occur, and no retry policy is documented.
+    notes: "The list does not establish that no other HTTP or transport failure can occur, and no retry policy is documented. These response definitions coexist with empty root security and the December prose on empty books. They do not establish a signing requirement. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0189
     statement: The referenced ErrorResponse schema defines code, message, and details as optional string properties with no required list.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0041
-        locator: "ErrorResponse and response components, lines 137-148 and 163-181"
+      - source_id: SRC-0076
+        locator: "ErrorResponse and response components, lines 134–145 and 160–179"
     related_pages:
-      - SOURCE-SUMMARY-0040
+      - SOURCE-SUMMARY-0075
       - PLATFORM-0002
-    notes: No stable error-code enumeration is supplied; clients cannot rely on all fields being present.
+    notes: "No stable error-code enumeration is supplied; clients cannot rely on all fields being present. Unchanged statement revalidated against the December version SRC-0076 of SRC-0041; prior raw evidence retained."
 
   - claim_id: CLM-0190
     statement: Kalshi states that production and demo credentials are not shared; demo API keys work only against demo endpoints and production API keys work only against production endpoints.
@@ -2129,24 +2129,24 @@ claims:
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0045
-        locator: "Guide scope, lines 7-9; Making Unauthenticated Requests, lines 11-21"
+      - source_id: SRC-0093
+        locator: "Making Unauthenticated Requests, lines 9–21"
     related_pages:
-      - SOURCE-SUMMARY-0044
+      - SOURCE-SUMMARY-0092
       - PLATFORM-0002
-    notes: This capture-date-scoped direct prose conflicts with reviewed CLM-0180 and SRC-0041. It does not extend to WebSockets, trading, portfolio management, or every market-data endpoint.
+    notes: "The December guide aligns with the declaration in SRC-0076. Retained 401 and 404 definitions are separate response ambiguities. It does not extend to WebSockets, trading, portfolio management, or every market-data endpoint. Unchanged statement revalidated against the December version SRC-0093 of SRC-0045; prior raw evidence retained."
 
   - claim_id: CLM-0199
     statement: The guide's Python and JavaScript examples send GET requests to the production market-orderbook path without supplying authentication headers.
     claim_type: source-claim
     status: reviewed
     sources:
-      - source_id: SRC-0045
-        locator: "Step 3 Python example, lines 134-138; JavaScript example, lines 152-154"
+      - source_id: SRC-0093
+        locator: "Step 3 unauthenticated requests in Python lines 123–132 and JavaScript lines 145–149"
     related_pages:
-      - SOURCE-SUMMARY-0044
+      - SOURCE-SUMMARY-0092
       - PLATFORM-0002
-    notes: Example-level evidence does not prove runtime success, permanence, or a formal no-authentication contract; the conflict with SRC-0041 remains unresolved.
+    notes: "Example-level evidence does not prove runtime success, permanence, or a formal no-authentication contract. The older declared-security conflict is preserved as historical evidence. Unchanged statement revalidated against the December version SRC-0093 of SRC-0045; prior raw evidence retained."
 
   - claim_id: CLM-0200
     statement: "As captured on 2026-09-07, the Polymarket US introduction separates authenticated trading at https://api.polymarket.us from public market data at https://gateway.polymarket.us and explicitly says the public API needs no API key."
@@ -2195,43 +2195,1346 @@ claims:
   - claim_id: CLM-0204
     statement: "As captured on 2026-09-07, the Polymarket US Get Market Book OpenAPI declares a production server at https://gateway.polymarket.us, empty global security, and GET /v1/markets/{slug}/book with a required string slug path parameter."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0049
         locator: "OpenAPI server, security, operation and parameters, lines 13-40"
     related_pages:
       - SOURCE-SUMMARY-0048
-    notes: "No operation security override appears; documentation does not prove current successful runtime access or a staging environment."
+    notes: "No operation security override appears; documentation does not prove current successful runtime access or a staging environment. Historical claim preserved. For current evidence, see SRC-0091 lines 18–40 (unchanged operation scoped to the December capture)."
 
   - claim_id: CLM-0205
     statement: "As captured on 2026-09-07, the Get Market Book response schema defines marketData with marketSlug, bids, offers, state, stats, and transactTime; book entries define px and string qty."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0049
         locator: "GetMarketBookResponse, MarketData and BookEntry schemas, lines 58-92"
     related_pages:
       - SOURCE-SUMMARY-0048
-    notes: "These object properties are not listed as required. No array ordering, duplicate-level policy, side interpretation, or snapshot atomicity is established."
+    notes: "These object properties are not listed as required. No array ordering, duplicate-level policy, side interpretation, or snapshot atomicity is established. Historical claim preserved. For current evidence, see SRC-0091 lines 58–92 (unchanged response fields scoped to the December capture)."
 
   - claim_id: CLM-0206
     statement: "As captured on 2026-09-07, the Amount schema requires value and currency, declares value as a decimal-formatted string, but supplies an unquoted numeric example of 123.45."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0049
         locator: "Amount schema, lines 177-191"
     related_pages:
       - SOURCE-SUMMARY-0048
-    notes: "Preserve schema/example inconsistency. Do not infer that both wire types are valid, or that decimal format supplies a complete lexical grammar."
+    notes: "Preserve schema/example inconsistency. Do not infer that both wire types are valid, or that decimal format supplies a complete lexical grammar. Historical claim preserved. For current evidence, see CLM-0296 (same discrepancy in December)."
 
   - claim_id: CLM-0207
     statement: "As captured on 2026-09-07, the Get Market Book operation documents HTTP 200 with a JSON response schema and HTTP 404 and 500 with empty JSON schemas."
     claim_type: source-claim
-    status: reviewed
+    status: superseded
     sources:
       - source_id: SRC-0049
         locator: "Responses, lines 41-57"
     related_pages:
       - SOURCE-SUMMARY-0048
-    notes: "This is not an exhaustive runtime status guarantee and does not authorize retries."
+    notes: "This is not an exhaustive runtime status guarantee and does not authorize retries. Historical claim preserved. For current evidence, see SRC-0091 lines 41–57 (unchanged response list scoped to the December capture)."
+
+  - claim_id: CLM-0208
+    statement: "As captured on 2026-10-14, the Orders & Trading guide describes one YES instrument per market, selling YES as equivalent to buying NO, and order prices as referring to the YES side."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0050
+        locator: "The YES/NO model, lines 9–22"
+    related_pages:
+      - SOURCE-SUMMARY-0049
+    notes: "Conceptual US description; do not transfer to international Polymarket or infer complete alternate API encoding semantics."
+
+  - claim_id: CLM-0209
+    statement: "As captured on 2026-10-14, the guide describes IOC as filling available quantity and canceling the rest, while FOK must fill completely or not at all."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0050
+        locator: "Time in force, lines 33–42"
+    related_pages:
+      - SOURCE-SUMMARY-0049
+    notes: "No quantitative latency, fill probability, or cross-order atomicity guarantee."
+
+  - claim_id: CLM-0210
+    statement: "As captured on 2026-10-14, the guide distinguishes pending, open, partially filled, filled, and canceled/expired/rejected lifecycle labels."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0050
+        locator: "What happens after you place an order, lines 44–52"
+    related_pages:
+      - SOURCE-SUMMARY-0049
+    notes: "The terminal-state shorthand does not establish that cancellation erases earlier partial executions."
+
+  - claim_id: CLM-0211
+    statement: "As captured on 2026-10-14, the Prices & Market Data guide describes bids as buy orders, asks/offers as sell orders, and BBO as the highest bid and lowest ask."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0051
+        locator: "The order book, lines 21–34"
+    related_pages:
+      - SOURCE-SUMMARY-0050
+    notes: "Conceptual labels do not prove serialization order or full executable depth."
+
+  - claim_id: CLM-0212
+    statement: "As captured on 2026-10-14, the guide describes a non-immediately filled limit order as resting maker liquidity and a limit order crossing the best opposite price as immediately matching."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0051
+        locator: "How trades happen, lines 36–42"
+    related_pages:
+      - SOURCE-SUMMARY-0050
+    notes: "No latency bound, arbitrary-size fill guarantee, queue model, or snapshot-to-execution equivalence."
+
+  - claim_id: CLM-0213
+    statement: "As captured on 2026-10-14, the US CreateOrderRequest schema declares quantity as number/double and supports decimal quantities when minimumTradeQty is below 1; Amount requires value and currency and declares value as a decimal string."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0052
+        locator: "CreateOrderRequest.quantity, lines 73–78; Amount, lines 144–159"
+    related_pages:
+      - SOURCE-SUMMARY-0051
+    notes: "Do not infer all-market fractional support, complete decimal grammar, or required quantity from the property alone."
+
+  - claim_id: CLM-0214
+    statement: "As captured on 2026-10-14, the request description requires either intent or outcomeSide plus action, gives outcomeSide priority if both encodings are set, and says participateDontInitiate rejects an order that would immediately match."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0052
+        locator: "CreateOrderRequest, lines 82–102"
+    related_pages:
+      - SOURCE-SUMMARY-0051
+    notes: "Conditional prose requirements are distinct from the schema required list; no complete alternate-price mapping is inferred."
+
+  - claim_id: CLM-0215
+    statement: "As captured on 2026-10-14, synchronousExecution is documented to wait for filled, rejected, canceled, or expired status up to maxBlockTime seconds; CreateOrderResponse describes executions when synchronous execution was requested."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0052
+        locator: "CreateOrderRequest and CreateOrderResponse, lines 111–135"
+    related_pages:
+      - SOURCE-SUMMARY-0051
+    notes: "No default timeout, complete-history guarantee, or promise of terminal completion before timeout is established."
+
+  - claim_id: CLM-0216
+    statement: "As captured on 2026-10-14, Execution.lastShares is a string that may contain fractional quantities, aggressor distinguishes taker from maker, and an execution event may represent a fill, cancel, reject, or other event."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0052
+        locator: "Execution schema, lines 227–286"
+    related_pages:
+      - SOURCE-SUMMARY-0051
+    notes: "Properties are not declared required; do not count every execution event as a fill."
+
+  - claim_id: CLM-0217
+    statement: "As captured on 2026-10-14, the Get Order schema describes quantity, cumQuantity, and leavesQuantity as number/double fields for original, cumulative filled, and remaining unfilled contract quantity respectively."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0053
+        locator: "Order schema, lines 68–97"
+    related_pages:
+      - SOURCE-SUMMARY-0052
+    notes: "These properties are not declared required and no universal arithmetic identity across cancellation is specified."
+
+  - claim_id: CLM-0218
+    statement: "As captured on 2026-10-14, OrderState describes NEW as accepted by the matching engine and resting, PENDING_NEW as received but not processed, and PENDING_CANCEL as a cancel request received but not processed."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0053
+        locator: "OrderState, lines 229–251"
+    related_pages:
+      - SOURCE-SUMMARY-0052
+    notes: "Acknowledgment or pending cancellation is not evidence that cancellation has completed; no race winner is specified."
+
+  - claim_id: CLM-0219
+    statement: "As captured on 2026-10-14, the Cancel Order page declares authenticated POST /v1/order/{orderId}/cancel, a required orderId path parameter, and a required body whose marketSlug property has no required declaration."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0054
+        locator: "Operation, parameters, requestBody and CancelOrderRequest, lines 13–72"
+    related_pages:
+      - SOURCE-SUMMARY-0053
+    notes: "Do not silently strengthen the field-required contract from the required body alone."
+
+  - claim_id: CLM-0220
+    statement: "As captured on 2026-10-14, the Cancel Order HTTP 200 response references CancelOrderResponse, defined as an object with no properties."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0054
+        locator: "Responses and CancelOrderResponse, lines 51–57 and 73–75"
+    related_pages:
+      - SOURCE-SUMMARY-0053
+    notes: "No canceled-quantity, final-state, timestamp, or no-prior-fill guarantee is supplied by this response schema."
+
+  - claim_id: CLM-0221
+    statement: "As captured on 2026-10-14, the US fee page's then-current standard formula is Theta × C × p × (1 − p), with taker coefficient 0.0695, Table Tennis taker coefficient 0.10, and flat maker coefficient −0.0125; combo fees are separately scoped."
+    claim_type: source-claim
+    status: superseded
+    sources:
+      - source_id: SRC-0055
+        locator: "Standard Trading Fees, lines 77–101"
+    related_pages:
+      - SOURCE-SUMMARY-0054
+    notes: "Capture-date/current-schedule claim only; the same page announces subsequent maker rebate changes. No actual account eligibility is inferred. Historical claim preserved. For current evidence, see CLM-0273–0275 (December fee schedule and trade/channel distinctions)."
+
+  - claim_id: CLM-0222
+    statement: "As captured on 2026-10-14, the standard fee rules specify nearest-cent half-even rounding; aggressive multi-fill charges may only be reduced so cumulative commission does not exceed the half-even-rounded cumulative exact fee, while maker rebates are calculated independently per fill."
+    claim_type: source-claim
+    status: superseded
+    sources:
+      - source_id: SRC-0055
+        locator: "Standard Fee Rules, lines 235–239"
+    related_pages:
+      - SOURCE-SUMMARY-0054
+    notes: "Retain fill/order aggregation distinction; this is documentary policy, not a tested implementation. Historical claim preserved. For current evidence, see CLM-0275 and SRC-0079 lines 258–262 (rounding in the December capture)."
+
+  - claim_id: CLM-0223
+    statement: "As captured on 2026-10-14, the page announces volume-based maker and taker rebate tiers beginning October 19, 2026 at 1 PM ET and the end of the additional weekly crypto maker rebate on October 15, 2026 at 8 AM ET, while stating taker fee coefficients are unchanged."
+    claim_type: source-claim
+    status: superseded
+    sources:
+      - source_id: SRC-0055
+        locator: "Update to rebates and upcoming schedule, lines 9–38"
+    related_pages:
+      - SOURCE-SUMMARY-0054
+    notes: "Announced future changes as of capture, not confirmation they have taken effect; publication date remains unknown. Historical claim preserved. For current evidence, see CLM-0273–0274 (December program and schedule)."
+
+  - claim_id: CLM-0224
+    statement: "As captured on 2026-10-14, the combo taker fee curve is C × p × [0.0695 × (1 − p) + 0.06 × (1 − p)^4], applied to the combo execution as a whole, and combo fills carry no maker rebate."
+    claim_type: source-claim
+    status: superseded
+    sources:
+      - source_id: SRC-0055
+        locator: "Combo Taker Fees, lines 295–305"
+    related_pages:
+      - SOURCE-SUMMARY-0054
+    notes: "Does not establish atomicity for independently placed legs or authorize combo scope. Historical claim preserved. For current evidence, see CLM-0275 and SRC-0079 lines 311–346 (current combo curve)."
+
+  - claim_id: CLM-0225
+    statement: "As captured on 2026-10-14, the Fractional Contracts guide says most US markets trade in 0.01-contract steps, while a small number, mostly futures, remain whole-contract-only."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0056
+        locator: "Opening explanation and Key Points, lines 9 and 28–32"
+    related_pages:
+      - SOURCE-SUMMARY-0055
+    notes: "No specific market's increment or rollout date is established."
+
+  - claim_id: CLM-0226
+    statement: "As captured on 2026-10-14, the guide says dollar-amount purchases cover trading fees, round down to the market's contract step, and leave unused funds in cash; its numerical example explicitly omits the fee."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0056
+        locator: "How It Works and Example, lines 11–26"
+    related_pages:
+      - SOURCE-SUMMARY-0055
+    notes: "Do not use the simplified example as a complete fee-inclusive sizing algorithm."
+
+  - claim_id: CLM-0227
+    statement: "As captured on 2026-10-14, the refreshed Create Order V2 request says reduce_only orders are rejected unless time_in_force is immediate_or_cancel; omitted exchange_index auto-routes when ticker is provided and otherwise defaults to 0."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0057
+        locator: "CreateOrderV2Request.reduce_only and exchange_index, lines 199–222"
+    related_pages:
+      - SOURCE-SUMMARY-0056
+    notes: "Versioned documentation differs from SRC-0025; no runtime effective date or live verification."
+
+  - claim_id: CLM-0228
+    statement: "As captured on 2026-10-14, CreateOrderV2Response describes fill_count as immediately filled contracts, IOC remaining_count as the final state after canceling unfilled contracts, and average_fee_paid as the volume-weighted average fee per contract, present only when fill_count is positive."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0057
+        locator: "CreateOrderV2Response, lines 223–264"
+    related_pages:
+      - SOURCE-SUMMARY-0056
+    notes: "Average fee per contract is not total order commission; required and conditional fields remain distinct."
+
+  - claim_id: CLM-0229
+    statement: "As captured on 2026-10-14, the V2 fixed-point count schema accepts request strings with 0–2 decimal places and emits two-decimal response strings with 0.01-contract granularity; most dollar request fields accept 2–4 decimal places and responses up to 6, subject to market price-level structure."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0057
+        locator: "FixedPointCount and FixedPointDollars, lines 275–291"
+    related_pages:
+      - SOURCE-SUMMARY-0056
+    notes: "Generic precision does not establish any market's valid tick ladder."
+
+  - claim_id: CLM-0230
+    statement: "As captured on 2026-10-14, the self-trade prevention description says taker_at_cross cancels the taker while preserving already matched partial fills, whereas maker cancels the resting maker order and continues matching."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0057
+        locator: "SelfTradePreventionType, lines 292–302"
+    related_pages:
+      - SOURCE-SUMMARY-0056
+    notes: "These venue-local behaviors do not supply a general cancel-versus-fill sequencing model."
+
+  - claim_id: CLM-0231
+    statement: "As captured on 2026-10-14, the refreshed Kalshi rounding page specifies direct-member balance precision of $0.0001, non-direct-member precision of $0.01, and model trade fees rounded up to $0.000001 before aligning the signed balance change downward to the applicable precision."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0058
+        locator: "Overview and Rounding Mechanics, lines 11–38"
+    related_pages:
+      - SOURCE-SUMMARY-0057
+    notes: "Documentary refresh of SRC-0030; no actual user's category or runtime transition date is known."
+
+  - claim_id: CLM-0232
+    statement: "As captured on 2026-10-14, rounding overpayment is accumulated per order across maker and taker fills, with rebates in $0.0001 increments for direct members or $0.01 for non-direct members and a cap preventing negative net fees on a fill."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0058
+        locator: "Rounding Mechanics and Fee Accumulator, lines 30–46; example qualification, lines 63–72"
+    related_pages:
+      - SOURCE-SUMMARY-0057
+    notes: "Does not specify a terminal-order refund of all residual accumulator value; no underlying fee model is supplied."
+
+  - claim_id: CLM-0233
+    statement: "As captured on 2026-10-14, Cancel Order V2 documents omitted exchange_index as auto-routing when market_ticker is supplied and otherwise defaulting to 0; market_ticker is required for auto-routing, including explicit exchange_index −1."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0059
+        locator: "Operation query parameters, lines 84–99"
+    related_pages:
+      - SOURCE-SUMMARY-0058
+    notes: "No routing call or account/subaccount validation was performed."
+
+  - claim_id: CLM-0234
+    statement: "As captured on 2026-10-14, CancelOrderV2Response requires order_id, reduced_by and ts_ms; reduced_by is the remaining count canceled at cancellation time, and ts_ms is matching-engine cancellation-processing time in Unix epoch milliseconds."
+    claim_type: source-claim
+    status: reviewed
+    sources:
+      - source_id: SRC-0059
+        locator: "CancelOrderV2Response, lines 137–163"
+    related_pages:
+      - SOURCE-SUMMARY-0058
+    notes: "Not a full order object, prior-fill count, universal cancellation success guarantee, or race-ordering proof."
+
+  - claim_id: CLM-0235
+    statement: The institutional CreateMarketDataSubscription accepts symbols=[] or
+      ["*"] to follow new single-leg listings with combos excluded. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0060
+      locator: Request Parameters and Subscription behavior, lines 42–87
+    related_pages:
+    - SOURCE-SUMMARY-0059
+    - PLATFORM-0003
+    notes: Combos need named subscriptions. Not evidence of entitlement or that every
+      listing is trading when first seen.
+
+  - claim_id: CLM-0236
+    statement: Institutional opening books are per symbol and can interleave with live
+      updates for other symbols. The unidirectional RPC sends a heartbeat every 30 seconds.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0060
+      locator: Subscription behavior and Heartbeat Messages, lines 82–104
+    related_pages:
+    - SOURCE-SUMMARY-0059
+    - PLATFORM-0003
+    notes: No synchronized opening barrier. Slow readers can skip intermediate books
+      and a five-minute blocked send closes only the documented unidirectional method.
+
+  - claim_id: CLM-0237
+    statement: Institutional book updates expose buy bids, sell offers, a server update
+      timestamp, optional state, and per-instrument raw integer price and quantity scaling.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0060
+      locator: Update and BookEntry structure, lines 609–650
+    related_pages:
+    - SOURCE-SUMMARY-0059
+    - PLATFORM-0003
+    notes: A zero quantity scale means one. Use instrument reference if scales are absent.
+      A hidden book, missing state or timestamp is not proof of tradability or synchronized
+      depth.
+
+  - claim_id: CLM-0238
+    statement: Institutional MarketDataUpdate statistics include optional last trade
+      price and quantity, which report the most recent trade. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0060
+      locator: InstrumentStats Structure, lines 651–679
+    related_pages:
+    - SOURCE-SUMMARY-0059
+    - PLATFORM-0003
+    notes: These statistics are not individual trade delivery. The published update
+      does not include a book sequence or replay marker.
+
+  - claim_id: CLM-0239
+    statement: Institutional reference REST uses read:instruments and List Instruments
+      exposes symbol, current state and instrument-specific data, distinct from server-level
+      metadata. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0061
+      locator: Reference Data, lines 11–45 and 126–182
+    related_pages:
+    - SOURCE-SUMMARY-0060
+    - PLATFORM-0003
+    notes: Reference access does not establish market history, permissions or license.
+
+  - claim_id: CLM-0240
+    statement: The reference example shows instrument description, metadata.instrument_rules
+      and event display/question fields as separate from trading state. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0061
+      locator: List Instruments example, lines 45–122
+    related_pages:
+    - SOURCE-SUMMARY-0060
+    - PLATFORM-0003
+    notes: The example distinguishes metadata.event_id from eventAttributes.eventId.
+      Neither the sample nor a naming resemblance proves a retail crosswalk.
+
+  - claim_id: CLM-0241
+    statement: Reference Data describes reference changes qualitatively as infrequent
+      and recommends refresh. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0061
+      locator: Updated Metadata and Best Practices, lines 214–269
+    related_pages:
+    - SOURCE-SUMMARY-0060
+    - PLATFORM-0003
+    notes: No field-specific frequency, notification contract or recoverable version
+      history.
+
+  - claim_id: CLM-0242
+    statement: Institutional gRPC authentication uses separate preproduction and production
+      Auth0 domains and provisioned private-key JWT exchange for an access token. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0062
+      locator: Authentication Configuration and Steps 1–3, lines 34–121
+    related_pages:
+    - SOURCE-SUMMARY-0061
+    - PLATFORM-0003
+    notes: This is not retail request signing or actual account entitlement.
+
+  - claim_id: CLM-0243
+    statement: Both institutional market data RPCs require read:marketdata. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0062
+      locator: Streaming Scopes, lines 214–229
+    related_pages:
+    - SOURCE-SUMMARY-0061
+    - PLATFORM-0003
+    notes: State streams use their own scope. Permission to use data is not implied
+      by OAuth scope.
+
+  - claim_id: CLM-0244
+    statement: The data guide distinguishes institutional gRPC and permissioned REST
+      from public retail REST and authenticated retail WebSockets. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0063
+      locator: Institutional and Retail sections, lines 17–64
+    related_pages:
+    - SOURCE-SUMMARY-0062
+    - PLATFORM-0003
+    notes: Institutional historical trade statistics require participant context and
+      read:reports. Historical statistics are not book replay.
+
+  - claim_id: CLM-0245
+    statement: The institutional instrument-state RPC requires read:instruments but
+      not participant ID or KYC and only sends state transitions, not initial state.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0064
+      locator: Instrument State Change Subscription, lines 279–316
+    related_pages:
+    - SOURCE-SUMMARY-0063
+    - PLATFORM-0003
+    notes: Load current state from ListInstruments. The initial handoff is not documented
+      as atomic.
+
+  - claim_id: CLM-0246
+    statement: Instrument-state restart may use either an applied resume token or resume
+      time, and the guide says to retain applied tokens even on empty instrument responses.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0064
+      locator: Starting and resuming, lines 304–316 and Reconnection Handling, lines
+        422–456
+    related_pages:
+    - SOURCE-SUMMARY-0063
+    - PLATFORM-0003
+    notes: This replays state transitions only. No guarantee of perpetual token availability
+      or book replay.
+
+  - claim_id: CLM-0247
+    statement: Institutional List Instruments supports exact symbols, states and cursor
+      pagination, 50 by default and up to 1,000 per request. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0065
+      locator: Operation schema lines 49–86 and instrument fields lines 250–330
+    related_pages:
+    - SOURCE-SUMMARY-0064
+    - PLATFORM-0003
+    notes: The state enum omits CLOSED while its prose describes the state. No atomic
+      catalog or membership history established.
+
+  - claim_id: CLM-0248
+    statement: Institutional market data recovers by reconnecting and taking fresh books,
+      unlike instrument-state replay. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0066
+      locator: Market Data Streams and Snapshot vs resume, lines 51–77
+    related_pages:
+    - SOURCE-SUMMARY-0065
+    - PLATFORM-0003
+    notes: The five-minute blocked-send termination does not apply to the bidirectional
+      market-data stream. Intermediate states may be lost even where current state is
+      recovered.
+
+  - claim_id: CLM-0249
+    statement: Up to three full-universe institutional streams per firm share a pooled
+      limit of 20 concurrent gRPC subscription streams. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0066
+      locator: How many streams and Market Data Streams, lines 27–63
+    related_pages:
+    - SOURCE-SUMMARY-0065
+    - PLATFORM-0003
+    notes: Rate limits are capture-date claims. Multi-leg instruments require intentional
+      symbol selection.
+
+  - claim_id: CLM-0250
+    statement: The institutional hierarchy distinguishes series, event, product and
+      instrument. One event can have instruments under several products. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0067
+      locator: Complete Hierarchy, lines 11–25 and Uniqueness/Multi-Product Examples,
+        lines 152–226
+    related_pages:
+    - SOURCE-SUMMARY-0066
+    - PLATFORM-0003
+    notes: Symbol examples show native grouping, not dated membership changes or a general
+      alias to numeric retail IDs.
+
+  - claim_id: CLM-0251
+    statement: The retail market WebSocket requires an API key and accepts batches of
+      marketSlugs, with a documented cap of 100 per subscription. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0068
+      locator: Endpoint and Subscription Types, lines 13–45 and Debouncing, lines 179–200
+    related_pages:
+    - SOURCE-SUMMARY-0067
+    - PLATFORM-0003
+    notes: No automatic all-listing or wildcard contract is described.
+
+  - claim_id: CLM-0252
+    statement: Retail full market data shows top levels of buy bids and sell offers
+      sorted best-to-worst, while the Lite subscription publishes price data. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0068
+      locator: Full and Lite examples, lines 33–112 and depth lines 202–211
+    related_pages:
+    - SOURCE-SUMMARY-0067
+    - PLATFORM-0003
+    notes: The example uses USD price strings, decimal contract quantities, state and
+      transactTime. No sequence, snapshot/delta or history contract is shown.
+
+  - claim_id: CLM-0253
+    statement: The retail trade subscription shows individual trade notifications with
+      tradeTime and maker/taker side and intent. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0068
+      locator: Trade Subscription, lines 114–149
+    related_pages:
+    - SOURCE-SUMMARY-0067
+    - PLATFORM-0003
+    notes: The example uses a USD-tagged quantity object. Do not infer notional quantity
+      or complete tape delivery.
+
+  - claim_id: CLM-0254
+    statement: The Kalshi orderbook_delta channel selects markets by ticker and sends
+      an opening snapshot followed by incremental deltas. A get_snapshot response replaces
+      the requested book without changing membership. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0069
+      locator: Requirements, lines 9–20 and payload lines 227–239, 249–285, 489–532
+    related_pages:
+    - SOURCE-SUMMARY-0068
+    - PLATFORM-0002
+    notes: market_id is a distinct message UUID, not a selection key. Repeating subscribe
+      does not refresh existing books. Determination clears and removes a market.
+
+  - claim_id: CLM-0255
+    statement: In real-time mode, seq counts messages on one subscription and the same
+      market's exchange clock can match changes on redundant connections. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0069
+      locator: Matching real-time updates, lines 23–30 and payload lines 545–571
+    related_pages:
+    - SOURCE-SUMMARY-0068
+    - PLATFORM-0002
+    notes: Clock skips values, can be shared by multiple deltas and can reset in maintenance.
+      It cannot compare markets. ts_ms records change time and sending_ts_ms records
+      network queue time.
+
+  - claim_id: CLM-0256
+    statement: For a conflated sequence gap, Kalshi specifies get_snapshot for every
+      subscribed market or unsubscribing, awaiting acknowledgment and subscribing again.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0069
+      locator: Conflated updates, lines 32–43
+    related_pages:
+    - SOURCE-SUMMARY-0068
+    - PLATFORM-0002
+    notes: Explicitly scoped to conflation. Net changes can hide transients and flushes
+      are not atomic. A snapshot does not reconstruct the interval.
+
+  - claim_id: CLM-0257
+    statement: Kalshi Get Markets permits one timestamp family per query. Creation bounds
+      allow unopened/open or no status, close bounds closed or none, and settlement
+      bounds settled or none. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0070
+      locator: Filter matrix, lines 7–18 and parameters lines 179–254
+    related_pages:
+    - SOURCE-SUMMARY-0069
+    - PLATFORM-0002
+    notes: Bounds use Unix seconds. paused is an enum value without matrix guidance.
+      Not a historical as-of query.
+
+  - claim_id: CLM-0258
+    statement: Metadata update-time bounds are incompatible with status and other filters
+      except mve_filter=exclude, with an optional series_ticker only with that exclusion.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0070
+      locator: Filter matrix, lines 11–16 and parameters lines 191–215
+    related_pages:
+    - SOURCE-SUMMARY-0069
+    - PLATFORM-0002
+    notes: Update bounds do not capture ordinary trading changes.
+
+  - claim_id: CLM-0259
+    statement: Get Markets applies cursor paging and time sorting except for event_ticker-only
+      or tickers-only selection, which ignores limit and returns all matches unordered.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0070
+      locator: Paging and ordering, lines 20–26 and parameters lines 146–168
+    related_pages:
+    - SOURCE-SUMMARY-0069
+    - PLATFORM-0002
+    notes: An undecodable cursor silently restarts. Changed close times can skip or
+      repeat tickers. Filtered listings can lag.
+
+  - claim_id: CLM-0260
+    statement: The market_lifecycle_v2 channel carries regular market creation and state
+      events and event creation, excludes KXMVE and KXRFQ, and has no ticker filter.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0071
+      locator: Requirements, lines 7–14 and creation schema lines 306–447
+    related_pages:
+    - SOURCE-SUMMARY-0070
+    - PLATFORM-0002
+    notes: Creation metadata and open_ts do not prove the market is currently open.
+      No startup inventory or replay is documented.
+
+  - claim_id: CLM-0261
+    statement: The metadata_updated schema exposes optional strike_type, floor_strike,
+      cap_strike, custom_strike and yes_sub_title on the identified market. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0071
+      locator: Metadata Updated schema, lines 597–742. Compare creation rules, lines
+        396–423, and grid update, lines 455–503
+    related_pages:
+    - SOURCE-SUMMARY-0070
+    - PLATFORM-0002
+    notes: No stated coverage of primary/secondary rule text or general titles. No frequency
+      or universal no-change claim.
+
+  - claim_id: CLM-0262
+    statement: A milestone_updated message supplies the milestone ID, Unix-microsecond
+      revision and complete public milestone object after a public field changes. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0071
+      locator: receiveMilestoneUpdated, lines 929–1059
+    related_pages:
+    - SOURCE-SUMMARY-0070
+    - PLATFORM-0002
+    notes: No guarantee of historical membership or complete delivery.
+
+  - claim_id: CLM-0263
+    statement: The multivariate_market_lifecycle channel separately carries multivariate
+      market and event creation and lifecycle notifications without ticker filters.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0072
+      locator: Requirements, lines 7–15 and receiveMultivariateEventLifecycle, lines
+        507–516
+    related_pages:
+    - SOURCE-SUMMARY-0071
+    - PLATFORM-0002
+    notes: Authenticated connection, not extra channel authentication. No initial or
+      historical inventory contract.
+
+  - claim_id: CLM-0264
+    statement: The cover_market_lifecycle channel covers KXRFQ markets. Its created
+      example includes schedule, exchange index and price structure, but not additional_metadata.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0073
+      locator: Requirements, lines 7–15 and created example, lines 367–383
+    related_pages:
+    - SOURCE-SUMMARY-0072
+    - PLATFORM-0002
+    notes: Use market details for titles, rules and strikes. No replay or initial inventory
+      is documented.
+
+  - claim_id: CLM-0265
+    statement: Kalshi sends a WebSocket Ping after 10 seconds without outgoing data,
+      and each data message restarts that timer. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0074
+      locator: Connection Keep-Alive, lines 188–196
+    related_pages:
+    - SOURCE-SUMMARY-0073
+    - PLATFORM-0002
+    notes: No Ping during healthy data flow is not a loss indicator.
+
+  - claim_id: CLM-0266
+    statement: Kalshi subscriptions and sid do not carry over after disconnect. A specified
+      1008 close says a delivery has waited 15 seconds. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0074
+      locator: Connection Lifecycle and Disconnects, lines 246–261
+    related_pages:
+    - SOURCE-SUMMARY-0073
+    - PLATFORM-0002
+    notes: An isolated subscription can also end while others stay live. Normal 1000
+      alone does not diagnose why a connection closed.
+
+  - claim_id: CLM-0267
+    statement: Kalshi milestones have separate plural primary_event_tickers and related_event_tickers
+      arrays. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0075
+      locator: Milestones and Use milestones to group events, lines 16–53
+    related_pages:
+    - SOURCE-SUMMARY-0074
+    - PLATFORM-0002
+    notes: The Wyoming example shows a superset but that relationship is not guaranteed.
+      No exclusive affiliation or historical membership contract.
+
+  - claim_id: CLM-0268
+    statement: 'The current Kalshi REST book operation inherits root security: [] with
+      no operation override while 401 and 404 remain listed. (Captured 2026-12-03.)'
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0076
+      locator: OpenAPI security line 30, operation lines 62–98 and response schemas
+        lines 160–172
+    related_pages:
+    - SOURCE-SUMMARY-0075
+    - PLATFORM-0002
+    notes: Current declared security aligns with the public Quick Start. The residual
+      response schemas leave response conditions ambiguous, not universally tested.
+
+  - claim_id: CLM-0269
+    statement: The Kalshi REST book exposes ascending YES and NO bid ladders. Depth
+      0 or omitted requests all, and 1–100 asks for that many best levels per side.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0076
+      locator: Endpoint prose line 7, depth lines 70–85, fixed-point schema lines 109–159
+    related_pages:
+    - SOURCE-SUMMARY-0075
+    - PLATFORM-0002
+    notes: The missing/no-book 200-empty prose coexists with a 404 schema. Levels do
+      not guarantee fills.
+
+  - claim_id: CLM-0270
+    statement: Kalshi routes markets settled before market_settled_ts to historical
+      markets, while older event and series records remain on their original routes.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0077
+      locator: Overview lines 9–22, cutoffs lines 24–35, impacted live routes lines
+        50–67
+    related_pages:
+    - SOURCE-SUMMARY-0076
+    - PLATFORM-0002
+    notes: Live nested market lists can omit cutoff markets. The buffered whole-event
+      handoff is for positions, not markets. Cutoffs differ by type.
+
+  - claim_id: CLM-0271
+    statement: Initial scheduled opening changes initialized to active without an activated
+      WebSocket event. Reactivation and reopening have explicit lifecycle notices. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0078
+      locator: Statuses and Transitions, lines 13–52. WebSocket, lines 77–89 and FAQ
+        lines 124–126
+    related_pages:
+    - SOURCE-SUMMARY-0077
+    - PLATFORM-0002
+    notes: Created does not prove open. Market lookup can briefly return 404 after the
+      notification.
+
+  - claim_id: CLM-0272
+    statement: Milestone ticker-link edits can emit a best-effort update. Kalshi recommends
+      paged REST scans with overlap and deduplication by milestone ID and revision.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0078
+      locator: Milestone updates, lines 89–114
+    related_pages:
+    - SOURCE-SUMMARY-0077
+    - PLATFORM-0002
+    notes: A contiguous sequence does not rule out a missed milestone correction. A
+      scan reconciles current revisions, not full historical revisions.
+
+  - claim_id: CLM-0273
+    statement: The fee schedule announces a 70% API straight-trade taker rebate from
+      November 21, 2026 at 00:01 ET through December 31, on gross fees at coefficient
+      0.0695. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0079
+      locator: API taker rebate announcement, lines 9–18
+    related_pages:
+    - SOURCE-SUMMARY-0078
+    - PLATFORM-0003
+    notes: The special combo promotion is pending. This does not prove a particular
+      order received the rebate or establish a later extension.
+
+  - claim_id: CLM-0274
+    statement: The November 25, 2026 at 21:45 ET schedule lists API taker base coefficient
+      0.0695 and app/web volume-tier coefficients 0.11, 0.10, 0.09 and 0.0695. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0079
+      locator: Taker fee rates and new-account window, lines 20–54
+    related_pages:
+    - SOURCE-SUMMARY-0078
+    - PLATFORM-0003
+    notes: Channel, product, account treatment, overrides and as-of time matter. The
+      coefficient is set at insertion.
+
+  - claim_id: CLM-0275
+    statement: Standard fee rounding uses half-even cents and aggressive-order cumulative
+      adjustments. A separate combo taker curve is applied to the whole combo execution
+      with no maker rebate. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0079
+      locator: Standard Fee Rules, lines 258–262 and Combo Trading, lines 311–346
+    related_pages:
+    - SOURCE-SUMMARY-0078
+    - PLATFORM-0003
+    notes: Do not apply the straight-trade fee schedule to combo legs or assume separately
+      submitted orders are atomic.
+
+  - claim_id: CLM-0276
+    statement: The retail WebSocket overview specifies a signed API-key handshake, periodic
+      JSON heartbeats and reconnect with exponential backoff. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0080
+      locator: Authentication lines 29–43, Heartbeats and Best Practices lines 92–133
+    related_pages:
+    - SOURCE-SUMMARY-0079
+    - PLATFORM-0003
+    notes: No documented heartbeat cadence, numeric sequence scope, replay cursor or
+      slow-reader policy.
+
+  - claim_id: CLM-0277
+    statement: The retail WebSocket overview uses snake_case subscription fields and
+      numeric market subscription types. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0080
+      locator: Message Format and Markets WebSocket, lines 45–77
+    related_pages:
+    - SOURCE-SUMMARY-0079
+    - PLATFORM-0003
+    notes: The dedicated Markets page uses camelCase and string enums. Actual accepted
+      wire format needs testing or venue clarification.
+
+  - claim_id: CLM-0278
+    statement: The December 3 changelog maps retail slugs to institutional instrument
+      IDs for the named ASTATC migration and retains existing ATC instruments until
+      their settlement. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0081
+      locator: December 3 ASTATC entry, lines 14–46
+    related_pages:
+    - SOURCE-SUMMARY-0080
+    - PLATFORM-0003
+    notes: Not a universal numeric retail ID crosswalk, historical group query, or evidence
+      of deployed behavior.
+
+  - claim_id: CLM-0279
+    statement: Polymarket US announced event lists would include only primary markets
+      when available from October 15 while detail routes retain full event composition.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0081
+      locator: Primary markets on event lists, lines 229–241
+    related_pages:
+    - SOURCE-SUMMARY-0080
+    - PLATFORM-0003
+    notes: Events without a primary market retain eligible markets. A list is not a
+      full membership snapshot.
+
+  - claim_id: CLM-0280
+    statement: The retail price-precision correction says excessive price decimals are
+      rejected while excessive quantity decimals may still be truncated. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0081
+      locator: Price precision and oversized values, lines 126–131
+    related_pages:
+    - SOURCE-SUMMARY-0080
+    - PLATFORM-0003
+    notes: Validate instrument-specific steps. The Orders v2 entry at lines 58–69 is
+      institutional, not a retail v1 replacement.
+
+  - claim_id: CLM-0281
+    statement: The December Kalshi guide documents X-RateLimit-* headers on 429s, no
+      Retry-After, omitted headers for public-cacheable endpoints, and IP-first public-request
+      limit handling. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0082
+      locator: Unauthenticated Requests, lines 34–36 and Rate Limit Headers, lines 72–102
+    related_pages:
+    - SOURCE-SUMMARY-0081
+    - PLATFORM-0002
+    notes: Some reads omit remaining/reset or use account fallback when signed. Account
+      allocation and runtime may differ.
+
+  - claim_id: CLM-0282
+    statement: Kalshi distinguishes continuous operation token budgets from a tier-dependent
+      concurrent WebSocket-connection cap shared across Predictions and Perps. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0082
+      locator: Operation budgets, lines 19–28 and 51–59. WebSocket connection limits
+        and predictions budgets, lines 125–167
+    related_pages:
+    - SOURCE-SUMMARY-0081
+    - PLATFORM-0002
+    notes: Do not infer the user's tier, available headroom or slow-reader behavior
+      from published capacity.
+
+  - claim_id: CLM-0283
+    statement: Kalshi's April 17 changelog says active Predictions markets support fractions,
+      and the July 9 entry removes the legacy REST fractional_trading_enabled field.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0083
+      locator: April 17 entry, lines 3045–3053 and July 9 entry, lines 2087–2096
+    related_pages:
+    - SOURCE-SUMMARY-0082
+    - PLATFORM-0002
+    notes: Absence of the old flag does not imply whole-unit-only sizing. Distinguish
+      Predictions and Perps.
+
+  - claim_id: CLM-0284
+    statement: Kalshi identifies price_ranges as per-market price bands and documents
+      bands on the price_level_structure_updated lifecycle event. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0083
+      locator: Dynamic price structure, lines 2116–2129 and July 2 lifecycle entry,
+        lines 2162–2176
+    related_pages:
+    - SOURCE-SUMMARY-0082
+    - PLATFORM-0002
+    notes: A structure label is not a complete grid. Validate the actual market's ranges
+      at the applicable revision.
+
+  - claim_id: CLM-0285
+    statement: Kalshi Developer Agreement v1.1 limits API access and collecting, caching,
+      aggregating or storing API data to facilitating the member's own Kalshi trading.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0084
+      locator: Sections 1, 3 and 3.1, PDF pages 1–2 and section 4.1, PDF page 2
+    related_pages:
+    - SOURCE-SUMMARY-0083
+    - PLATFORM-0002
+    notes: No specific private archive, field exception, post-close replay, research
+      dataset or unauthenticated-access exception is stated.
+
+  - claim_id: CLM-0286
+    statement: Kalshi Developer Agreement v1.1 requires prior written authorization
+      to share API-accessed data or content with third parties. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0084
+      locator: Section 3.1, PDF pages 1–2 and sections 6.4, 7 and 8, PDF page 4
+    related_pages:
+    - SOURCE-SUMMARY-0083
+    - PLATFORM-0002
+    notes: No hosted-model or excerpt exception is stated. A negotiated agreement and
+      applicable account/purpose still need checking.
+
+  - claim_id: CLM-0287
+    statement: The separate Kalshi website Data Terms restrict collection, transmission,
+      bulk extraction and AI/ML use of website data and metadata, including use with
+      AI to produce outputs. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0085
+      locator: Definition and §I, PDF pages 1–2 and §II, PDF pages 2–3
+    related_pages:
+    - SOURCE-SUMMARY-0084
+    - PLATFORM-0002
+    notes: Website terms are not a substitute for API or negotiated feed terms. Written
+      authorization and scope are clause specific.
+
+  - claim_id: CLM-0288
+    statement: The Polymarket US Rulebook makes Participant and ISV data access subject
+      to company criteria and separately requires publication of pricing, volume and
+      open interest on active contracts. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0086
+      locator: Rules 3.16(a) and 5.10(a), printed pages 44 and 57
+    related_pages:
+    - SOURCE-SUMMARY-0085
+    - PLATFORM-0003
+    notes: The disclosure duty does not grant reuse, retention, transfer or permissioned-feed
+      rights. Participant recordkeeping is a different obligation.
+
+  - claim_id: CLM-0289
+    statement: The Polymarket US Rulebook permits material contract-specification changes
+      including settlement date and payout condition, with required notices. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0086
+      locator: Rule 10.3(a)–(c), printed page 80
+    related_pages:
+    - SOURCE-SUMMARY-0085
+    - PLATFORM-0003
+    notes: No frequency, field-level API notice, or rules-history guarantee.
+
+  - claim_id: CLM-0290
+    statement: The PM US Tech App terms effective October 23, 2026 apply to QC Tech's
+      ISV front end and related sites, portals and APIs, with direct and intermediary
+      account paths. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0087
+      locator: Scope and App definition in sections 1–4
+    related_pages:
+    - SOURCE-SUMMARY-0086
+    - PLATFORM-0003
+    notes: Do not infer that this governs all public gateway traffic or the separate
+      institutional exchange data feed.
+
+  - claim_id: CLM-0291
+    statement: The App terms limit supplied data to personal noncommercial trading-related
+      use, restrict redistribution, scraping, bulk downloads and other activities absent
+      an express license, and restrict AI model training or improvement. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0087
+      locator: Section 5 and section 7(c), (h) and (i)
+    related_pages:
+    - SOURCE-SUMMARY-0086
+    - PLATFORM-0003
+    notes: Targeted retention, post-close replay, institutional licensing and a hosted
+      inference-only processor are not affirmatively resolved.
+
+  - claim_id: CLM-0292
+    statement: The institutional gRPC overview names grpc-api.preprod.polymarketexchange.com:443
+      and grpc-api.prod.polymarketexchange.com:443 as distinct TLS endpoints. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0088
+      locator: Server Endpoints, lines 78–94
+    related_pages:
+    - SOURCE-SUMMARY-0087
+    - PLATFORM-0003
+    notes: This does not establish entitlement, equivalent deployment, or retail staging
+      access.
+
+  - claim_id: CLM-0293
+    statement: Retail Get Market by Slug exposes title, subtitle, description, status,
+      automated-crypto assetPriceTerms and a short computed rulesDisclaimer. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0089
+      locator: Market fields, lines 96–99, 165–197, 279–291
+    related_pages:
+    - SOURCE-SUMMARY-0088
+    - PLATFORM-0003
+    notes: ep3Status is deprecated. Disclaimer is not full terms, and assetPriceTerms
+      is nullable outside the documented families. No change frequency or notifications.
+
+  - claim_id: CLM-0294
+    statement: Retail Get Market by Slug includes nullable orderPriceMinTickSize, minimumTradeQty
+      and feeCoefficient. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0089
+      locator: Market fields, lines 126–130, 213–217, 247–253
+    related_pages:
+    - SOURCE-SUMMARY-0088
+    - PLATFORM-0003
+    notes: Minimum quantity in contracts is not alone a complete increment policy. Missing
+      values do not justify defaults.
+
+  - claim_id: CLM-0295
+    statement: Retail Event by Slug returns event identity plus related markets, series
+      linkage and optional structured marketGroups with parent links for groups=true.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0090
+      locator: Operation lines 25–55 and Event schema lines 85–95, 205–209, 238–242,
+        279–285, 766–794
+    related_pages:
+    - SOURCE-SUMMARY-0089
+    - PLATFORM-0003
+    notes: Groups separately list marketIds. The schema does not guarantee exclusive
+      membership, change delivery or historical lookup.
+
+  - claim_id: CLM-0296
+    statement: The current retail book schema still declares Amount.value a string with
+      the numeric example 123.45. lastPriceSample no longer has its previous deprecated
+      marker. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0091
+      locator: MarketStats and Amount lines 166–178, BookEntry lines 86–92
+    related_pages:
+    - SOURCE-SUMMARY-0090
+    - PLATFORM-0003
+    notes: The schema/example discrepancy remains. Compare SRC-0049. The marker change
+      does not establish field presence or actual emit behavior.
+
+  - claim_id: CLM-0297
+    statement: Kalshi Get Market shows ticker, event_ticker, status, yes_sub_title,
+      rules_primary and rules_secondary. updated_time reflects non-trading metadata.
+      (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0092
+      locator: Market fields lines 139–208 and 363–368, cache caveat line 7
+    related_pages:
+    - SOURCE-SUMMARY-0091
+    - PLATFORM-0002
+    notes: title, subtitle and no_sub_title are deprecated. No historical rules or mutation
+      rate follows from updated_time.
+
+  - claim_id: CLM-0298
+    statement: Kalshi Get Market distinguishes settlement floors and MVE-specific composition,
+      including allowed_leg_misses when present. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0092
+      locator: Market fields lines 287–302 and 369–390
+    related_pages:
+    - SOURCE-SUMMARY-0091
+    - PLATFORM-0002
+    notes: Missing combo rules are unknown, not a default standard combo. Keep settlement
+      floor distinct from strike.
+
+  - claim_id: CLM-0299
+    statement: The Kalshi Quick Start continues to document public REST market-data
+      access without auth headers, including /markets/{ticker}/orderbook. (Captured
+      2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0093
+      locator: Making Unauthenticated Requests, lines 9–21 and Step 3 lines 119–161
+    related_pages:
+    - SOURCE-SUMMARY-0092
+    - PLATFORM-0002
+    notes: The prose hyperlink at line 121 is stale. Applies to documented routes, not
+      all environments or legal rights.
+
+  - claim_id: CLM-0300
+    statement: The Individual Participant and Clearing Member Agreement treats System
+      data as proprietary, limits use to the agreement, rules and law, and restricts
+      redistribution to what PMUS expressly permits. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0094
+      locator: Sections I.1 and I.3 printed p. 1, I.19 p. 2 and I.22 p. 3
+    related_pages:
+    - SOURCE-SUMMARY-0093
+    - PLATFORM-0003
+    notes: System API use requires conformance and written production approval. The
+      form is not the user's executed contract or an independent market-data license.
+
+  - claim_id: CLM-0301
+    statement: The Entity Participant and Clearing Member Agreement treats System data
+      as proprietary, limits use to the agreement, rules and law, and restricts redistribution
+      to what PMUS expressly permits. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0095
+      locator: Sections I.1 and I.3 printed p. 1 and I.21 and I.24 p. 3
+    related_pages:
+    - SOURCE-SUMMARY-0094
+    - PLATFORM-0003
+    notes: System API use requires conformance and written production approval. This
+      does not itself settle retention, replay, standalone feed entitlement or hosted
+      model transfer.
+
+  - claim_id: CLM-0302
+    statement: KalshiEX notified the CFTC on June 25, 2026 of a DEBTSIZE product-term
+      amendment covering the source and underlying data, record-date payout criterion
+      and no-data fallback. (Captured 2026-12-03.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0096
+      locator: Notice PDF p. 1 and Appendix A PDF pp. 7–8, Underlying, Source Agency,
+        period, Payout Criterion and Contingencies
+    related_pages:
+    - SOURCE-SUMMARY-0095
+    - PLATFORM-0002
+    notes: This exchange-authored filing demonstrates a product-level change, not a
+      regulator-authored approval, an edit to an already-open ticker or its API text,
+      notification delivery, or frequency. The public filing omits confidential appendices.
