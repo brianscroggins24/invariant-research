@@ -108,6 +108,12 @@ Minimal landing page for the research wiki.
 
 - `SRC-0096` — [KalshiEX DEBTSIZE Contract Amendment Filing](raw/sources/SRC-0096-kalshi-debtsize-contract-amendment.pdf) — `active`
 
+- `SRC-0097` — [Kalshi Get Balance](raw/sources/SRC-0097-kalshi-get-balance.md) — `active`
+- `SRC-0098` — [Kalshi Get Positions](raw/sources/SRC-0098-kalshi-get-positions.md) — `active`
+- `SRC-0099` — [Kalshi Get Orders](raw/sources/SRC-0099-kalshi-get-orders.md) — `active`
+- `SRC-0100` — [Kalshi Get Fills](raw/sources/SRC-0100-kalshi-get-fills.md) — `active`
+- `SRC-0101` — [Kalshi User Fills WebSocket](raw/sources/SRC-0101-kalshi-user-fills-websocket.md) — `active`
+
 ## Knowledge Pages
 
 - [LLM Wiki source summary](wiki/source-summaries/SRC-0001-karpathy-llm-wiki.md) — `reviewed`
@@ -213,6 +219,12 @@ Minimal landing page for the research wiki.
 
 - [KalshiEX DEBTSIZE Contract Amendment Filing](wiki/source-summaries/SRC-0096-kalshi-debtsize-contract-amendment.md) — `reviewed`
 
+- [Kalshi Get Balance](wiki/source-summaries/SRC-0097-kalshi-get-balance.md) — `reviewed`
+- [Kalshi Get Positions](wiki/source-summaries/SRC-0098-kalshi-get-positions.md) — `reviewed`
+- [Kalshi Get Orders](wiki/source-summaries/SRC-0099-kalshi-get-orders.md) — `reviewed`
+- [Kalshi Get Fills](wiki/source-summaries/SRC-0100-kalshi-get-fills.md) — `reviewed`
+- [Kalshi User Fills WebSocket](wiki/source-summaries/SRC-0101-kalshi-user-fills-websocket.md) — `reviewed`
+
 ## Synthesis Pages
 
 ### Concepts
@@ -241,11 +253,6 @@ Minimal landing page for the research wiki.
 ## Processes
 
 - [Source Ingestion Process](wiki/source-ingestion.md)
-
-## Architecture plans
-
-- [Market discovery and sizing — high-level design](wiki/architecture/market-discovery-hld.md) — `review-required`
-- [Market discovery and sizing — low-level design](wiki/architecture/market-discovery-lld.md) — `review-required`
 
 ## Context Packs
 

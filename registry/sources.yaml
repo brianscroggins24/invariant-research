@@ -1904,3 +1904,112 @@ sources:
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. Document date is shown on
       the cover. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0097
+    title: Kalshi Get Balance
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-12'
+    original_location: https://docs.kalshi.com/api-reference/portfolio/get-balance.md
+    local_path: raw/sources/SRC-0097-kalshi-get-balance.md
+    content_hash: 20bf506e45b897d7d00bad2962029440766107e1f86210a8932945b0a43a8427
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date (OpenAPI spec 3.40.0). Captured documentation,
+      not venue runtime verification.
+
+  - source_id: SRC-0098
+    title: Kalshi Get Positions
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-12'
+    original_location: https://docs.kalshi.com/api-reference/portfolio/get-positions.md
+    local_path: raw/sources/SRC-0098-kalshi-get-positions.md
+    content_hash: f797f7edda39c532ebe172efd24ba658dbca9e12a56d48b97a2eb6b268497bf4
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date (OpenAPI spec 3.40.0). Captured documentation,
+      not venue runtime verification.
+
+  - source_id: SRC-0099
+    title: Kalshi Get Orders
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-12'
+    original_location: https://docs.kalshi.com/api-reference/orders/get-orders.md
+    local_path: raw/sources/SRC-0099-kalshi-get-orders.md
+    content_hash: 9e731dd5eb6d8928e4e7ec5ef90697f45fd27801fcc3a4ed323dd1127ed8cf6f
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date (OpenAPI spec 3.40.0). Captured documentation,
+      not venue runtime verification.
+
+  - source_id: SRC-0100
+    title: Kalshi Get Fills
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-12'
+    original_location: https://docs.kalshi.com/api-reference/portfolio/get-fills.md
+    local_path: raw/sources/SRC-0100-kalshi-get-fills.md
+    content_hash: 426e272ce8c929ac3815786762b4a833a6ca3cf6e7c75bebb6da24b23ec3f2a9
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date (OpenAPI spec 3.40.0). Captured documentation,
+      not venue runtime verification.
+
+  - source_id: SRC-0101
+    title: Kalshi User Fills WebSocket
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-12'
+    original_location: https://docs.kalshi.com/websockets/user-fills.md
+    local_path: raw/sources/SRC-0101-kalshi-user-fills-websocket.md
+    content_hash: 6e4c7419e87c3d998da2155237bfc4930e3027e5950389d2f0b9e8f3095794c1
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact official artifact; acquisition report validated before ID
+      allocation and canonical SHA-256 computed by parent. No explicit publication or
+      page-level update date. Captured documentation, not venue runtime verification.

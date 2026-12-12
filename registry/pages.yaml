@@ -5,16 +5,6 @@ pages:
     title: Source Ingestion Process
     page_type: process
     status: reviewed
-  - page_id: PROCESS-0002
-    path: wiki/architecture/market-discovery-hld.md
-    title: Market Discovery and Sizing — High-Level Design
-    page_type: process
-    status: review-required
-  - page_id: PROCESS-0003
-    path: wiki/architecture/market-discovery-lld.md
-    title: Market Discovery and Sizing — Low-Level Design
-    page_type: process
-    status: review-required
   - page_id: SOURCE-SUMMARY-0001
     path: wiki/source-summaries/SRC-0001-karpathy-llm-wiki.md
     title: LLM Wiki
@@ -631,5 +621,35 @@ pages:
   - page_id: SOURCE-SUMMARY-0095
     path: wiki/source-summaries/SRC-0096-kalshi-debtsize-contract-amendment.md
     title: KalshiEX DEBTSIZE Contract Amendment Filing
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0096
+    path: wiki/source-summaries/SRC-0097-kalshi-get-balance.md
+    title: Kalshi Get Balance
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0097
+    path: wiki/source-summaries/SRC-0098-kalshi-get-positions.md
+    title: Kalshi Get Positions
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0098
+    path: wiki/source-summaries/SRC-0099-kalshi-get-orders.md
+    title: Kalshi Get Orders
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0099
+    path: wiki/source-summaries/SRC-0100-kalshi-get-fills.md
+    title: Kalshi Get Fills
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0100
+    path: wiki/source-summaries/SRC-0101-kalshi-user-fills-websocket.md
+    title: Kalshi User Fills WebSocket
     page_type: source-summary
     status: reviewed

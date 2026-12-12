@@ -3538,3 +3538,163 @@ claims:
     notes: This exchange-authored filing demonstrates a product-level change, not a
       regulator-authored approval, an edit to an already-open ticker or its API text,
       notification delivery, or frequency. The public filing omits confidential appendices.
+
+  - claim_id: CLM-0303
+    statement: GET /portfolio/balance returns available balance in cents and fixed-point
+      dollars, fixed-point portfolio value, updated_ts, and per-exchange-index balance_breakdown
+      (omitted for subaccount-restricted keys); balance and portfolio value aggregate
+      all exchange shards unless exchange_index is supplied. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0097
+      locator: Summary line 15 and GetBalanceResponse lines 153–201
+    related_pages:
+    - SOURCE-SUMMARY-0096
+    - PLATFORM-0002
+    notes: portfolio_value (int64 cents) is deprecated in favor of portfolio_value_dollars.
+      balance_breakdown uses portfolio valuation snapshots and does not guarantee atomic
+      consistency across concurrent reads.
+
+  - claim_id: CLM-0304
+    statement: GET /portfolio/balance has a dedicated rate-limit bucket separate from
+      the Read budget of 1 request/second on Basic and Advanced tiers and 5 requests/second
+      on higher tiers with zero burst; Kalshi advises reacting to fills, settlements,
+      and transfers rather than polling balance. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0097
+      locator: Rate limit prose, lines 19 and 102–109
+    related_pages:
+    - SOURCE-SUMMARY-0096
+    - PLATFORM-0002
+    notes: Rate limits are mutable and account-tier dependent.
+
+  - claim_id: CLM-0305
+    statement: GET /portfolio/positions defaults to unsettled positions (including closed
+      markets awaiting determination or settlement), paginates by event_positions rather
+      than market_positions, supports count_filter=position and settlement_status=unsettled|settled|all,
+      and routes archived positions to GET /historical/positions. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0098
+      locator: Endpoint prose lines 15–23 and parameters lines 140–220
+    related_pages:
+    - SOURCE-SUMMARY-0097
+    - PLATFORM-0002
+    notes: When both ticker and event_ticker are supplied, ticker takes precedence.
+      Market trading status requires a separate GET /markets/{ticker} check.
+
+  - claim_id: CLM-0306
+    statement: Kalshi MarketPosition reports signed fixed-point position_fp (positive
+      YES, negative NO, zero flat), market_exposure_dollars (remaining cost basis excluding
+      fees), realized_pnl_dollars before fees, separate fees_paid_dollars, exchange_index,
+      and netting_enabled; FCM accounts receive 403 permission_denied and use GET /fcm/positions.
+      (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0098
+      locator: FCM note line 27 and MarketPosition schema lines 283–333
+    related_pages:
+    - SOURCE-SUMMARY-0097
+    - PLATFORM-0002
+    notes: market_exposure_dollars is cost basis, not current mark-to-market value.
+      No read-after-write latency guarantee is stated.
+
+  - claim_id: CLM-0307
+    statement: GET /portfolio/orders lists orders newest-first by creation time with
+      exact statuses resting, canceled, or executed; ticker and event_ticker cannot
+      be combined, and orders canceled or fully executed before the historical cutoff
+      move to GET /historical/orders while resting orders remain live. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0099
+      locator: Endpoint prose lines 15–16 and parameters lines 118–160
+    related_pages:
+    - SOURCE-SUMMARY-0098
+    - PLATFORM-0002
+    notes: No client_order_id query parameter is documented; matching by client_order_id
+      must be done client-side over filtered results.
+
+  - claim_id: CLM-0308
+    statement: Kalshi Order responses require order_id, client_order_id, ticker, canonical
+      outcome_side (yes/no) and book_side (bid=yes, ask=no) replacing deprecated action/side,
+      fixed-point fill/remaining/initial counts, and separate taker and maker fill cost
+      and fee dollar fields. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0099
+      locator: Order schema lines 220–340 and BookSide lines 392–401
+    related_pages:
+    - SOURCE-SUMMARY-0098
+    - PLATFORM-0002
+    notes: Legacy side and action fields are deprecated. cancel_order_on_pause is not
+      returned on order reads.
+
+  - claim_id: CLM-0309
+    statement: GET /portfolio/fills returns authenticated member trade fills filtered
+      by up to 100 comma-separated tickers, order_id, min_ts, max_ts, subaccount, or
+      exchange_index; fills before the historical cutoff live on GET /historical/fills,
+      and FCM accounts receive 403 permission_denied. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0100
+      locator: Endpoint prose lines 15–18 and parameters lines 95–199
+    related_pages:
+    - SOURCE-SUMMARY-0099
+    - PLATFORM-0002
+    notes: Pagination sort order and post-trade visibility lag are not explicitly specified.
+
+  - claim_id: CLM-0310
+    statement: Kalshi Fill records require fill_id (legacy trade_id), order_id, exchange_index,
+      ticker, canonical outcome_side and book_side, fixed-point count_fp, yes_price_dollars,
+      no_price_dollars, is_taker, and fixed-point fee_cost in dollars. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0100
+      locator: Fill schema lines 213–330
+    related_pages:
+    - SOURCE-SUMMARY-0099
+    - PLATFORM-0002
+    notes: Fill records do not include client_order_id and do not specify the underlying
+      fee rate formula.
+
+  - claim_id: CLM-0311
+    statement: Kalshi's authenticated fill WebSocket channel pushes private fill notifications
+      immediately on execution; omitting market_ticker/market_tickers subscribes to
+      all fills, while add_markets narrows an unfiltered subscription and deleting the
+      last market restores all-fills delivery. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0101
+      locator: Requirements lines 17–22 and channel id/address lines 32, 63
+    related_pages:
+    - SOURCE-SUMMARY-0100
+    - PLATFORM-0002
+    notes: Immediate delivery is descriptive prose, not a numeric latency SLA or cross-channel
+      ordering guarantee.
+
+  - claim_id: CLM-0312
+    statement: User Fills WebSocket messages carry type fill, sid, optional sending_ts_ms,
+      and a msg payload with trade_id, order_id, optional client_order_id, market_ticker,
+      exchange_index, is_taker, yes_price_dollars, count_fp, fee_cost, post_position_fp,
+      outcome_side, book_side, and ts_ms, with no seq field in the documented payload
+      schema. (Captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0101
+      locator: Fill Update payload lines 77–207 and jsonPayloadSchema lines 209–361
+    related_pages:
+    - SOURCE-SUMMARY-0100
+    - PLATFORM-0002
+    notes: Absence of seq and disconnect replay means REST reconciliation remains necessary
+      after WebSocket interruptions.
