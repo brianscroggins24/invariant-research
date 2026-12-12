@@ -2013,3 +2013,25 @@ sources:
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0102
+    title: Kalshi Fee Schedule (July 7, 2026)
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date: '2026-07-07'
+    retrieved_at: '2026-12-12'
+    original_location: https://kalshi.com/fee-schedule
+    local_path: raw/sources/SRC-0102-kalshi-fee-schedule-2026-07-07.pdf
+    content_hash: c326a69f596a11e8f8be2620402d39a8d4823920c21cc97c93a114d862699601
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: Complete exact 12-page official PDF supplied by user after automated fetch
+      hit Vercel anti-bot challenge; acquisition report validated before ID allocation
+      and canonical SHA-256 computed by parent. Footer on pp. 2-12 states Last updated
+      and effective July 7, 2026. Captured documentation, not venue runtime verification.

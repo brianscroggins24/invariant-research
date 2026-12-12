@@ -3698,3 +3698,76 @@ claims:
     - PLATFORM-0002
     notes: Absence of seq and disconnect replay means REST reconciliation remains necessary
       after WebSocket interruptions.
+
+  - claim_id: CLM-0313
+    statement: Kalshi's July 7, 2026 Fee Schedule defines general event-contract taker
+      fees for immediately matched orders as round up(M * 0.07 * C * P * (1 - P)),
+      where P is contract price in dollars, C is contract count, default M is 1, and
+      round up aligns fee + positionCost to a centicent; the illustrative table lists
+      whole-cent fees peaking at $0.02 for 1 contract and $1.75 for 100 contracts at
+      $0.50. (Effective 2026-07-07; captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0102
+      locator: Trading Fees, PDF p. 2, and General Trading Fees Table, PDF pp. 4–5
+    related_pages:
+    - SOURCE-SUMMARY-0101
+    - PLATFORM-0002
+    notes: Rounding nuance between p. 2 centicent prose, pp. 4–5 whole-cent table examples,
+      and the later October 14, 2026 Fee Rounding guide (SRC-0058, CLM-0231–0232) is
+      preserved for empirical verification.
+
+  - claim_id: CLM-0314
+    statement: Kalshi's July 7, 2026 Fee Schedule defines event-contract maker fees
+      on executed resting orders as round up(M * 0.0175 * C * P * (1 - P)), where round
+      up aligns fee + positionCost to a centicent, with default M = 0 and zero fees
+      for canceling a resting order. (Effective 2026-07-07; captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0102
+      locator: Maker Fees, PDF p. 2
+    related_pages:
+    - SOURCE-SUMMARY-0101
+    - PLATFORM-0002
+    notes: Series listed in the Non-Standard Fees table override default M = 0; schedules
+      are mutable.
+
+  - claim_id: CLM-0315
+    statement: Kalshi's July 7, 2026 Non-Standard Fees table lists series-specific Maker
+      and Taker multipliers, including KXMVE (Combos excluding uncorrelated NFL combos)
+      at Maker 2 and Taker 1, listed macro and sports series (such as KXCPI, KXFED,
+      KXPAYROLLS, KXNFLGAME, KXMLBGAME, KXNBA) at Maker 1 and Taker 1, and specified
+      zero-fee series (such as KXBTCY, KXETHY, KXDOED, KXGREENLAND) at Maker 0 and Taker
+      0. (Effective 2026-07-07; captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0102
+      locator: Non-Standard Fees table, PDF pp. 6–11
+    related_pages:
+    - SOURCE-SUMMARY-0101
+    - PLATFORM-0002
+    notes: Point-in-time list as of July 7, 2026; check live fee-change endpoints (SRC-0028,
+      SRC-0029) and exchange fill reports for subsequent overrides.
+
+  - claim_id: CLM-0316
+    statement: Kalshi's July 7, 2026 Fee Schedule states zero settlement fees, zero
+      membership fees, and zero ACH deposit/withdrawal fees, notes up to 2% fees on
+      debit-card deposits and under Alternate Payment Method Deposit and Withdrawal
+      Fees reserves the right to charge 0%–2% on all rails at its discretion, notes
+      FCM customers may face separate FCM fees, and includes a 30-day trailing-volume
+      Perpetual Futures fee table starting at 12.0 bps taker and 5.0 bps maker in Tier
+      0. (Effective 2026-07-07; captured 2026-12-12.)
+    claim_type: source-claim
+    status: reviewed
+    sources:
+    - source_id: SRC-0102
+      locator: Settlement, Membership, Deposit/Withdrawal, and FCM sections, PDF p.
+        3; Perpetual Futures Fees Tables 1–2, PDF p. 12
+    related_pages:
+    - SOURCE-SUMMARY-0101
+    - PLATFORM-0002
+    notes: Wire withdrawals are documented as unsupported under $500,000; Perpetual Futures
+      tiers reflect the July 7, 2026 snapshot only.

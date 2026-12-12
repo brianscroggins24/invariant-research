@@ -113,6 +113,7 @@ Minimal landing page for the research wiki.
 - `SRC-0099` — [Kalshi Get Orders](raw/sources/SRC-0099-kalshi-get-orders.md) — `active`
 - `SRC-0100` — [Kalshi Get Fills](raw/sources/SRC-0100-kalshi-get-fills.md) — `active`
 - `SRC-0101` — [Kalshi User Fills WebSocket](raw/sources/SRC-0101-kalshi-user-fills-websocket.md) — `active`
+- `SRC-0102` — [Kalshi Fee Schedule (July 7, 2026)](raw/sources/SRC-0102-kalshi-fee-schedule-2026-07-07.pdf) — `active`
 
 ## Knowledge Pages
 
@@ -224,6 +225,7 @@ Minimal landing page for the research wiki.
 - [Kalshi Get Orders](wiki/source-summaries/SRC-0099-kalshi-get-orders.md) — `reviewed`
 - [Kalshi Get Fills](wiki/source-summaries/SRC-0100-kalshi-get-fills.md) — `reviewed`
 - [Kalshi User Fills WebSocket](wiki/source-summaries/SRC-0101-kalshi-user-fills-websocket.md) — `reviewed`
+- [Kalshi Fee Schedule (July 7, 2026)](wiki/source-summaries/SRC-0102-kalshi-fee-schedule-2026-07-07.md) — `reviewed`
 
 ## Synthesis Pages
 
