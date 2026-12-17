@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0056
 title: "Kalshi Create Order (V2), October 2026 capture"
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-10-14
-updated_at: 2026-11-08
+updated_at: '2026-12-16'
 source_id: SRC-0057
 sources:
   - SRC-0057
@@ -17,6 +17,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0110](SRC-0110-kalshi-create-order-v2-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

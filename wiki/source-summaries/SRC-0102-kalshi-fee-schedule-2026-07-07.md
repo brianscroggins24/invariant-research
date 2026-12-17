@@ -4,10 +4,14 @@ title: Kalshi Fee Schedule (July 7, 2026)
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-12'
-updated_at: '2026-12-12'
+updated_at: '2026-12-16'
 source_id: SRC-0102
 sources:
 - SRC-0102
+- SRC-0112
+- SRC-0116
+- SRC-0122
+- SRC-0129
 related_pages:
 - PLATFORM-0002
 tags:
@@ -41,7 +45,7 @@ Document Kalshi's published event-contract (Predictions) taker and maker fee for
   - Explicitly enumerated macro, equity-index, awards, and major sports series tickers (not prefix wildcards; e.g., `KXCPI`, `KXCPIYOY`, `KXFED`, `KXFEDDECISION`, `KXGDP`, `KXPAYROLLS`, `KXRATECUTCOUNT`, `KXU3`, `KXINXY`, `KXNASDAQ100Y`, `KXNFLGAME`, `KXNBA`, `KXMLBGAME`, `KXNHL`, `KXNCAAF`, `KXMARMAD`, `KXUCL`, `KXATPMATCH`, `KXWTAMATCH`, `KXPGATOUR`, `KXWNBA`, among 76 listed rows): Maker `1`, Taker `1` (PDF pp. 6–11).
   - Zero-fee series (`Maker = 0`, `Taker = 0`): `KXBTCY`, `KXCITRINI`, `KXDOED`, `KXELECTIRAN`, `KXETHY`, `KXGAMBLINGREPEAL`, `KXGREENLAND`, `KXIRANDEMOCRACY`, `KXLAYOFFSYINFO`, `KXPAHLAVIHEAD` (PDF pp. 6–10).
 - **Ancillary & Account Fees**: No settlement fee, no membership fee, and no ACH deposit or withdrawal fee. Kalshi charges no additional wire deposit fee (wire withdrawals are not supported under `$500,000`), charges up to 2% on debit-card deposits, and under the `Alternate Payment Method Deposit and Withdrawal Fees` section reserves the right to charge between 0% and 2% fees on all rails at its discretion; crypto transfers may incur third-party processor fees, and FCM customers may face separate FCM fees. [SRC-0102, PDF p. 3]
-- **Perpetual Futures Fees (July 7, 2026 Snapshot)**: Includes 11 volume tiers (`0` through `10` based on 30D trailing Perps + Prediction volume, plus optional Perps maker-volume share for maker Tiers 6–10), from `12.0 bps` taker / `5.0 bps` maker at Tier 0 down to `2.6 bps` taker / `0.6 bps` maker at Tier 10. [SRC-0102, PDF p. 12]
+- The July Perpetual Futures schedule spans tiers 0–10. Taker and maker fees fall from 12.0 and 5.0 basis points at tier 0 to 2.6 and 0.6 at tier 10. Maker tiers 6–10 accept either the 30-day combined Perps and Predictions volume threshold or the minimum share of Perps maker volume for that tier. [SRC-0102, PDF p. 12, Tables 1–2]
 
 ## Main Findings and Important Claims
 
@@ -52,17 +56,17 @@ Document Kalshi's published event-contract (Predictions) taker and maker fee for
 
 ## Limitations and Documented Ambiguities
 
-- **Fee mutability**: The PDF itself directs users to `https://kalshi.com/fee-schedule` for scheduled upcoming fee changes (PDF p. 2). Series and event overrides are mutable and separately queryable via `GET /series/fee_changes` (`SRC-0028`) and `GET /events/fee_changes` (`SRC-0029`).
-- **Rounding nuance vs. `SRC-0058`**: PDF p. 2 defines `round up` to a centicent (`$0.0001`), while the pp. 4–5 table displays 1-contract fees rounded to whole cents (`$0.01` / `$0.02`). Separately, the later October 14, 2026 `Fee Rounding` capture (`SRC-0058`, `CLM-0231`–`0232`) documents `$0.000001` model fee rounding, member balance grids (`$0.0001` direct / `$0.01` non-direct), and per-order overpayment accumulation. Both records must be preserved; runtime fee precision for a specific account must be verified empirically against exchange fill reports.
-- **Unlisted series & runtime verification**: The Non-Standard table is a point-in-time list as of July 7, 2026; it does not prove whether later-listed series or subsequent exchange notices changed any multiplier or Perps tier.
+- The July schedule directs readers to its publication page for upcoming fees. The December series endpoint includes prior changes only with `show_historical=true`. The event endpoint lists only pending overrides. Neither establishes a complete fee history for a particular trade. [SRC-0102, PDF p. 2. SRC-0122, line 15. SRC-0116, lines 15–17]
+- A series listed in July may have different multipliers on another date. Verify the instrument, date and account type before attributing a particular fee.
 
 ## Relevance to Invariant
 
-Closes the blocking Phase 0 evidence gap for modeling Kalshi event-contract taker and maker fees in arbitrage sizing and fee-survival evaluation, while documenting `KXMVE` maker multipliers and zero-fee series exceptions.
+The schedule provides a dated basis for comparing immediate and resting executions. Account eligibility, overrides and actual charges remain separate questions.
 
 ## Conflicts With Existing Knowledge
 
-Preserves the documented precision difference between the July 7, 2026 Fee Schedule prose (`centicent`), its pp. 4–5 whole-cent table examples, and the October 14, 2026 Fee Rounding guide (`SRC-0058`, `$0.000001` model rounding + member balance grid). Does not overwrite or supersede `SRC-0058`.
+- The fee schedule states that there is no settlement fee. The settlement guide allows a fee on scalar determinations when a payout would leave the balance between permitted increments. It describes conditional rounding across qualifying markets within a subaccount. The documents do not resolve which statement governs an individual scalar payout. [SRC-0102, PDF p. 3, CLM-0316. SRC-0129, lines 31–35]
+- The schedule describes aligning fee plus position cost to a centicent, while its examples show whole cents. The December trade-fee guide rounds the model fee up to $0.000001 and separately aligns balances to $0.0001 for direct members or $0.01 for non-direct members. It accumulates rounding overpayments by order. The table alone cannot establish per-fill precision. [SRC-0102, PDF pp. 2, 4–5. SRC-0112, lines 19–56]
 
 ## Review Notes
 

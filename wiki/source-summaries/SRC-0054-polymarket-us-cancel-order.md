@@ -4,10 +4,12 @@ title: "Polymarket US Cancel Order"
 page_type: source-summary
 status: reviewed
 created_at: 2026-10-14
-updated_at: 2026-11-08
+updated_at: '2026-12-16'
 source_id: SRC-0054
 sources:
   - SRC-0054
+  - SRC-0053
+  - SRC-0108
 related_pages:
   - PLATFORM-0003
 tags:
@@ -51,7 +53,7 @@ Interpretation: these distinctions can inform a later, separately reviewed analy
 
 ## Conflicts With Existing Knowledge
 
-Unlike the Kalshi V2 cancellation response (SRC-0059, lines 137–163), this page does not expose a reduced quantity and processing timestamp. Keep venue-specific evidence separate. Read with the US Get Order pending-cancel distinction (SRC-0053, lines 229–251); neither page proves full cross-request sequencing.
+The Kalshi V2 cancellation schema includes the reduced quantity and processing timestamp (SRC-0108, lines 159–185). The Polymarket US response leaves those details unspecified. Its order query separately distinguishes pending cancellation (SRC-0053, lines 229–251). Neither operation establishes the order of events across requests.
 
 ## Wiki Pages Affected
 

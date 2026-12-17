@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0082
 title: Kalshi API Changelog
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0083
 sources:
 - SRC-0083
@@ -16,6 +16,8 @@ tags:
 ---
 
 # Kalshi API Changelog
+
+> Historical capture. See [SRC-0109](SRC-0109-kalshi-changelog-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

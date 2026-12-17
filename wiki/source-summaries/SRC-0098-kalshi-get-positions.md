@@ -4,10 +4,12 @@ title: Kalshi Get Positions
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-12'
-updated_at: '2026-12-12'
+updated_at: '2026-12-16'
 source_id: SRC-0098
 sources:
 - SRC-0098
+- SRC-0077
+- SRC-0118
 related_pages:
 - PLATFORM-0002
 tags:
@@ -54,7 +56,7 @@ Establishes the exact position-reconciliation schema (including signed `position
 
 ## Conflicts With Existing Knowledge
 
-None identified. Complements `SRC-0077` (historical cutoff) and `SRC-0092` in [Kalshi](../platforms/kalshi.md).
+None identified. Complements `SRC-0077` (historical cutoff) and `SRC-0118` in [Kalshi](../platforms/kalshi.md).
 
 ## Review Notes
 

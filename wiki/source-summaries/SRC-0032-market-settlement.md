@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0031
 title: Market Settlement
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: '2026-12-16'
 source_id: SRC-0032
 sources:
   - SRC-0032
@@ -17,6 +17,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0129](SRC-0129-kalshi-market-settlement-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
@@ -32,19 +34,19 @@ Explains how market outcomes are determined and how positions are resolved into 
 
 ## Key Facts
 
-- Settlement occurs when a market outcome is determined; positions are automatically resolved and funds transferred.
-- The page says a yes outcome pays yes holders $1 per contract and a no outcome pays no holders $1 per contract, with only net positions settled.
-- Settlement timing can vary, and simple yes/no determinations have zero settlement fees while scalar settlement may incur fees and whole-cent rounding.
+- The June guide associates settlement with determination and describes automatic resolution and funds transfer. It allows timing to vary with the market, data and review process. [SRC-0032, lines 9–19]
+- After netting, each winning YES or NO contract pays $1 for its corresponding outcome. [SRC-0032, lines 13–15]
+- The June guide describes a possible fee on sub-cent scalar settlements and whole-cent rounding of `CollateralAmountChange`. [SRC-0032, line 23]
 
 ## Important Claims
 
-- [CLM-0113] Settlement occurs when a market outcome is determined, and positions are automatically resolved with funds transferred.
-- [CLM-0114] Yes outcomes pay yes holders $1 per contract, no outcomes pay no holders $1 per contract, only net positions are settled, and scalar settlement may incur fees with whole-cent rounding.
+- [CLM-0113] The June guide describes automatic position resolution and transfer of funds when the outcome is determined. The timing section allows delays. [SRC-0032, lines 9–19]
+- [CLM-0114] The June guide describes net settlement at $1 per winning binary contract and zero fees for simple YES/NO outcomes. It allows a fee on sub-cent scalar settlement. [SRC-0032, lines 13–15, 23]
+
 ## Limitations
 
 - The page is short and does not define every exceptional resolution path.
-- It does not collapse determination, settlement, and cash availability into one step.
-- Read together with `SRC-0031`, determination and finalization are distinct lifecycle states, so this page should not be read as guaranteeing immediate final cash availability at the instant of determination.
+- The wording in this capture alone cannot establish the instant of finality or the availability of cash. Later account-specific precision rules require separate evidence.
 
 ## Relevance to Invariant
 
@@ -63,4 +65,4 @@ Explains how market outcomes are determined and how positions are resolved into 
 
 ## Review Notes
 
-Captured from official docs on 2026-06-27. Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
+Kalshi published this Markdown documentation. The June 27, 2026 capture states no page-level update date. The `official-documentation` playbook applies.

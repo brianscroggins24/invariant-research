@@ -4,7 +4,7 @@ title: Kalshi Developer Agreement v1.1
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0084
 sources:
 - SRC-0084
@@ -27,12 +27,14 @@ Official documentation, primary-platform authority. Primary playbook `official-d
 
 ## Purpose and Evidence
 
-Establish what Kalshi documents on this surface and what remains outside its stated contract. Evidence is the complete publisher artifact, not runtime measurement.
+The agreement sets limits on member use of the API and describes the responsibilities of application operators.
 
 ## Main Findings and Important Claims
 
 - [CLM-0285] Kalshi Developer Agreement v1.1 limits API access and collecting, caching, aggregating or storing API data to facilitating the member's own Kalshi trading. [SRC-0084, Sections 1, 3 and 3.1, PDF pages 1–2 and section 4.1, PDF page 2]
 - [CLM-0286] Kalshi Developer Agreement v1.1 requires prior written authorization to share API-accessed data or content with third parties. [SRC-0084, Section 3.1, PDF pages 1–2 and sections 6.4, 7 and 8, PDF page 4]
+
+- Section 3.5 prohibits API access to monitor the availability, performance or functionality of Kalshi services and for benchmarking or competitive purposes. Section 4.3 separately directs users to monitor their own applications and describes bounded retries with exponential backoff. Section 5 bars attempts to circumvent API limits. [SRC-0084, §§3.5, 4.3 and 5, PDF pp. 2–3]
 
 ## Limitations
 
@@ -41,7 +43,7 @@ Establish what Kalshi documents on this surface and what remains outside its sta
 
 ## Relevance to Invariant
 
-This publisher evidence describes the indicated document surface. Invariant interpretation and integration questions are separated in the linked platform page.
+A research design should identify which service a proposed measurement evaluates and confirm its purpose against the applicable agreement. General retry guidance alone gives no assurance that repeating an order request is safe.
 
 ## Conflicts With Existing Knowledge
 

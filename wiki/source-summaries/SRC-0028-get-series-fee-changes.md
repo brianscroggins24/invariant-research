@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0027
 title: Get Series Fee Changes
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: '2026-12-16'
 source_id: SRC-0028
 sources:
   - SRC-0028
@@ -17,6 +17,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0122](SRC-0122-kalshi-get-series-fee-changes-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
@@ -38,7 +40,7 @@ Documents the series-level fee-change history endpoint and the fee-type enum use
 
 ## Important Claims
 
-- [CLM-0104] The series fee-changes endpoint returns `series_fee_change_arr` plus optional `series_ticker` and `show_historical` filters, and each record includes id, series ticker, fee type, fee multiplier, and scheduled timestamp.
+- [CLM-0104] This version accepts optional `series_ticker` and `show_historical` query parameters. The returned `series_fee_change_arr` contains each change’s ID, series ticker, fee type, multiplier and scheduled timestamp. [SRC-0028, lines 67–81, 94–129]
 - [CLM-0105] The fee-type enum for series fee changes includes `quadratic`, `quadratic_with_maker_fees`, and `flat`.
 ## Limitations
 

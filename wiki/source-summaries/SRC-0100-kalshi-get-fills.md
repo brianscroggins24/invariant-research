@@ -4,7 +4,7 @@ title: Kalshi Get Fills
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-12'
-updated_at: '2026-12-12'
+updated_at: '2026-12-16'
 source_id: SRC-0100
 sources:
 - SRC-0100
@@ -44,17 +44,17 @@ Document the authenticated `GET /portfolio/fills` endpoint for trade-execution h
 
 ## Limitations and Documented Ambiguities
 
-- `Fill` does not include `client_order_id`; linking fills back to local `client_order_id` intents requires joining via `order_id` from order responses or `GET /portfolio/orders`.
+- REST fills carry `order_id` but omit `client_order_id`. The required `trade_id` is the legacy alias of `fill_id`, and `market_ticker` is the legacy alias of `ticker`. [SRC-0100, lines 213–246, 247–330]
 - Sort order and read-after-write visibility lag are not explicitly specified on this page.
 - `fee_cost` reports the realized fee on a fill but does not disclose the underlying market-level fee rate formula.
 
 ## Relevance to Invariant
 
-Closes the Phase 2 gap noted in [Arbitrage and Execution Risk](../strategies/arbitrage-and-execution-risk.md#L95) by documenting Kalshi's dedicated REST fill-history schema, per-fill `is_taker` flag, and fixed-point `fee_cost` required for P&L and fee-model auditing.
+The per-fill quantity, liquidity role and fee support analysis of [partial fills](../strategies/arbitrage-and-execution-risk.md#partial-fills). The live endpoint routes older fills to a separate historical endpoint. [SRC-0100, lines 15–18, 213–246, 297–319]
 
 ## Conflicts With Existing Knowledge
 
-None identified. Directly fills the previously uncaptured REST fill-history surface noted in [Kalshi](../platforms/kalshi.md) and [Arbitrage and Execution Risk](../strategies/arbitrage-and-execution-risk.md).
+This capture documents live REST fill records. The separate archive schema and the completeness of a recovery interval require further evidence.
 
 ## Review Notes
 

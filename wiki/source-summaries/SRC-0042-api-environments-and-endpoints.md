@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0041
 title: API Environments and Endpoints
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-09-02
-updated_at: 2026-09-02
+updated_at: '2026-12-16'
 source_id: SRC-0042
 sources:
   - SRC-0042
@@ -20,6 +20,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0104](SRC-0104-kalshi-api-environments-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

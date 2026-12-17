@@ -344,9 +344,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0123
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0020
@@ -363,9 +363,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0117
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0021
@@ -439,9 +439,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0113
     notes: 'Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. The capture includes a page-level “Last Updated: April 17, 2026” line.'
 
   - source_id: SRC-0025
@@ -477,9 +477,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0135
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0027
@@ -515,9 +515,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0122
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0029
@@ -534,9 +534,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0116
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0030
@@ -591,9 +591,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0129
     notes: Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
 
   - source_id: SRC-0033
@@ -753,9 +753,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0105
     notes: Exact Markdown capture from official Kalshi documentation. No explicit publication or page-update date was present. Authentication behavior is capture-date scoped and does not authorize credential use or trading.
 
   - source_id: SRC-0041
@@ -791,9 +791,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0104
     notes: Exact official Markdown capture. No explicit publication or page-update date was present. Environment, origin, compatibility, and signing behavior is capture-date scoped.
 
   - source_id: SRC-0043
@@ -810,9 +810,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0114
     notes: Exact official Markdown capture of OpenAPI-derived documentation. No explicit publication or page-update date was present. Scope names, defaults, and key-generation behavior are capture-date scoped and do not authorize invocation.
 
   - source_id: SRC-0044
@@ -829,9 +829,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0115
     notes: Exact official Markdown capture of OpenAPI-derived documentation. Canonical HTML JSON-LD reported dateModified 2026-09-02T22:09:39.980Z; that value is capture metadata, not present in the raw Markdown. Returned scope visibility is capture-date scoped.
 
   - source_id: SRC-0045
@@ -1076,9 +1076,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0025
-    superseded_by:
+    superseded_by: SRC-0110
     notes: "Exact official Markdown export captured from https://docs.kalshi.com/api-reference/orders/create-order-v2.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence. Version 2 of SRC-0025; raw history preserved. Lifecycle and reciprocal supersession are recorded in the registry."
 
   - source_id: SRC-0058
@@ -1095,9 +1095,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0030
-    superseded_by:
+    superseded_by: SRC-0112
     notes: "Exact official Markdown export captured from https://docs.kalshi.com/getting_started/fee_rounding.md; complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence. Version 2 of SRC-0030; raw history preserved. Lifecycle and reciprocal supersession are recorded in the registry."
 
   - source_id: SRC-0059
@@ -1114,9 +1114,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0108
     notes: "First repository capture of this cancellation page; artifact revision is distinct from the API generation in the title. Exact official Markdown export retrieved from original_location, consistent with existing Kalshi export records. Complete artifact inspected and capture gate passed before allocation. No explicit publication/update date. Documentation only, not runtime evidence."
 
   - source_id: SRC-0060
@@ -1344,9 +1344,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0119
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -1365,9 +1365,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0127
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -1514,9 +1514,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0031
-    superseded_by:
+    superseded_by: SRC-0128
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -1600,9 +1600,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0034
-    superseded_by:
+    superseded_by: SRC-0132
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -1622,9 +1622,9 @@ sources:
     version: 1
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes:
-    superseded_by:
+    superseded_by: SRC-0109
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -1812,9 +1812,9 @@ sources:
     version: 2
     language: en
     authority: primary-platform
-    status: active
+    status: superseded
     supersedes: SRC-0021
-    superseded_by:
+    superseded_by: SRC-0118
     notes: Complete exact official artifact; acquisition report validated before ID
       allocation and canonical SHA-256 computed by parent. No explicit publication or
       page-level update date. Captured documentation, not venue runtime verification.
@@ -2035,3 +2035,696 @@ sources:
       hit Vercel anti-bot challenge; acquisition report validated before ID allocation
       and canonical SHA-256 computed by parent. Footer on pp. 2-12 states Last updated
       and effective July 7, 2026. Captured documentation, not venue runtime verification.
+
+  - source_id: SRC-0103
+    title: Kalshi Amend Order (V2)
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/amend-order-v2.md
+    local_path: raw/sources/SRC-0103-kalshi-amend-order-v2.md
+    content_hash: 51388c1da82293c5cd496d7d41f02573e16c6816e52ee41cd67eac993951406e
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0104
+    title: Kalshi API Environments and Endpoints, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/api_environments.md
+    local_path: raw/sources/SRC-0104-kalshi-api-environments-2026-12-16.md
+    content_hash: 10f2837fefb73a4d7eae4cec2a9366526db86876d7d540cd11306cc445e1d2e3
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0042
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0105
+    title: Kalshi API Keys, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/api_keys.md
+    local_path: raw/sources/SRC-0105-kalshi-api-keys-2026-12-16.md
+    content_hash: b742f6be75c77715374875eeefc4149ec53d41d57f57e7e23df7ff9355ff9f45
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0040
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0106
+    title: Kalshi Balances and Transfers
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/balances.md
+    local_path: raw/sources/SRC-0106-kalshi-balances.md
+    content_hash: 6ab3b13a149ad3e732bfbf5468985b32c671e2feec215454dcb348ac7b2d86bf
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0107
+    title: Kalshi Batch Create Orders (V2)
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/batch-create-orders-v2.md
+    local_path: raw/sources/SRC-0107-kalshi-batch-create-orders-v2.md
+    content_hash: c4961d2afeb4ffd5a1cf1488af180a05e1e878542f22d316f8c68271061caedc
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0108
+    title: Kalshi Cancel Order (V2), 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/cancel-order-v2.md
+    local_path: raw/sources/SRC-0108-kalshi-cancel-order-v2-2026-12-16.md
+    content_hash: '0768c279e73da8774d6b7f8a13ce438f2ff5e64bb2c5652c000aff438e6409ad'
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0059
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0109
+    title: Kalshi API Changelog, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/changelog.md
+    local_path: raw/sources/SRC-0109-kalshi-changelog-2026-12-16.md
+    content_hash: 6126b706b34bb89bea8a89c36e6d586de8f3289fb933b15db508dea57896bca9
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0083
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated. Entries dated after retrieval are announcements.
+
+  - source_id: SRC-0110
+    title: Kalshi Create Order (V2), 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/create-order-v2.md
+    local_path: raw/sources/SRC-0110-kalshi-create-order-v2-2026-12-16.md
+    content_hash: 4e771786dc4ea00a4c40f7120b58d2b330e47eec399351bf4a834a5a44e21007
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0057
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0111
+    title: Kalshi Exchange Sharding
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/exchange_sharding.md
+    local_path: raw/sources/SRC-0111-kalshi-exchange-sharding.md
+    content_hash: 471ca447acef08e62d64a85004ede883653654eba21c41b1afe67b13bbb1d330
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0112
+    title: Kalshi Fee Rounding, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/fee_rounding.md
+    local_path: raw/sources/SRC-0112-kalshi-fee-rounding-2026-12-16.md
+    content_hash: 58c87b739de6e64bb6a6cce8acff13d5c0f2fc1a4e6a314339edaae2f1ad0e18
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0058
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0113
+    title: Kalshi Fixed-Point Representation, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date: '2026-11-25'
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/fixed_point_migration.md
+    local_path: raw/sources/SRC-0113-kalshi-fixed-point-migration-2026-12-16.md
+    content_hash: 63c3abf69437f5f595897d9171b7bad8e03f936c793e1d7dd63fcc96416b1dde
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0024
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. Publisher last
+      updated date at line 17.
+
+  - source_id: SRC-0114
+    title: Kalshi Generate API Key, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/api-keys/generate-api-key.md
+    local_path: raw/sources/SRC-0114-kalshi-generate-api-key-2026-12-16.md
+    content_hash: abb4c85a2f1b0bd021d29bccad58c495b6b825de75554e15564008ee68bad046
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0043
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0115
+    title: Kalshi Get API Keys, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/api-keys/get-api-keys.md
+    local_path: raw/sources/SRC-0115-kalshi-get-api-keys-2026-12-16.md
+    content_hash: ce00eb75179fbefcabc1d2ec2d39c91a0b38a5e8678baf6b077d0fcad78d5fd6
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0044
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0116
+    title: Kalshi Get Event Fee Changes, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/events/get-event-fee-changes.md
+    local_path: raw/sources/SRC-0116-kalshi-get-event-fee-changes-2026-12-16.md
+    content_hash: 89cabc45b934baac3be98ded2fb3bc3b4123f19ed1f1ea3b7867b6fad4ea1f79
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0029
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0117
+    title: Kalshi Get Event, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/events/get-event.md
+    local_path: raw/sources/SRC-0117-kalshi-get-event-2026-12-16.md
+    content_hash: 2f9320fb94a069264e3437d8927a78b68a33de68b694b1496804be6bd08062fd
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0020
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0118
+    title: Kalshi Get Market, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/market/get-market.md
+    local_path: raw/sources/SRC-0118-kalshi-get-market-2026-12-16.md
+    content_hash: 98a12675599867c0d18a8d983f01da5fcd505460e0f0c08dad16edbdf54b7656
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0092
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0119
+    title: Kalshi Get Markets, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/market/get-markets.md
+    local_path: raw/sources/SRC-0119-kalshi-get-markets-2026-12-16.md
+    content_hash: 42368ca6fb9d5fdd908de958312a78b3cf28e293c1faf7f2b0d1cbe1f1eaf84b
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0070
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0120
+    title: Kalshi Get Order Queue Position
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/get-order-queue-position.md
+    local_path: raw/sources/SRC-0120-kalshi-get-order-queue-position.md
+    content_hash: bbb5b2493c7be94630864127c20ba23f446ccbf0b49470152d240fb27a7e843a
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0121
+    title: Kalshi Get Order
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/orders/get-order.md
+    local_path: raw/sources/SRC-0121-kalshi-get-order.md
+    content_hash: 3b523f56a911a5b6f5fb8513119aade7d5b098d171b0b73b07074369c7b0badf
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0122
+    title: Kalshi Get Series Fee Changes, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/exchange/get-series-fee-changes.md
+    local_path: raw/sources/SRC-0122-kalshi-get-series-fee-changes-2026-12-16.md
+    content_hash: d876419035d31f2971d0d6294fce3f569f5a5ea6e1efc49fb4de7042d40d68d7
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0028
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0123
+    title: Kalshi Get Series, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/market/get-series.md
+    local_path: raw/sources/SRC-0123-kalshi-get-series-2026-12-16.md
+    content_hash: 818828b3e23a3046c5fb548181447f253e0491953ac7c96705d6ca8b9618fef0
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0019
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0124
+    title: Kalshi Get Settlements
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/portfolio/get-settlements.md
+    local_path: raw/sources/SRC-0124-kalshi-get-settlements.md
+    content_hash: 5d83e698257436290060acb04a9884859ae68c752593ca55b9e897c5fe4ed0d8
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0125
+    title: Kalshi Get User Data Timestamp
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/api-reference/exchange/get-user-data-timestamp.md
+    local_path: raw/sources/SRC-0125-kalshi-get-user-data-timestamp.md
+    content_hash: b5ba0db20ab7f53a0f24546a3f55292bedee96b9d86d1474ffde785364a07ad3
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0126
+    title: Kalshi Maintenance and Pauses
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/maintenance_and_pauses.md
+    local_path: raw/sources/SRC-0126-kalshi-maintenance-and-pauses.md
+    content_hash: c5833ddbe6eacd8657ae5c4638336d54600f5c84fbcef52b6447a7c564c4624f
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0127
+    title: Kalshi Market & Event Lifecycle, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/websockets/market-and-event-lifecycle.md
+    local_path: raw/sources/SRC-0127-kalshi-market-and-event-lifecycle-2026-12-16.md
+    content_hash: 3efd850cfb871c18ea8434644e3a125433c22f3b3994f5a8249061db91a73e92
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0071
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0128
+    title: Kalshi Market Lifecycle, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/market_lifecycle.md
+    local_path: raw/sources/SRC-0128-kalshi-market-lifecycle-2026-12-16.md
+    content_hash: 7d774e6cb405fe3d97a1b316953bc4c89ebbf07b78e23b4d6a3541843ec39a31
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0078
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0129
+    title: Kalshi Market Settlement, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/market_settlement.md
+    local_path: raw/sources/SRC-0129-kalshi-market-settlement-2026-12-16.md
+    content_hash: fa314f5ef7920384193f4b97895a5b3bfad9a88e1116a2c226372db062ef76a0
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0032
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0130
+    title: Kalshi Order direction (outcome_side and book_side)
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/order_direction.md
+    local_path: raw/sources/SRC-0130-kalshi-order-direction.md
+    content_hash: de365e71f6187e3a4ca89091bcba0440ba3b3043edbe312a47338b452bf2da26
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0131
+    title: Kalshi Order Errors
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/order_errors.md
+    local_path: raw/sources/SRC-0131-kalshi-order-errors.md
+    content_hash: a8d91cae30f4d17e51a5a22827bf53c7eb3d06ab3a1e393271220021da6be013
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0132
+    title: Kalshi Rate Limits and Tiers, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/rate_limits.md
+    local_path: raw/sources/SRC-0132-kalshi-rate-limits-2026-12-16.md
+    content_hash: 97ad924162d9edff033ba0bef875439ea99e440b146b2c6e14cd2f24a31c24da
+    version: 3
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0082
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0133
+    title: Kalshi Settlement Bounds
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/getting_started/settlement_bounds.md
+    local_path: raw/sources/SRC-0133-kalshi-settlement-bounds.md
+    content_hash: '099f67d5bcc031757d0d734617f87dbca9c0c53f26046b53b67699b1ba24213f'
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0134
+    title: Kalshi User Orders
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/websockets/user-orders.md
+    local_path: raw/sources/SRC-0134-kalshi-user-orders.md
+    content_hash: 821e363f583de228005ac8fa832d7f50440a701406ee437582eba2d81c85eb51
+    version: 1
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes:
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.
+
+  - source_id: SRC-0135
+    title: Kalshi WebSocket Connection, 2026-12-16 capture
+    source_type: official-documentation
+    authors:
+    - Kalshi
+    organization: Kalshi
+    publication_date:
+    retrieved_at: '2026-12-16'
+    original_location: https://docs.kalshi.com/websockets/websocket-connection.md
+    local_path: raw/sources/SRC-0135-kalshi-websocket-connection-2026-12-16.md
+    content_hash: 90892379e8fe772df99077c119a099c6c0fe7f1ca8a90607201f54c817a50d95
+    version: 2
+    language: en
+    authority: primary-platform
+    status: active
+    supersedes: SRC-0026
+    superseded_by:
+    notes: >-
+      Exact public Markdown from Kalshi. Capture report validated before allocation. No page-level
+      publication or update date stated.

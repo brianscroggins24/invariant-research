@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0028
 title: Get Event Fee Changes
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: '2026-12-16'
 source_id: SRC-0029
 sources:
   - SRC-0029
@@ -17,6 +17,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0116](SRC-0116-kalshi-get-event-fee-changes-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
@@ -40,9 +42,10 @@ Documents event-level fee overrides and how they layer on top of the series fee 
 
 - [CLM-0106] Event fee changes are overrides layered on series fees, and null override fields clear the event override so the series defaults apply again.
 - [CLM-0107] The event fee-changes response is paginated with `event_fee_changes` and `cursor`, and each record includes event ticker, series ticker, override fields, and scheduled effective time.
+
 ## Limitations
 
-- This page describes change history and override semantics, not a complete fee-policy derivation engine.
+- The June operation describes scheduled overrides and a `scheduled_ts` field. It gives no guarantee that already effective changes remain queryable. [SRC-0029, lines 64–82, 119–172]
 - The endpoint is mutable because future overrides can be scheduled.
 
 ## Relevance to Invariant
@@ -62,4 +65,4 @@ Documents event-level fee overrides and how they layer on top of the series fee 
 
 ## Review Notes
 
-Captured from official docs on 2026-06-27. Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
+Kalshi published this Markdown documentation. The June 27, 2026 capture states no page-level update date. The `official-documentation` playbook applies.

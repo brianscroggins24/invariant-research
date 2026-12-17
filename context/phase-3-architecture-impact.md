@@ -9,6 +9,7 @@ Translate the reviewed Phase 2 research base into implementation constraints for
 Reviewed source-layer evidence:
 
 - `SRC-0035` through `SRC-0039`
+- Kalshi sources and claims cited under [Kalshi](#kalshi), through the 2026-12-16 captures
 
 Reviewed synthesis pages:
 
@@ -256,11 +257,15 @@ These stages are intentionally deferred. They describe future execution architec
 
 ### Kalshi
 
-- The engine must preserve series/event/market hierarchy and fixed-point fields.
-- YES/NO bid-book semantics require complementary ask derivation.
-- Lifecycle states such as determined, disputed, amended, finalized, and settlement-related states must remain distinct.
-- Settlement is exchange-managed and must not be modeled as on-chain.
-- Fixed-point migration, fees, historical routing, and rate limits are mutable and must be time-scoped.
+Phase 3 remains read-only. References to private feeds and balances explain the scope of the evidence and grant no account access. Record observation dates for fixed-point conventions, fees, historical cutoffs and rate limits.
+
+- **Rights.** The Developer Agreement limits API use and storage to the member’s own Kalshi trading and requires prior written authorization for third-party sharing. Website terms separately restrict collection and AI use, including generating outputs. Verify permitted use before retaining payloads for `raw_ref` or replay. [SRC-0084, CLM-0285, CLM-0286] [SRC-0085, CLM-0287]
+- **Discovery.** Preserve the series, event and market hierarchy. [SRC-0123, CLM-0080] [SRC-0117, CLM-0082] [SRC-0118, CLM-0085] Unscoped live and historical lists omit on-demand `KXRFQ` markets. Event reads omit children settled before the historical cutoff. Record query scope and cutoff. An `open` filter can return a closed market, and single-market reads can lag. [SRC-0109, CLM-0335] [SRC-0077, CLM-0270] [SRC-0117, CLM-0348] [SRC-0119, CLM-0354] [SRC-0118, CLM-0351]
+- **Books.** Preserve each field’s unit, the market’s `price_ranges` and the quote’s price scale. Complement native NO bids to derive YES asks. WebSocket snapshots and deltas with `use_yes_price=true` already express NO levels on the YES scale. The planned default change is undated. After a conflated sequence gap, flag every subscribed book for refresh and preserve the gap in replay. [SRC-0076, CLM-0184, CLM-0187] [SRC-0113, CLM-0092, CLM-0093, CLM-0342] [SRC-0130, CLM-0380, CLM-0381] [SRC-0135, CLM-0396]
+- **Relationships.** `mutually_exclusive=true` permits at most one YES without guaranteeing exhaustiveness. False leaves netting ambiguous. Event netting requires account or subtrader enablement. Leave the win threshold unresolved if a combo lacks `allowed_leg_misses`. [SRC-0117, lines 179–200, CLM-0349, CLM-0350] [SRC-0118, CLM-0352]
+- **Finality.** Kalshi manages settlement. Distinguish determination, dispute and amendment from WebSocket `settled` and REST `finalized`. Event status filters match any child. Regular-channel `event_finalized` requires all children settled. [SRC-0128, CLM-0371, CLM-0373] [SRC-0129, CLM-0374]
+- **Payouts.** Preserve scalar YES value and complementary NO payout. The guide allows scalar rounding fees despite the July schedule’s statement of zero settlement fees. Settlement floors remain prelaunch in the capture. [SRC-0129, lines 19–33, CLM-0375, CLM-0376] [SRC-0102, p. 3, CLM-0316] [SRC-0133, CLM-0390]
+- **Deferred accounting.** For the accounts covered by the balance guide, preserve the Predictions shard and subaccount. The guide excludes FCM and self-clearing members. Separate remaining cost basis, pre-fee realized P&L, fees and net settlement payouts. Prior collateral credits can reduce the balance increase. [SRC-0106, CLM-0325] [SRC-0098, CLM-0306] [SRC-0124, CLM-0363] [SRC-0129, CLM-0378]
 
 ## What the Research Does Not Justify
 

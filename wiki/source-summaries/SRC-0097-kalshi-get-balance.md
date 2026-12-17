@@ -4,7 +4,7 @@ title: Kalshi Get Balance
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-12'
-updated_at: '2026-12-12'
+updated_at: '2026-12-16'
 source_id: SRC-0097
 sources:
 - SRC-0097
@@ -40,8 +40,8 @@ Document the authenticated `GET /portfolio/balance` contract for member cash and
 
 ## Main Findings and Important Claims
 
-- [CLM-0303] `GET /portfolio/balance` returns available balance in cents and fixed-point dollars, fixed-point portfolio value, `updated_ts`, and per-exchange-index `balance_breakdown` (omitted for subaccount-restricted keys); balance and portfolio value aggregate all exchange shards unless `exchange_index` is supplied. [SRC-0097, lines 15, 153–201]
-- [CLM-0304] `GET /portfolio/balance` has a dedicated rate-limit bucket separate from the Read budget: 1 request/second on Basic and Advanced tiers and 5 requests/second on higher tiers, with zero burst; Kalshi advises reacting to fills, settlements, and transfers rather than polling balance. [SRC-0097, lines 19, 102–109]
+- [CLM-0303] The schema requires `balance`, `balance_dollars`, deprecated `portfolio_value` and `updated_ts`. It also defines `portfolio_value_dollars` and `balance_breakdown` outside its required list. Restricted keys omit the breakdown. Balance and valuation include every shard unless `exchange_index` is supplied. [SRC-0097, lines 15, 153–201]
+- [CLM-0304] The balance endpoint has a dedicated rate limit with no burst. Basic and Advanced allow one request per second and higher tiers allow five. Kalshi recommends reacting to fills, settlements and transfers. [SRC-0097, lines 19, 102–109]
 
 ## Limitations and Documented Ambiguities
 
@@ -51,11 +51,11 @@ Document the authenticated `GET /portfolio/balance` contract for member cash and
 
 ## Relevance to Invariant
 
-Establishes the documented cash-reconciliation endpoint, exchange-shard scoping, and strict 1 req/s no-burst rate bucket required for fail-closed startup recovery and risk accounting on Kalshi.
+Balance comparisons depend on the requested subaccount and shard. The dedicated bucket allows one request per second on Basic and Advanced and five on higher tiers, with no burst. [SRC-0097, lines 15–19, CLM-0304]
 
 ## Conflicts With Existing Knowledge
 
-None identified. Complements `SRC-0040`, `SRC-0057`, and `SRC-0082` in [Kalshi](../platforms/kalshi.md).
+See [Kalshi](../platforms/kalshi.md) for the relationship between account scope, request budgets and portfolio reads.
 
 ## Review Notes
 

@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0081
 title: Kalshi Rate Limits and Tiers, December 2026 capture
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0082
 sources:
 - SRC-0082
@@ -16,6 +16,8 @@ tags:
 ---
 
 # Kalshi Rate Limits and Tiers, December 2026 capture
+
+> Historical capture. See [SRC-0132](SRC-0132-kalshi-rate-limits-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

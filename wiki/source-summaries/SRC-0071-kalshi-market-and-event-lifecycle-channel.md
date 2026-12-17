@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0070
 title: Kalshi Market and Event Lifecycle Channel
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0071
 sources:
 - SRC-0071
@@ -16,6 +16,8 @@ tags:
 ---
 
 # Kalshi Market and Event Lifecycle Channel
+
+> Historical capture. See [SRC-0127](SRC-0127-kalshi-market-and-event-lifecycle-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

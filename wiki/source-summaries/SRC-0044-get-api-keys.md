@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0043
 title: Get API Keys
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-09-02
-updated_at: 2026-09-02
+updated_at: '2026-12-16'
 source_id: SRC-0044
 sources:
   - SRC-0044
@@ -19,6 +19,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0115](SRC-0115-kalshi-get-api-keys-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

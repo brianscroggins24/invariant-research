@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0019
 title: Get Event
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: '2026-12-16'
 source_id: SRC-0020
 sources:
   - SRC-0020
@@ -18,6 +18,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0117](SRC-0117-kalshi-get-event-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
@@ -35,17 +37,18 @@ Defines an event, its relation to a series, and how the API optionally nests mar
 
 - An event is a real-world occurrence that can be traded on, and it contains one or more markets.
 - The response exposes `event_ticker`, `series_ticker`, `collateral_return_type`, `mutually_exclusive`, `settlement_sources`, and fee overrides.
-- `with_nested_markets=true` embeds the markets inside the event object; older settled markets remain accessible via the endpoint.
+- The event record remains available after its markets move to the archive. `with_nested_markets=true` nests the eligible markets in the event object. The response excludes child markets settled before the historical cutoff. [SRC-0020, lines 7–9, 89–96, 127–135]
 
 ## Important Claims
 
 - [CLM-0082] An event is a real-world occurrence that can contain one or more markets, and `with_nested_markets=true` nests those markets in the event response.
 - [CLM-0083] The EventData schema exposes `event_ticker`, `series_ticker`, `collateral_return_type`, `mutually_exclusive`, `settlement_sources`, `fee_type_override`, and `fee_multiplier_override`.
-- [CLM-0084] When `mutually_exclusive` is true, only one market in the event can resolve to `yes`; when false, multiple markets can resolve to `yes`.
+- [CLM-0084] The June description allows at most one YES resolution when `mutually_exclusive` is true and says multiple YES resolutions are possible when false. It gives no guarantee that a market in the event must resolve YES. [SRC-0020, lines 165–169]
+
 ## Limitations
 
 - The page does not define a standalone event lifecycle separate from market lifecycle.
-- The `markets` field is marked deprecated in favor of the nested `event.markets` field.
+- The June response schema deprecates the top-level `markets` field in favor of nested `event.markets`. [SRC-0020, lines 118–135, 191–199]
 
 ## Relevance to Invariant
 
@@ -64,4 +67,4 @@ Defines an event, its relation to a series, and how the API optionally nests mar
 
 ## Review Notes
 
-Captured from official docs on 2026-06-27. Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
+Kalshi published this Markdown documentation. The June 27, 2026 capture states no page-level update date. The `official-documentation` playbook applies.

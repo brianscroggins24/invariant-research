@@ -4,7 +4,7 @@ title: Polymarket
 page_type: platform
 status: reviewed
 created_at: 2026-06-28
-updated_at: 2026-08-31
+updated_at: '2026-12-16'
 sources:
   - SRC-0007
   - SRC-0008
@@ -18,6 +18,7 @@ sources:
   - SRC-0016
   - SRC-0017
   - SRC-0018
+  - SRC-0129
 related_pages:
   - CONCEPT-0001
   - CONCEPT-0002
@@ -109,7 +110,7 @@ tags:
 ## Offchain Matching and Onchain Settlement
 
 - The reviewed docs explicitly use offchain matching and onchain settlement language. [CLM-0054]
-- That language belongs to Polymarket’s venue-local model and must not be generalized to Kalshi. [CLM-0054] [CLM-0113]
+- For Kalshi, the settlement guide describes automatic resolution of net positions after determination. Keep the on-chain description specific to Polymarket. [CLM-0054] [CLM-0374] [SRC-0129, lines 17–29]
 
 ## Atomicity Scope
 

@@ -4,16 +4,21 @@ title: Market Relationship Taxonomy
 page_type: concept
 status: reviewed
 created_at: 2026-06-28
-updated_at: 2026-06-28
+updated_at: 2026-12-16
 sources:
   - SRC-0003
   - SRC-0004
   - SRC-0005
   - SRC-0007
   - SRC-0008
-  - SRC-0019
-  - SRC-0020
-  - SRC-0092
+  - SRC-0009
+  - SRC-0098
+  - SRC-0109
+  - SRC-0117
+  - SRC-0118
+  - SRC-0119
+  - SRC-0123
+  - SRC-0129
 related_pages:
   - CONCEPT-0002
   - CONCEPT-0003
@@ -38,7 +43,7 @@ Define the logical relationships that may exist among prediction-market proposit
 
 - `SRC-0003` frames arbitrage discovery as a dependency problem over conditions and related markets, not as a simple single-market price check. [CLM-0005] [CLM-0006] [CLM-0011] [CLM-0012]
 - `SRC-0005` formalizes feasible payoff vectors and the marginal polytope for outcome spaces defined by integer programs. [CLM-0024] [CLM-0025]
-- `SRC-0007`, `SRC-0019`, `SRC-0020`, and `SRC-0092` show that Polymarket and Kalshi do not use the same entity vocabulary. Polymarket speaks in terms of markets, conditions, and outcome tokens; Kalshi uses series, events, and markets. [CLM-0045] [CLM-0046] [CLM-0048] [CLM-0049] [CLM-0080] [CLM-0082] [CLM-0085]
+- Polymarket uses markets, conditions and outcome tokens. Kalshi uses series, events and markets. [SRC-0007, CLM-0045, CLM-0046] [SRC-0008, CLM-0048, CLM-0049] [SRC-0123, line 15, CLM-0080] [SRC-0117, lines 15–17, CLM-0082] [SRC-0118, lines 15 and 148–159, CLM-0085]
 - `SRC-0004` reuses these ideas as practitioner interpretation. It is useful context, but it is not primary evidence for the underlying theory. [CLM-0014] [CLM-0015] [CLM-0016] [CLM-0021] [CLM-0022] [CLM-0023]
 
 ## Propositions, Outcomes, Markets, and Contracts
@@ -65,13 +70,15 @@ Define the logical relationships that may exist among prediction-market proposit
 
 - Mutual exclusivity means at most one proposition in a set can be true.
 - It differs from independence: exclusive propositions are linked by structure, while independent propositions are not.
-- Mutual exclusivity must be established from the underlying propositions and resolution rules. Markets appearing under the same event or grouping are not automatically mutually exclusive.
+- Grouping gives a candidate set. The resolution rules determine which outcomes can coexist.
+- On Kalshi, `mutually_exclusive=true` identifies `MECNET`. At most one market in the event can resolve YES. That leaves zero winners possible unless the contract rules establish exhaustiveness. A false flag covers both directional netting (`DIRECNET`) and an empty netting type. It proves neither that multiple YES outcomes are feasible nor that collateral return is unavailable. [SRC-0117, lines 179–200, CLM-0083]
+- Kalshi limits collateral return to the event and requires account or subtrader enablement. The position record separately exposes `netting_enabled`. Researchers should check the payout relationship and collateral treatment independently. [SRC-0117, lines 179–200] [SRC-0098, lines 329–335, CLM-0306]
 
 ## Complement Relationships
 
-- A complement relationship means one side becoming true forces the other side to be false, typically with payoff symmetry.
+- Exactly one of a pair of complementary propositions is true in each possible state.
 - Complementarity is stronger than mere exclusivity because it pins down the full binary outcome pair.
-- Polymarket’s YES/NO outcome tokens and Kalshi’s YES/NO contracts are venue-local expressions of this relationship, but they are not the same object model. [CLM-0048] [CLM-0049] [CLM-0050] [CLM-0085] [CLM-0086]
+- Polymarket represents the two outcomes with tokens. Kalshi’s market schema admits both binary and scalar markets. In a scalar settlement, YES receives the settlement value and NO receives $1 less that value per contract. The payouts add to $1 before adjustments even when both are positive. A pair of complementary truth values requires a binary determination. [SRC-0008, CLM-0048, CLM-0049, CLM-0050] [SRC-0118, lines 148–159, CLM-0085] [SRC-0129, lines 21–24 and 33–35]
 
 ## Subset and Superset Relationships
 
@@ -83,13 +90,16 @@ Define the logical relationships that may exist among prediction-market proposit
 
 - Conditional relationships depend on another proposition, event state, or market grouping.
 - `SRC-0003` uses topic and end-date filtering as a heuristic prefilter before testing cross-market dependencies. [CLM-0012]
-- Repository synthesis: conditional relationships are useful candidate generators, but they need deterministic validation before they are treated as live constraints.
+- Kalshi’s combo rule depends on the selected legs and `allowed_leg_misses`. Zero requires every selected leg to win. A positive allowance requires at least the number of selected legs minus the allowance to win. An omitted allowance on a combo leaves the rule unknown. Treating every combo as a conjunction would exclude valid winning states. [SRC-0118, lines 381–397, CLM-0298] [SRC-0109, lines 209–220]
+- Repository interpretation requires deterministic validation before using any candidate relationship as a constraint.
 
 ## Candidate-Pair Generation
 
 - `SRC-0003` reduces dependency search by topic embedding, shared topic, and shared end date. [CLM-0012]
 - `SRC-0004` repeats that dependency-search framing as practitioner guidance, but the article’s roadmap language should not be promoted to primary evidence. [CLM-0014] [CLM-0016]
-- Candidate generation is therefore a heuristic stage, not a conclusion stage.
+- Kalshi’s original series filing (`contract_url`), current terms (`contract_terms_url`) and settlement sources serve different purposes. Check the applicable wording and determination source before accepting equivalence. [SRC-0123, lines 165–183, CLM-0081]
+- The available list can omit related markets. Older events remain accessible while their archived markets leave the nested response. Unscoped live and historical market lists omit on-demand `KXRFQ` markets. Kalshi documents explicit ticker, event or series filters for these markets, and `mve_filter=exclude` skips them. [SRC-0117, lines 15–17 and 87–114] [SRC-0119, lines 28–34] [SRC-0109, lines 859–871]
+- A candidate list therefore needs a stated scope and coverage limits.
 
 ## Deterministic Validation
 
@@ -106,7 +116,7 @@ Define the logical relationships that may exist among prediction-market proposit
 
 ## Relationship Versus Arbitrage
 
-- A logical relationship does not establish executable profit.
+- A logical relationship alone gives no guarantee of executable profit.
 - `SRC-0003` shows that arbitrage candidates can arise from relationship structure, but execution risk, depth, and fees still matter. [CLM-0005] [CLM-0006] [CLM-0013]
 - `SRC-0005` shows that coherent prices are a feasibility property of the market-maker model, not a guarantee that a trading plan is executable in a live venue. [CLM-0024] [CLM-0026] [CLM-0031]
 
@@ -115,13 +125,12 @@ Define the logical relationships that may exist among prediction-market proposit
 For discovery research, see the venue notes on [Kalshi milestones and event tickers](../platforms/kalshi.md#native-grouping-and-metadata) and [Polymarket US event, series and instrument identifiers](../platforms/polymarket-us.md#native-grouping-and-rule-metadata). Native grouping does not establish a logical relationship.
 
 - Polymarket terms: market, condition, outcome token, YES/NO, CLOB. [CLM-0045] [CLM-0046] [CLM-0048] [CLM-0051]
-- Kalshi terms: series, event, market, YES/NO contract, fixed-point fields, fee and rate-limit metadata. [CLM-0080] [CLM-0082] [CLM-0085] [CLM-0086]
-- Kalshi's event schema includes an explicit `mutually_exclusive` flag, so exclusivity can be stated directly by the venue. [CLM-0084]
+- Kalshi series describe recurring events. Events group markets. Settlement rules and any combo threshold determine the relevant payoff states. [SRC-0123, line 15, CLM-0080] [SRC-0117, lines 15–17, CLM-0082] [SRC-0118, lines 148–159 and 381–397, CLM-0085, CLM-0298]
 - Do not collapse these into a single universal vocabulary.
 
 ## Open Questions
 
-- How should scalar Kalshi markets be represented in a taxonomy that also needs binary-only examples? [CLM-0085]
+- Which scalar payout functions permit equivalence after accounting for the applicable determination rules and adjustments? [SRC-0129, lines 21–24 and 33–35]
 - Can candidate generation be made deterministic enough to reduce manual review without overfitting venue-specific terminology?
 - What relation classes are stable enough to move from synthesis into deterministic engine rules?
 
@@ -139,4 +148,6 @@ For discovery research, see the venue notes on [Kalshi milestones and event tick
 - `SRC-0003`: [CLM-0005], [CLM-0006], [CLM-0011], [CLM-0012], [CLM-0013]
 - `SRC-0004` practitioner interpretation only: [CLM-0014], [CLM-0015], [CLM-0016], [CLM-0021], [CLM-0022], [CLM-0023]
 - `SRC-0005`: [CLM-0024], [CLM-0025], [CLM-0026], [CLM-0027], [CLM-0031]
-- `SRC-0007`, `SRC-0019`, `SRC-0020`, and `SRC-0092`: [CLM-0045], [CLM-0046], [CLM-0048], [CLM-0049], [CLM-0050], [CLM-0051], [CLM-0080], [CLM-0082], [CLM-0084], [CLM-0085], [CLM-0086]
+- Polymarket terminology and tokens [SRC-0007, CLM-0045, CLM-0046] [SRC-0008, CLM-0048, CLM-0049, CLM-0050] [SRC-0009, CLM-0051]
+- Kalshi objects and discovery [SRC-0123, CLM-0080, CLM-0081] [SRC-0117, CLM-0082, CLM-0083] [SRC-0118, CLM-0085, CLM-0086, CLM-0298] [SRC-0119, lines 28–34] [SRC-0109, lines 209–220 and 859–871]
+- Kalshi netting and payout [SRC-0098, CLM-0306] [SRC-0129, lines 21–24 and 33–35]

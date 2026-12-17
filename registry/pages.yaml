@@ -94,13 +94,13 @@ pages:
     path: wiki/source-summaries/SRC-0019-get-series.md
     title: Get Series
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0019
     path: wiki/source-summaries/SRC-0020-get-event.md
     title: Get Event
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0020
     path: wiki/source-summaries/SRC-0021-get-market.md
@@ -124,7 +124,7 @@ pages:
     path: wiki/source-summaries/SRC-0024-fixed-point-migration.md
     title: Fixed-Point Migration
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0024
     path: wiki/source-summaries/SRC-0025-create-order-v2.md
@@ -136,7 +136,7 @@ pages:
     path: wiki/source-summaries/SRC-0026-websocket-connection.md
     title: WebSocket Connection
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0026
     path: wiki/source-summaries/SRC-0027-orderbook-updates.md
@@ -148,13 +148,13 @@ pages:
     path: wiki/source-summaries/SRC-0028-get-series-fee-changes.md
     title: Get Series Fee Changes
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0028
     path: wiki/source-summaries/SRC-0029-get-event-fee-changes.md
     title: Get Event Fee Changes
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0029
     path: wiki/source-summaries/SRC-0030-fee-rounding.md
@@ -172,7 +172,7 @@ pages:
     path: wiki/source-summaries/SRC-0032-market-settlement.md
     title: Market Settlement
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0032
     path: wiki/source-summaries/SRC-0033-historical-data.md
@@ -280,7 +280,7 @@ pages:
     path: wiki/source-summaries/SRC-0040-kalshi-api-keys-authentication.md
     title: API Keys
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0040
     path: wiki/source-summaries/SRC-0041-get-market-orderbook-v2.md
@@ -292,19 +292,19 @@ pages:
     path: wiki/source-summaries/SRC-0042-api-environments-and-endpoints.md
     title: API Environments and Endpoints
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0042
     path: wiki/source-summaries/SRC-0043-generate-api-key.md
     title: Generate API Key
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0043
     path: wiki/source-summaries/SRC-0044-get-api-keys.md
     title: Get API Keys
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0044
     path: wiki/source-summaries/SRC-0045-quick-start-market-data.md
@@ -388,19 +388,19 @@ pages:
     path: wiki/source-summaries/SRC-0057-kalshi-create-order-v2-2026-10-14.md
     title: "Kalshi Create Order (V2), October 2026 capture"
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0057
     path: wiki/source-summaries/SRC-0058-kalshi-fee-rounding-2026-10-14.md
     title: "Kalshi Fee Rounding, October 2026 capture"
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0058
     path: wiki/source-summaries/SRC-0059-kalshi-cancel-order-v2.md
     title: "Kalshi Cancel Order (V2)"
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0059
     path: wiki/source-summaries/SRC-0060-polymarket-us-institutional-market-data-stream.md
@@ -466,13 +466,13 @@ pages:
     path: wiki/source-summaries/SRC-0070-kalshi-get-markets.md
     title: Kalshi Get Markets
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0070
     path: wiki/source-summaries/SRC-0071-kalshi-market-and-event-lifecycle-channel.md
     title: Kalshi Market and Event Lifecycle Channel
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0071
     path: wiki/source-summaries/SRC-0072-kalshi-multivariate-market-lifecycle-channel.md
@@ -514,7 +514,7 @@ pages:
     path: wiki/source-summaries/SRC-0078-kalshi-market-lifecycle-2026-12-03.md
     title: Kalshi Market Lifecycle, December 2026 capture
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0078
     path: wiki/source-summaries/SRC-0079-polymarket-us-fee-schedule-2026-12-03.md
@@ -538,13 +538,13 @@ pages:
     path: wiki/source-summaries/SRC-0082-kalshi-rate-limits-2026-12-03.md
     title: Kalshi Rate Limits and Tiers, December 2026 capture
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0082
     path: wiki/source-summaries/SRC-0083-kalshi-api-changelog.md
     title: Kalshi API Changelog
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0083
     path: wiki/source-summaries/SRC-0084-kalshi-developer-agreement.md
@@ -598,7 +598,7 @@ pages:
     path: wiki/source-summaries/SRC-0092-kalshi-get-market-2026-12-03.md
     title: Kalshi Get Market, December 2026 capture
     page_type: source-summary
-    status: reviewed
+    status: superseded
 
   - page_id: SOURCE-SUMMARY-0092
     path: wiki/source-summaries/SRC-0093-kalshi-quick-start-market-data-2026-12-03.md
@@ -657,5 +657,203 @@ pages:
   - page_id: SOURCE-SUMMARY-0101
     path: wiki/source-summaries/SRC-0102-kalshi-fee-schedule-2026-07-07.md
     title: Kalshi Fee Schedule (July 7, 2026)
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0102
+    path: wiki/source-summaries/SRC-0103-kalshi-amend-order-v2.md
+    title: Kalshi Amend Order (V2)
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0103
+    path: wiki/source-summaries/SRC-0104-kalshi-api-environments-2026-12-16.md
+    title: Kalshi API Environments and Endpoints, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0104
+    path: wiki/source-summaries/SRC-0105-kalshi-api-keys-2026-12-16.md
+    title: Kalshi API Keys, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0105
+    path: wiki/source-summaries/SRC-0106-kalshi-balances.md
+    title: Kalshi Balances and Transfers
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0106
+    path: wiki/source-summaries/SRC-0107-kalshi-batch-create-orders-v2.md
+    title: Kalshi Batch Create Orders (V2)
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0107
+    path: wiki/source-summaries/SRC-0108-kalshi-cancel-order-v2-2026-12-16.md
+    title: Kalshi Cancel Order (V2), 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0108
+    path: wiki/source-summaries/SRC-0109-kalshi-changelog-2026-12-16.md
+    title: Kalshi API Changelog, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0109
+    path: wiki/source-summaries/SRC-0110-kalshi-create-order-v2-2026-12-16.md
+    title: Kalshi Create Order (V2), 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0110
+    path: wiki/source-summaries/SRC-0111-kalshi-exchange-sharding.md
+    title: Kalshi Exchange Sharding
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0111
+    path: wiki/source-summaries/SRC-0112-kalshi-fee-rounding-2026-12-16.md
+    title: Kalshi Fee Rounding, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0112
+    path: wiki/source-summaries/SRC-0113-kalshi-fixed-point-migration-2026-12-16.md
+    title: Kalshi Fixed-Point Representation, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0113
+    path: wiki/source-summaries/SRC-0114-kalshi-generate-api-key-2026-12-16.md
+    title: Kalshi Generate API Key, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0114
+    path: wiki/source-summaries/SRC-0115-kalshi-get-api-keys-2026-12-16.md
+    title: Kalshi Get API Keys, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0115
+    path: wiki/source-summaries/SRC-0116-kalshi-get-event-fee-changes-2026-12-16.md
+    title: Kalshi Get Event Fee Changes, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0116
+    path: wiki/source-summaries/SRC-0117-kalshi-get-event-2026-12-16.md
+    title: Kalshi Get Event, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0117
+    path: wiki/source-summaries/SRC-0118-kalshi-get-market-2026-12-16.md
+    title: Kalshi Get Market, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0118
+    path: wiki/source-summaries/SRC-0119-kalshi-get-markets-2026-12-16.md
+    title: Kalshi Get Markets, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0119
+    path: wiki/source-summaries/SRC-0120-kalshi-get-order-queue-position.md
+    title: Kalshi Get Order Queue Position
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0120
+    path: wiki/source-summaries/SRC-0121-kalshi-get-order.md
+    title: Kalshi Get Order
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0121
+    path: wiki/source-summaries/SRC-0122-kalshi-get-series-fee-changes-2026-12-16.md
+    title: Kalshi Get Series Fee Changes, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0122
+    path: wiki/source-summaries/SRC-0123-kalshi-get-series-2026-12-16.md
+    title: Kalshi Get Series, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0123
+    path: wiki/source-summaries/SRC-0124-kalshi-get-settlements.md
+    title: Kalshi Get Settlements
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0124
+    path: wiki/source-summaries/SRC-0125-kalshi-get-user-data-timestamp.md
+    title: Kalshi Get User Data Timestamp
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0125
+    path: wiki/source-summaries/SRC-0126-kalshi-maintenance-and-pauses.md
+    title: Kalshi Maintenance and Pauses
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0126
+    path: wiki/source-summaries/SRC-0127-kalshi-market-and-event-lifecycle-2026-12-16.md
+    title: Kalshi Market & Event Lifecycle, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0127
+    path: wiki/source-summaries/SRC-0128-kalshi-market-lifecycle-2026-12-16.md
+    title: Kalshi Market Lifecycle, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0128
+    path: wiki/source-summaries/SRC-0129-kalshi-market-settlement-2026-12-16.md
+    title: Kalshi Market Settlement, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0129
+    path: wiki/source-summaries/SRC-0130-kalshi-order-direction.md
+    title: Kalshi Order direction (outcome_side and book_side)
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0130
+    path: wiki/source-summaries/SRC-0131-kalshi-order-errors.md
+    title: Kalshi Order Errors
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0131
+    path: wiki/source-summaries/SRC-0132-kalshi-rate-limits-2026-12-16.md
+    title: Kalshi Rate Limits and Tiers, 2026-12-16 capture
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0132
+    path: wiki/source-summaries/SRC-0133-kalshi-settlement-bounds.md
+    title: Kalshi Settlement Bounds
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0133
+    path: wiki/source-summaries/SRC-0134-kalshi-user-orders.md
+    title: Kalshi User Orders
+    page_type: source-summary
+    status: reviewed
+
+  - page_id: SOURCE-SUMMARY-0134
+    path: wiki/source-summaries/SRC-0135-kalshi-websocket-connection-2026-12-16.md
+    title: Kalshi WebSocket Connection, 2026-12-16 capture
     page_type: source-summary
     status: reviewed

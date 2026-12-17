@@ -2,13 +2,16 @@
 page_id: SOURCE-SUMMARY-0025
 title: WebSocket Connection
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-06-27
-updated_at: 2026-06-27
+updated_at: '2026-12-16'
 source_id: SRC-0026
 sources:
   - SRC-0026
-related_pages: []
+  - SRC-0069
+  - SRC-0074
+related_pages:
+  - PLATFORM-0002
 tags:
   - kalshi
   - official-documentation
@@ -18,6 +21,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0135](SRC-0135-kalshi-websocket-connection-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
@@ -29,27 +34,22 @@ Official documentation / primary platform. This page documents a Kalshi API or w
 
 ## Purpose or Scope
 
-Documents the single Kalshi WebSocket connection, handshake authentication, and the command taxonomy used over that connection.
+The June capture describes authentication and commands on Kalshi’s main WebSocket connection.
 
-## Key Facts
+## Key Facts and Important Claims
 
-- The connection is `wss://external-api-ws.kalshi.com/` and requires authentication during the handshake.
-- Public market-data channels still require authenticated WebSocket connections.
-- Client commands include subscribe, unsubscribe, list_subscriptions, and update_subscription, with market selectors by ticker or UUID.
+- [CLM-0098] The AsyncAPI root names the production host `external-api-ws.kalshi.com` with address `/`. The handshake requires API-key headers even for channels that carry public market data. [SRC-0026, lines 7–10, 34–40]
+- [CLM-0099] Clients generate command IDs. The server assigns subscription IDs used to unsubscribe or modify a subscription. The command schema limits UUID selectors (`market_id` or `market_ids`) to the ticker channel. [SRC-0026, lines 63–77, 108–147, 415–446, 510–538, 565–627]
+- [CLM-0100] The ticker channel supports `send_initial_snapshot`. The order-book channel’s `use_yes_price` setting selects the price convention on NO-side snapshots and deltas. The documented default is false, which uses NO prices. True reports those levels in YES prices. [SRC-0026, lines 148–190]
 
-## Important Claims
-
-- [CLM-0098] Kalshi’s WebSocket connection uses `wss://external-api-ws.kalshi.com/` and requires authentication during the handshake even for public data channels.
-- [CLM-0099] Subscribe, unsubscribe, list_subscriptions, and update_subscription commands use client-generated ids and sid(s), and subscriptions can target `market_ticker(s)` or `market_id(s)`.
-- [CLM-0100] `send_initial_snapshot` can seed the ticker channel, and `use_yes_price` is an orderbook-channel migration flag that defaults to false in this capture.
 ## Limitations
 
-- This page defines the connection and command surface, not the payload schema for every market-data channel.
-- The `use_yes_price` note is explicitly migration-sensitive and should be refreshed if the docs change.
+- The June capture announces a future default change and eventual removal of `use_yes_price` without effective dates. An already converted YES price requires no additional complement. [SRC-0026, lines 160–190]
+- The December Quick Start gives the full production URL as `wss://external-api-ws.kalshi.com/trade-api/ws/v2`. A first book subscription that supplies only UUIDs can be acknowledged without producing snapshots or deltas. [SRC-0074, lines 18–36. SRC-0069, lines 9–15]
 
 ## Relevance to Invariant
 
-- This page is the entry point for all real-time data ingestion over WebSocket.
+- Preserve the channel and the pricing convention with the evidence used to interpret a book.
 - The auth requirement matters for adapter design and credential handling.
 
 ## Comparison to Polymarket / `SRC-0004`
@@ -59,9 +59,9 @@ Documents the single Kalshi WebSocket connection, handshake authentication, and 
 
 ## Open Questions
 
-- Will `use_yes_price` be flipped to true and then removed on the announced migration timeline?
+- When will Kalshi confirm the default change and the removal of `use_yes_price`?
 - Should downstream code treat `send_initial_snapshot` as a bootstrapping helper only for ticker data?
 
 ## Review Notes
 
-Captured from official docs on 2026-06-27. Exact raw Markdown capture from the official Kalshi docs; captured on 2026-06-27. No page-level last-updated date was present in the markdown capture.
+Kalshi published this Markdown documentation. The June 27, 2026 capture states no page-level update date. The `official-documentation` playbook applies.

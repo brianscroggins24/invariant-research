@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0077
 title: Kalshi Market Lifecycle, December 2026 capture
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0078
 sources:
 - SRC-0078
@@ -16,6 +16,8 @@ tags:
 ---
 
 # Kalshi Market Lifecycle, December 2026 capture
+
+> Historical capture. See [SRC-0128](SRC-0128-kalshi-market-lifecycle-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

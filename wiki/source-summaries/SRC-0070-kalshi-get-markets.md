@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0069
 title: Kalshi Get Markets
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: '2026-12-03'
-updated_at: '2026-12-03'
+updated_at: '2026-12-16'
 source_id: SRC-0070
 sources:
 - SRC-0070
@@ -16,6 +16,8 @@ tags:
 ---
 
 # Kalshi Get Markets
+
+> Historical capture. See [SRC-0119](SRC-0119-kalshi-get-markets-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 

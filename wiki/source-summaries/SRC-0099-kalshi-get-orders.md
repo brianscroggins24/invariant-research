@@ -4,10 +4,12 @@ title: Kalshi Get Orders
 page_type: source-summary
 status: reviewed
 created_at: '2026-12-12'
-updated_at: '2026-12-12'
+updated_at: '2026-12-16'
 source_id: SRC-0099
 sources:
 - SRC-0099
+- SRC-0121
+- SRC-0131
 related_pages:
 - PLATFORM-0002
 tags:
@@ -44,17 +46,17 @@ Document the authenticated `GET /portfolio/orders` endpoint for listing resting,
 
 ## Limitations and Documented Ambiguities
 
-- No `client_order_id` query filter is documented on `GET /portfolio/orders`; reconciling an ambiguous in-flight `client_order_id` requires filtering by `ticker`/`min_ts` and matching `client_order_id` locally.
+- The listed query parameters exclude `client_order_id`. Filters such as `ticker` and `min_ts` are optional. Matching the client ID locally is one way to identify candidate rows. [SRC-0099, lines 90–99, 118–160, 183–206]
 - Does not state read-after-write propagation latency or post-write visibility guarantees.
 - Legacy deprecation dates and schemas remain mutable.
 
 ## Relevance to Invariant
 
-Establishes the order-reconciliation schema (`client_order_id`, canonical `outcome_side`/`book_side`, and exact taker/maker fee and fill-cost fields) needed to resolve ambiguous in-flight orders after a process crash or network timeout.
+Order rows show aggregate quantities plus fees and fill costs by role. A matching client ID alone cannot resolve an ambiguous write. Its uniqueness is scoped to open orders on a particular shard and subaccount, and it can change on amendment. [SRC-0099, lines 316–340. SRC-0131, lines 127–143]
 
 ## Conflicts With Existing Knowledge
 
-None identified. Extends `SRC-0057` (Create Order V2) and `SRC-0059` (Cancel Order V2) in [Kalshi](../platforms/kalshi.md).
+The separate single-order reference warns of asynchronous reads. A recent change can briefly produce an older result or a 404. [SRC-0121, line 15]
 
 ## Review Notes
 

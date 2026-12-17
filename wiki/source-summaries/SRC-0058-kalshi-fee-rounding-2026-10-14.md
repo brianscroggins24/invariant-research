@@ -2,9 +2,9 @@
 page_id: SOURCE-SUMMARY-0057
 title: "Kalshi Fee Rounding, October 2026 capture"
 page_type: source-summary
-status: reviewed
+status: superseded
 created_at: 2026-10-14
-updated_at: 2026-11-08
+updated_at: '2026-12-16'
 source_id: SRC-0058
 sources:
   - SRC-0058
@@ -17,6 +17,8 @@ tags:
 ---
 
 # Source Summary
+
+> Historical capture. See [SRC-0112](SRC-0112-kalshi-fee-rounding-2026-12-16.md) for the December 16 revision. Claim IDs shared across versions now point to the later evidence. Use the original capture for historical wording.
 
 ## Citation
 
